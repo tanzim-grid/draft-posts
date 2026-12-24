@@ -15,6 +15,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Real Estate & Home Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Real Estate & Home Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Real Estate & Home Icons 🏠\n\nHomes, keys, and sofas, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four categories, four Hugeicons styles.",
      "score": 9
@@ -40,7 +52,7 @@
      "score": 8
     }
    ],
-   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\nCategory link: https://hugeicons.com/icons",
    "todaySlot": "15"
   },
   {
@@ -55,6 +67,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Design & Typography Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Design & Typography Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Design & Typography Icons 🎨\n\nPalettes, pens, and type, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four categories, four Hugeicons styles.",
      "score": 9
@@ -80,7 +104,7 @@
      "score": 8
     }
    ],
-   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\nCategory link: https://hugeicons.com/icons",
    "todaySlot": "15"
   },
   {
@@ -95,6 +119,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Crypto & Web3 Icons.\n\nBrowse 825 crypto icons: https://hugeicons.com/icons/all/crypto"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Crypto & Web3 Icons.\nSimple, consistent, versatile.\n\nExplore 825 crypto icons: https://hugeicons.com/icons/all/crypto"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Crypto & Web3 Icons 🪙\n\nCoins, wallets, and chains, 825 crypto icons in all.\nhttps://hugeicons.com/icons/all/crypto"
+    },
+    {
      "label": "Draft 1",
      "text": "Four categories, four Hugeicons styles.",
      "score": 9
@@ -120,7 +156,7 @@
      "score": 8
     }
    ],
-   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\nCategory link: https://hugeicons.com/icons/all/crypto",
    "todaySlot": "15"
   },
   {
@@ -135,6 +171,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Shipping & Logistics Icons.\n\nBrowse 1,364 logistics icons: https://hugeicons.com/icons/all/logistics"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Shipping & Logistics Icons.\nSimple, consistent, versatile.\n\nExplore 1,364 logistics icons: https://hugeicons.com/icons/all/logistics"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Shipping & Logistics Icons 📦\n\nTrucks, parcels, and planes, 1,364 logistics icons ready to ship.\nhttps://hugeicons.com/icons/all/logistics"
+    },
+    {
      "label": "Draft 1",
      "text": "Four categories, four Hugeicons styles.",
      "score": 9
@@ -160,7 +208,7 @@
      "score": 8
     }
    ],
-   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\nCategory link: https://hugeicons.com/icons/all/logistics",
    "todaySlot": "15"
   },
   {
@@ -175,6 +223,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Developer & Git Icons.\n\nBrowse 924 programming icons: https://hugeicons.com/icons/all/programming"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Developer & Git Icons.\nSimple, consistent, versatile.\n\nExplore 924 programming icons: https://hugeicons.com/icons/all/programming"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Developer & Git Icons 💻\n\nCode, commits, and bugs, 924 programming icons for devs.\nhttps://hugeicons.com/icons/all/programming"
+    },
+    {
      "label": "Draft 1",
      "text": "Four products, four icon styles",
      "score": 9
@@ -200,7 +260,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).\nCategory link: https://hugeicons.com/icons/all/programming",
    "todaySlot": "2"
   },
   {
@@ -215,6 +275,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Calendar & Scheduling Icons.\n\nBrowse 1,265 date and time icons: https://hugeicons.com/icons/all/date-time"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Calendar & Scheduling Icons.\nSimple, consistent, versatile.\n\nExplore 1,265 date and time icons: https://hugeicons.com/icons/all/date-time"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Calendar & Scheduling Icons 📅\n\nCalendars, clocks, and reminders, 1,265 date and time icons.\nhttps://hugeicons.com/icons/all/date-time"
+    },
+    {
      "label": "Draft 1",
      "text": "Four products, four icon styles",
      "score": 9
@@ -240,7 +312,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).\nCategory link: https://hugeicons.com/icons/all/date-time",
    "todaySlot": "2"
   },
   {
@@ -255,6 +327,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Cloud Storage & Transfer Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Cloud Storage & Transfer Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Cloud Storage & Transfer Icons ☁️\n\nUploads, downloads, and folders, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four products, four icon styles",
      "score": 9
@@ -280,7 +364,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).\nCategory link: https://hugeicons.com/icons",
    "todaySlot": "2"
   },
   {
@@ -295,6 +379,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Podcast & Audio Icons.\n\nBrowse 1,155 media icons: https://hugeicons.com/icons/all/media"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Podcast & Audio Icons.\nSimple, consistent, versatile.\n\nExplore 1,155 media icons: https://hugeicons.com/icons/all/media"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Podcast & Audio Icons 🎙️\n\nMics, headphones, and play buttons, 1,155 media icons.\nhttps://hugeicons.com/icons/all/media"
+    },
+    {
      "label": "Draft 1",
      "text": "Four products, four icon styles",
      "score": 9
@@ -320,7 +416,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).\nCategory link: https://hugeicons.com/icons/all/media",
    "todaySlot": "2"
   },
   {
@@ -334,6 +430,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/5-slot3-security-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-402",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Security Icons.\n\nBrowse 1,243 security icons: https://hugeicons.com/icons/all/security"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Security Icons.\nSimple, consistent, versatile.\n\nExplore 1,243 security icons: https://hugeicons.com/icons/all/security"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Security Icons 🔒\n\nLocks, shields, and keys, 1,243 security icons.\nhttps://hugeicons.com/icons/all/security"
+    },
     {
      "label": "Draft 1",
      "text": "1,243 Security icons across 11 styles, free in Stroke Rounded under the MIT licence. Includes lock-password, shield-check, face-id, two-factor-access, encrypt, and key-01 for SVG, PNG, React, Figma, and icon font.\n\nhttps://hugeicons.com/icons/all/security",
@@ -374,6 +482,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-435",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Dashboard Icons.\n\nBrowse 286 dashboard icons: https://hugeicons.com/icons/all/dashboard"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Dashboard Icons.\nSimple, consistent, versatile.\n\nExplore 286 dashboard icons: https://hugeicons.com/icons/all/dashboard"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Dashboard Icons 📊\n\nPanels, sidebars, and charts, 286 dashboard icons.\nhttps://hugeicons.com/icons/all/dashboard"
+    },
     {
      "label": "Draft 1",
      "text": "1,243 Security icons across 11 styles, free in Stroke Rounded under the MIT licence. Includes lock-password, shield-check, face-id, two-factor-access, encrypt, and key-01 for SVG, PNG, React, Figma, and icon font.\n\nhttps://hugeicons.com/icons/all/security",
@@ -655,6 +775,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-402",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Camera & Photography Icons.\n\nBrowse 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Camera & Photography Icons.\nSimple, consistent, versatile.\n\nExplore 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Camera & Photography Icons 📷\n\nCameras, shutters, and lenses, 946 camera icons.\nhttps://hugeicons.com/icons/all/image-camera"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -663,7 +795,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-402\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-402\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/image-camera"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var1-duotone-rounded.png",
@@ -677,6 +809,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-439",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Camera & Photography Icons.\n\nBrowse 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Camera & Photography Icons.\nSimple, consistent, versatile.\n\nExplore 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Camera & Photography Icons 📷\n\nCameras, shutters, and lenses, 946 camera icons.\nhttps://hugeicons.com/icons/all/image-camera"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -685,7 +829,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 1 (Duotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-439\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 1 (Duotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-439\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/image-camera"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var2-bulk-rounded.png",
@@ -699,6 +843,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-488",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Camera & Photography Icons.\n\nBrowse 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Camera & Photography Icons.\nSimple, consistent, versatile.\n\nExplore 946 camera icons: https://hugeicons.com/icons/all/image-camera"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Camera & Photography Icons 📷\n\nCameras, shutters, and lenses, 946 camera icons.\nhttps://hugeicons.com/icons/all/image-camera"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -707,7 +863,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 2 (Bulk Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-488\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 2 (Bulk Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-488\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/image-camera"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-main-stroke-rounded.png",
@@ -721,6 +877,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-523",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Maps & Navigation Icons.\n\nBrowse 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Maps & Navigation Icons.\nSimple, consistent, versatile.\n\nExplore 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Maps & Navigation Icons 🗺️\n\nMaps, pins, and routes, 1,353 map icons.\nhttps://hugeicons.com/icons/all/maps"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -729,7 +897,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-523\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-523\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/maps"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var1-solid-standard.png",
@@ -743,6 +911,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-561",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Maps & Navigation Icons.\n\nBrowse 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Maps & Navigation Icons.\nSimple, consistent, versatile.\n\nExplore 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Maps & Navigation Icons 🗺️\n\nMaps, pins, and routes, 1,353 map icons.\nhttps://hugeicons.com/icons/all/maps"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -751,7 +931,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 1 (Solid Standard)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-561\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 1 (Solid Standard)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-561\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/maps"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var2-twotone-rounded.png",
@@ -765,6 +945,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-592",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Maps & Navigation Icons.\n\nBrowse 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Maps & Navigation Icons.\nSimple, consistent, versatile.\n\nExplore 1,353 map icons: https://hugeicons.com/icons/all/maps"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Maps & Navigation Icons 🗺️\n\nMaps, pins, and routes, 1,353 map icons.\nhttps://hugeicons.com/icons/all/maps"
+    },
+    {
      "label": "Camera & Photography",
      "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     },
@@ -773,7 +965,7 @@
      "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
     }
    ],
-   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 2 (Twotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-592\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 2 (Twotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-592\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png\nCategory link: https://hugeicons.com/icons/all/maps"
   },
   {
    "id": "showcase-img/2026-12-23-tab/slot2-rand1-solid-rounded.png",
@@ -1445,6 +1637,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Command Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Command Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Command Icons ⌘\n\nSearch, shortcuts, and quick actions, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four UIs, four Hugeicons styles",
      "score": 9
@@ -1470,7 +1674,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-23/2-slot2-chat-messaging-solid-standard.png",
@@ -1483,6 +1687,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-chat-messaging-solid-standard.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Chat & Messaging Icons.\n\nBrowse 3,113 communication icons: https://hugeicons.com/icons/all/communications"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Chat & Messaging Icons.\nSimple, consistent, versatile.\n\nExplore 3,113 communication icons: https://hugeicons.com/icons/all/communications"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Chat & Messaging Icons 💬\n\nChats, calls, and mail, 3,113 communication icons.\nhttps://hugeicons.com/icons/all/communications"
+    },
+    {
      "label": "Draft 1",
      "text": "Four UIs, four Hugeicons styles",
      "score": 9
@@ -1508,7 +1724,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: Chat & Messaging (Solid Standard) replaced the Fintech image in Slot 2 on Dec 23 at the boss's request."
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: Chat & Messaging (Solid Standard) replaced the Fintech image in Slot 2 on Dec 23 at the boss's request.\nCategory link: https://hugeicons.com/icons/all/communications"
   },
   {
    "id": "showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png",
@@ -1522,6 +1738,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Fintech Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Fintech Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Fintech Icons 💳\n\nWallets, cards, and banks, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four UIs, four Hugeicons styles",
      "score": 9
@@ -1547,7 +1775,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: earlier Fintech image, later replaced by Chat & Messaging (Solid Standard)."
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: earlier Fintech image, later replaced by Chat & Messaging (Solid Standard).\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png",
@@ -1561,6 +1789,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "AI Icons.\n\nBrowse 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "AI Icons.\nSimple, consistent, versatile.\n\nExplore 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "AI Icons ✨\n\nBrains, sparkles, and chips, 1,661 AI icons.\nhttps://hugeicons.com/icons/all/ai"
+    },
+    {
      "label": "Draft 1",
      "text": "Four UIs, four Hugeicons styles",
      "score": 9
@@ -1586,7 +1826,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\nCategory link: https://hugeicons.com/icons/all/ai"
   },
   {
    "id": "showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png",
@@ -1600,6 +1840,18 @@
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Analytics Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Analytics Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Analytics Icons 📈\n\nCharts, folders, and dashboards, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four UIs, four Hugeicons styles",
      "score": 9
@@ -1625,7 +1877,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png",
@@ -1638,6 +1890,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-530",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "AI Icons.\n\nBrowse 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "AI Icons.\nSimple, consistent, versatile.\n\nExplore 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "AI Icons ✨\n\nBrains, sparkles, and chips, 1,661 AI icons.\nhttps://hugeicons.com/icons/all/ai"
+    },
     {
      "label": "Draft 1",
      "text": "Hugeicons AI Icons has 1,661 icons across 11 styles for chatbots, assistants and writing tools, including ai-brain-01, ai-chat-01, ai-magic and ai-chip, available as free SVG, PNG, React and icon font: https://hugeicons.com/icons/all/ai",
@@ -1677,6 +1941,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-561",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Arrows Icons.\n\nBrowse 2,673 arrow icons: https://hugeicons.com/icons/all/arrows"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Arrows Icons.\nSimple, consistent, versatile.\n\nExplore 2,673 arrow icons: https://hugeicons.com/icons/all/arrows"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Arrows Icons ➡️\n\nEvery direction covered, 2,673 arrow icons.\nhttps://hugeicons.com/icons/all/arrows"
+    },
     {
      "label": "Draft 1",
      "text": "Hugeicons AI Icons has 1,661 icons across 11 styles for chatbots, assistants and writing tools, including ai-brain-01, ai-chat-01, ai-magic and ai-chip, available as free SVG, PNG, React and icon font: https://hugeicons.com/icons/all/ai",
@@ -1794,6 +2070,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/1-forest.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Nature Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Nature Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Nature Icons 🌿\n\nPlants, leaves, and trees, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Same plants, four palettes",
      "score": 8.5
@@ -1819,7 +2107,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-22/2-earthy.png",
@@ -1832,6 +2120,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/2-earthy.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Nature Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Nature Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Nature Icons 🌿\n\nPlants, leaves, and trees, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Same plants, four palettes",
      "score": 8.5
@@ -1857,7 +2157,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-22/3-natural-colors.png",
@@ -1870,6 +2170,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/3-natural-colors.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Nature Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Nature Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Nature Icons 🌿\n\nPlants, leaves, and trees, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Same plants, four palettes",
      "score": 8.5
@@ -1895,7 +2207,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-22/4-autumn.png",
@@ -1908,6 +2220,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/4-autumn.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Nature Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Nature Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Nature Icons 🌿\n\nPlants, leaves, and trees, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Same plants, four palettes",
      "score": 8.5
@@ -1933,7 +2257,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-22/5-business-icons-stroke.png",
@@ -1946,6 +2270,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/5-business-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-402",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Business Icons.\n\nBrowse 4,664 business icons: https://hugeicons.com/icons/all/business"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Business Icons.\nSimple, consistent, versatile.\n\nExplore 4,664 business icons: https://hugeicons.com/icons/all/business"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Business Icons 💼\n\nAnalytics, banks, and wallets, 4,664 business icons.\nhttps://hugeicons.com/icons/all/business"
+    },
     {
      "label": "Draft 1",
      "text": "Hugeicons Business Icons has 4,664 icons across 11 styles, including analytics-01, bank, wallet-01, and money-bag-01, available as SVG, PNG, React and an icon font: https://hugeicons.com/icons/all/business",
@@ -1985,6 +2321,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/6-ecommerce-icons-stroke.png",
    "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-435",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "E-Commerce Icons.\n\nBrowse 1,793 e-commerce icons: https://hugeicons.com/icons/all/e-commerce"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "E-Commerce Icons.\nSimple, consistent, versatile.\n\nExplore 1,793 e-commerce icons: https://hugeicons.com/icons/all/e-commerce"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "E-Commerce Icons 🛒\n\nCarts, bags, and checkout, 1,793 e-commerce icons.\nhttps://hugeicons.com/icons/all/e-commerce"
+    },
     {
      "label": "Draft 1",
      "text": "Hugeicons Business Icons has 4,664 icons across 11 styles, including analytics-01, bank, wallet-01, and money-bag-01, available as SVG, PNG, React and an icon font: https://hugeicons.com/icons/all/business",
@@ -2102,6 +2450,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/1-ai-icons-stroke.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "AI Icons.\n\nBrowse 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "AI Icons.\nSimple, consistent, versatile.\n\nExplore 1,661 AI icons: https://hugeicons.com/icons/all/ai"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "AI Icons ✨\n\nBrains, sparkles, and chips, 1,661 AI icons.\nhttps://hugeicons.com/icons/all/ai"
+    },
+    {
      "label": "Draft 1",
      "text": "Hugeicons AI Icons has 1,661 icons across 11 styles, including ai-brain-01, ai-audio, ai-art, and ai-background-eraser, available as SVG, React, and icon font: https://hugeicons.com/icons/all/ai",
      "score": 8.5
@@ -2139,6 +2499,18 @@
    "src": "showcase-img/2026-12-21/2-arrows-icons-stroke.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/2-arrows-icons-stroke.png",
    "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Arrows Icons.\n\nBrowse 2,673 arrow icons: https://hugeicons.com/icons/all/arrows"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Arrows Icons.\nSimple, consistent, versatile.\n\nExplore 2,673 arrow icons: https://hugeicons.com/icons/all/arrows"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Arrows Icons ➡️\n\nEvery direction covered, 2,673 arrow icons.\nhttps://hugeicons.com/icons/all/arrows"
+    },
     {
      "label": "Draft 1",
      "text": "Hugeicons AI Icons has 1,661 icons across 11 styles, including ai-brain-01, ai-audio, ai-art, and ai-background-eraser, available as SVG, React, and icon font: https://hugeicons.com/icons/all/ai",
@@ -2254,6 +2626,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/1-space-solid.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Space Icons.\n\nBrowse 308 space icons: https://hugeicons.com/icons/all/space"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Space Icons.\nSimple, consistent, versatile.\n\nExplore 308 space icons: https://hugeicons.com/icons/all/space"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Space Icons 🚀\n\nPlanets, rockets, and aliens, 308 space icons.\nhttps://hugeicons.com/icons/all/space"
+    },
+    {
      "label": "Draft 1",
      "text": "Four worlds, one icon style",
      "score": 8.5
@@ -2279,7 +2663,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons/all/space"
   },
   {
    "id": "showcase-img/creative-2026-12-17/2-education-stroke.png",
@@ -2292,6 +2676,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/2-education-stroke.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Education Icons.\n\nBrowse 1,386 education icons: https://hugeicons.com/icons/all/education"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Education Icons.\nSimple, consistent, versatile.\n\nExplore 1,386 education icons: https://hugeicons.com/icons/all/education"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Education Icons 🎓\n\nBooks, globes, and graduation caps, 1,386 education icons.\nhttps://hugeicons.com/icons/all/education"
+    },
+    {
      "label": "Draft 1",
      "text": "Four worlds, one icon style",
      "score": 8.5
@@ -2317,7 +2713,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons/all/education"
   },
   {
    "id": "showcase-img/creative-2026-12-17/3-medical-duotone.png",
@@ -2330,6 +2726,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/3-medical-duotone.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Medical Icons.\n\nBrowse 1,056 medical icons: https://hugeicons.com/icons/all/medical"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Medical Icons.\nSimple, consistent, versatile.\n\nExplore 1,056 medical icons: https://hugeicons.com/icons/all/medical"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Medical Icons 🩺\n\nStethoscopes, pills, and kits, 1,056 medical icons.\nhttps://hugeicons.com/icons/all/medical"
+    },
+    {
      "label": "Draft 1",
      "text": "Four worlds, one icon style",
      "score": 8.5
@@ -2355,7 +2763,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons/all/medical"
   },
   {
    "id": "showcase-img/creative-2026-12-17/4-gaming-bulk.png",
@@ -2368,6 +2776,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/4-gaming-bulk.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Gaming Icons.\n\nBrowse 1,881 game icons: https://hugeicons.com/icons/all/games"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Gaming Icons.\nSimple, consistent, versatile.\n\nExplore 1,881 game icons: https://hugeicons.com/icons/all/games"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Gaming Icons 🎮\n\nControllers, swords, and trophies, 1,881 game icons.\nhttps://hugeicons.com/icons/all/games"
+    },
+    {
      "label": "Draft 1",
      "text": "Four worlds, one icon style",
      "score": 8.5
@@ -2393,7 +2813,7 @@
      "score": 8
     }
    ],
-   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons/all/games"
   },
   {
    "id": "showcase-img/2026-12-18/1-smart-home-bulk.png",
@@ -2406,6 +2826,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/1-smart-home-bulk.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Smart Home Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Smart Home Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Smart Home Icons 🏡\n\nLocks, cameras, and sensors, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four styles, four worlds",
      "score": 8.5
@@ -2431,7 +2863,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-18/2-fitness-stroke.png",
@@ -2444,6 +2876,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/2-fitness-stroke.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Fitness Icons.\n\nBrowse 627 gym icons: https://hugeicons.com/icons/all/gym"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Fitness Icons.\nSimple, consistent, versatile.\n\nExplore 627 gym icons: https://hugeicons.com/icons/all/gym"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Fitness Icons 💪\n\nDumbbells, yoga, and treadmills, 627 gym icons.\nhttps://hugeicons.com/icons/all/gym"
+    },
+    {
      "label": "Draft 1",
      "text": "Four styles, four worlds",
      "score": 8.5
@@ -2469,7 +2913,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons/all/gym"
   },
   {
    "id": "showcase-img/2026-12-18/3-productivity-duotone.png",
@@ -2482,6 +2926,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/3-productivity-duotone.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "Productivity Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Productivity Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Productivity Icons ✅\n\nCalendars, tasks, and timers, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four styles, four worlds",
      "score": 8.5
@@ -2507,7 +2963,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-18/4-ai-coding-solid.png",
@@ -2520,6 +2976,18 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/4-ai-coding-solid.png",
    "captions": [
     {
+     "label": "@huge_icons style 1",
+     "text": "AI Coding Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "AI Coding Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "AI Coding Icons 🤖\n\nAI, code, and terminals, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    },
+    {
      "label": "Draft 1",
      "text": "Four styles, four worlds",
      "score": 8.5
@@ -2545,7 +3013,7 @@
      "score": 7.5
     }
    ],
-   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/story-20-v3",
@@ -2678,8 +3146,21 @@
      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/20.png"
     }
    ],
-   "captions": [],
-   "context": "Designer icon story slide set, 20 slides (Dec 18, 2026). 613×2048 per slide."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Icon Story.\n\nOne day, told in 20 slides of Hugeicons.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Icon Story.\nMorning to night, slide by slide.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Icon Story 📖\n\n20 slides, one day, all icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer icon story slide set, 20 slides (Dec 18, 2026). 613×2048 per slide.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/story-40-v2",
@@ -2932,8 +3413,21 @@
      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/40.png"
     }
    ],
-   "captions": [],
-   "context": "Designer icon story slide set, 40 slides (Dec 18, 2026). 613×2048 per slide."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Icon Story.\n\nOne day, told in 40 slides of Hugeicons.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Icon Story.\nMorning to night, slide by slide.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Icon Story 📖\n\n40 slides, one day, all icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer icon story slide set, 40 slides (Dec 18, 2026). 613×2048 per slide.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/story-30",
@@ -3126,8 +3620,21 @@
      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/30.png"
     }
    ],
-   "captions": [],
-   "context": "Designer icon story slide set, 30 slides (Dec 18, 2026). 613×2048 per slide."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Icon Story.\n\nOne day, told in 30 slides of Hugeicons.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Icon Story.\nMorning to night, slide by slide.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Icon Story 📖\n\n30 slides, one day, all icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer icon story slide set, 30 slides (Dec 18, 2026). 613×2048 per slide.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/story-one-day/01.png",
@@ -3138,8 +3645,21 @@
    "title": "One Day icon story preview",
    "src": "showcase-img/story-one-day/01.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-one-day/01.png",
-   "captions": [],
-   "context": "Designer icon story preview (Dec 17, 2026)."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "One Day in Icons.\n\nFrom the alarm to bedtime, told with Hugeicons.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "One Day in Icons.\nWake up, work, wind down.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "One Day in Icons ⏰\n\nA whole day, one icon at a time.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer icon story preview (Dec 17, 2026).\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/random-2026-12-16/1-food-solid.png",
@@ -3150,8 +3670,21 @@
    "title": "Food icons — Solid",
    "src": "showcase-img/random-2026-12-16/1-food-solid.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/1-food-solid.png",
-   "captions": [],
-   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Food Icons.\n\nBrowse 1,595 food icons: https://hugeicons.com/icons/all/foods"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Food Icons.\nSimple, consistent, versatile.\n\nExplore 1,595 food icons: https://hugeicons.com/icons/all/foods"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Food Icons 🍽️\n\nFrom pizza to noodles, 1,595 food icons on one grid.\nhttps://hugeicons.com/icons/all/foods"
+    }
+   ],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style.\nCategory link: https://hugeicons.com/icons/all/foods"
   },
   {
    "id": "showcase-img/random-2026-12-16/2-nature-stroke.png",
@@ -3162,8 +3695,21 @@
    "title": "Nature icons — Stroke",
    "src": "showcase-img/random-2026-12-16/2-nature-stroke.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/2-nature-stroke.png",
-   "captions": [],
-   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Nature Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Nature Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Nature Icons 🌿\n\nTrees, leaves, and flowers, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/random-2026-12-16/3-sports-duotone.png",
@@ -3174,8 +3720,21 @@
    "title": "Sports icons — Duotone",
    "src": "showcase-img/random-2026-12-16/3-sports-duotone.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/3-sports-duotone.png",
-   "captions": [],
-   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Sports Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Sports Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Sports Icons 🏆\n\nBalls, trophies, and gloves, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/random-2026-12-16/4-animals-bulk.png",
@@ -3186,8 +3745,21 @@
    "title": "Animals icons — Bulk",
    "src": "showcase-img/random-2026-12-16/4-animals-bulk.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/4-animals-bulk.png",
-   "captions": [],
-   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Animals Icons.\n\nBrowse 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Animals Icons.\nSimple, consistent, versatile.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Animals Icons 🐾\n\nCats, birds, turtles, and more, from a library of 66,000+ icons.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style.\nCategory link: https://hugeicons.com/icons"
   },
   {
    "id": "showcase-img/2026-12-14/1-home.png",
@@ -3354,8 +3926,21 @@
    "title": "Icon grid — Bulk",
    "src": "showcase-img/2026-12-14/1-bulk.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/1-bulk.png",
-   "captions": [],
-   "context": "Designer icon grid style variant (Dec 14, 2026)."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Bulk Icons.\n\nBrowse 6,070 bulk rounded icons: https://hugeicons.com/icons/bulk-rounded"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Bulk Icons.\nSoft layers, solid presence.\n\nExplore 6,070 bulk rounded icons: https://hugeicons.com/icons/bulk-rounded"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Bulk Icons 🧱\n\nLayered fills, 6,070 icons, one clean grid.\nhttps://hugeicons.com/icons/bulk-rounded"
+    }
+   ],
+   "context": "Designer icon grid style variant (Dec 14, 2026).\nCategory link: https://hugeicons.com/icons/bulk-rounded"
   },
   {
    "id": "showcase-img/2026-12-14/2-stroke.png",
@@ -3366,8 +3951,21 @@
    "title": "Icon grid — Stroke",
    "src": "showcase-img/2026-12-14/2-stroke.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/2-stroke.png",
-   "captions": [],
-   "context": "Designer icon grid style variant (Dec 14, 2026)."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Stroke Icons.\n\nBrowse 6,070 stroke rounded icons: https://hugeicons.com/icons/stroke-rounded"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Stroke Icons.\nClean lines, clear meaning.\n\nExplore 6,070 stroke rounded icons: https://hugeicons.com/icons/stroke-rounded"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Stroke Icons ✏️\n\nLight, crisp outlines across 6,070 icons.\nhttps://hugeicons.com/icons/stroke-rounded"
+    }
+   ],
+   "context": "Designer icon grid style variant (Dec 14, 2026).\nCategory link: https://hugeicons.com/icons/stroke-rounded"
   },
   {
    "id": "showcase-img/2026-12-14/3-duotone.png",
@@ -3378,8 +3976,21 @@
    "title": "Icon grid — Duotone",
    "src": "showcase-img/2026-12-14/3-duotone.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/3-duotone.png",
-   "captions": [],
-   "context": "Designer icon grid style variant (Dec 14, 2026)."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Duotone Icons.\n\nBrowse 6,070 duotone rounded icons: https://hugeicons.com/icons/duotone-rounded"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Duotone Icons.\nTwo tones, one style.\n\nExplore 6,070 duotone rounded icons: https://hugeicons.com/icons/duotone-rounded"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Duotone Icons 🎨\n\nTwo shades of depth across 6,070 icons.\nhttps://hugeicons.com/icons/duotone-rounded"
+    }
+   ],
+   "context": "Designer icon grid style variant (Dec 14, 2026).\nCategory link: https://hugeicons.com/icons/duotone-rounded"
   },
   {
    "id": "showcase-img/2026-12-14/4-twotone.png",
@@ -3390,8 +4001,21 @@
    "title": "Icon grid — Twotone",
    "src": "showcase-img/2026-12-14/4-twotone.png",
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/4-twotone.png",
-   "captions": [],
-   "context": "Designer icon grid style variant (Dec 14, 2026)."
+   "captions": [
+    {
+     "label": "@huge_icons style 1",
+     "text": "Twotone Icons.\n\nBrowse 6,070 twotone rounded icons: https://hugeicons.com/icons/twotone-rounded"
+    },
+    {
+     "label": "@huge_icons style 2",
+     "text": "Twotone Icons.\nSubtle contrast, same grid.\n\nExplore 6,070 twotone rounded icons: https://hugeicons.com/icons/twotone-rounded"
+    },
+    {
+     "label": "@huge_icons style 3",
+     "text": "Twotone Icons 🌗\n\nA softer second tone across 6,070 icons.\nhttps://hugeicons.com/icons/twotone-rounded"
+    }
+   ],
+   "context": "Designer icon grid style variant (Dec 14, 2026).\nCategory link: https://hugeicons.com/icons/twotone-rounded"
   }
  ]
 }

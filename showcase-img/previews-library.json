@@ -1,8 +1,168 @@
 {
  "version": 1,
- "updated": "2026-12-24T03:53:03.250Z",
+ "updated": "2026-12-24T05:12:36.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 15 · Showcase",
+   "slotKey": "Slot 15 · Showcase",
+   "title": "Real Estate & Home · Stroke Sharp",
+   "src": "showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four categories, four Hugeicons styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "One library, four very different styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Sharp, Bulk, Duotone, Solid, same grid.",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Built for real estate, design, crypto, logistics.",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every style stays crisp at 4x.",
+     "score": 8
+    }
+   ],
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "todaySlot": "15"
+  },
+  {
+   "id": "showcase-img/2026-12-24/extra-2-design-bulk-standard.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 15 · Showcase",
+   "slotKey": "Slot 15 · Showcase",
+   "title": "Design & Typography · Bulk Standard (v4.5.1)",
+   "src": "showcase-img/2026-12-24/extra-2-design-bulk-standard.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four categories, four Hugeicons styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "One library, four very different styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Sharp, Bulk, Duotone, Solid, same grid.",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Built for real estate, design, crypto, logistics.",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every style stays crisp at 4x.",
+     "score": 8
+    }
+   ],
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "todaySlot": "15"
+  },
+  {
+   "id": "showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 15 · Showcase",
+   "slotKey": "Slot 15 · Showcase",
+   "title": "Crypto & Web3 · Duotone Standard",
+   "src": "showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four categories, four Hugeicons styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "One library, four very different styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Sharp, Bulk, Duotone, Solid, same grid.",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Built for real estate, design, crypto, logistics.",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every style stays crisp at 4x.",
+     "score": 8
+    }
+   ],
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "todaySlot": "15"
+  },
+  {
+   "id": "showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 15 · Showcase",
+   "slotKey": "Slot 15 · Showcase",
+   "title": "Shipping & Logistics · Solid Rounded",
+   "src": "showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four categories, four Hugeicons styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "One library, four very different styles.",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Sharp, Bulk, Duotone, Solid, same grid.",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Built for real estate, design, crypto, logistics.",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every style stays crisp at 4x.",
+     "score": 8
+    }
+   ],
+   "context": "Extra 4-image showcase (Slot 15): 4 fresh categories, each in a different Hugeicons style.\n1) Stroke Sharp — Real Estate & Home\n2) Bulk Standard — Design & Typography\n3) Duotone Standard — Crypto & Web3\n4) Solid Rounded — Shipping & Logistics\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Real Estate & Home · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-1-real-estate-stroke-sharp.png\n   Icons: Home03, Building03, House01, Door01, BedSingle01, Sofa01, Key02, Bathtub01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402\n2. Design & Typography · Bulk Standard (v4.5.1): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-2-design-bulk-standard.png\n   Icons: PaintBoard, PenTool01, Colors, TextFont, Crop, Ruler, MagicWand01, Artboard\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442\n3. Crypto & Web3 · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-3-crypto-duotone-standard.png\n   Icons: BitcoinEllipse, Blockchain01, CoinsBitcoin, BitcoinWallet, ShieldKey, QrCode, EthereumEllipse, BitcoinReceive\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477\n4. Shipping & Logistics · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/extra-4-logistics-solid-rounded.png\n   Icons: DeliveryTruck01, Package, ContainerTruck, CargoShip, Airplane01, Route01, DeliveryBox01, Global\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-extra-slot-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-442 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-477 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6527-519",
+   "todaySlot": "15"
+  },
   {
    "id": "showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png",
    "date": "2026-12-24",

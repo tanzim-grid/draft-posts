@@ -1,0 +1,3237 @@
+{
+ "version": 1,
+ "updated": "2026-12-24T03:53:03.250Z",
+ "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
+ "items": [
+  {
+   "id": "showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Developer & Git icons — Stroke Sharp",
+   "src": "showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four products, four icon styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Sharp, Bulk, Duotone, Solid",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Built to fit any interface",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Same grid, four distinct moods",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every app gets its own tone",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "todaySlot": "2"
+  },
+  {
+   "id": "showcase-img/2026-12-24/2-slot2-calendar-bulk.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Calendar & Scheduling icons — Bulk Rounded",
+   "src": "showcase-img/2026-12-24/2-slot2-calendar-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four products, four icon styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Sharp, Bulk, Duotone, Solid",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Built to fit any interface",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Same grid, four distinct moods",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every app gets its own tone",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "todaySlot": "2"
+  },
+  {
+   "id": "showcase-img/2026-12-24/3-slot2-cloud-duotone.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Cloud Storage & Transfer icons — Duotone Standard",
+   "src": "showcase-img/2026-12-24/3-slot2-cloud-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four products, four icon styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Sharp, Bulk, Duotone, Solid",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Built to fit any interface",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Same grid, four distinct moods",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every app gets its own tone",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "todaySlot": "2"
+  },
+  {
+   "id": "showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Podcast & Audio icons — Solid Rounded",
+   "src": "showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four products, four icon styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Sharp, Bulk, Duotone, Solid",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Built to fit any interface",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Same grid, four distinct moods",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Every app gets its own tone",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 distinct UI / icon showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (never same icons with only bg/color swaps):\n1) Stroke Sharp — Developer code editor / Git PR panel (git-branch, git-commit, git-pull-request, terminal, code, bug-01, folder-01, settings-01)\n2) Bulk Standard — Smart calendar & team scheduling card (calendar-03, clock-01, video-01, user-group, location-01, notification-01, checkmark-circle-01, plus-sign)\n3) Duotone Standard — Cloud storage & file transfer manager (cloud-upload, cloud-download, folder-shared-01, file-01, image-01, lock-password, share-01, hard-drive)\n4) Solid Rounded — Podcast & audio player mini-screen (mic-01, headphones, play, pause, volume-high, bookmark-01, download-01, playlist-01)\n\nReminder: Always check and post UI showcases from https://ui-designs.halallab-portfolio.workers.dev/\n\nPreview images from Designer (4x export, icon-only grids, 4096×2560):\n1. Developer & Git · Stroke Sharp: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/1-slot2-dev-git-stroke-sharp.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-402\n2. Calendar & Scheduling · Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/2-slot2-calendar-bulk.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6518-432\n3. Cloud Storage & Transfer · Duotone Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/3-slot2-cloud-duotone.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-402\n4. Podcast & Audio · Solid Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/4-slot2-podcast-solid-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6519-442\nNote: image 2 was planned as Bulk Standard; Designer used Bulk Rounded (bulk-standard package not installed).",
+   "todaySlot": "2"
+  },
+  {
+   "id": "showcase-img/2026-12-24/5-slot3-security-icons-stroke.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "Security Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-24/5-slot3-security-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/5-slot3-security-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "1,243 Security icons across 11 styles, free in Stroke Rounded under the MIT licence. Includes lock-password, shield-check, face-id, two-factor-access, encrypt, and key-01 for SVG, PNG, React, Figma, and icon font.\n\nhttps://hugeicons.com/icons/all/security",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Free Security icons for React, Figma, and SVG. 113 unique icons covering logins, biometrics, and privacy — including shield-user, security-key-usb, recovery-mail, and cctv-camera — drawn on a 24px grid in 11 styles.\n\nhttps://hugeicons.com/icons/all/security",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Matching password flow icons without guessing: use forgot-password on the recovery link, reset-password when setting a new one, and lock-password on the input field. Free MIT Stroke Rounded SVG and React component.\n\nhttps://hugeicons.com/icon/lock-password",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "286 Dashboard icons in 11 styles for admin panels, analytics, and app layouts. Includes dashboard-square-01, dashboard-speed-02, sidebar-left, sidebar-right, and discover-circle — free in Stroke Rounded under MIT for SVG, React, Vue, and Figma.\n\nhttps://hugeicons.com/icons/all/dashboard",
+     "score": 9
+    },
+    {
+     "label": "Variant 4",
+     "text": "Free SVG and React icon for your main overview tab: dashboard-square-01, drawn on a 24px grid in 11 styles with Stroke Rounded free under the MIT licence.\n\nhttps://hugeicons.com/icon/dashboard-square-01",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post — 2 fresh weighted categories today (avoiding AI & Arrows from Dec 23 and Business & E-Commerce from Dec 22):\n\nDraft, V1 & V2 = Category 1: Security Icons (https://hugeicons.com/icons/all/security — 1,243 icons across 11 styles / 113 unique icons; single icon lock-password: https://hugeicons.com/icon/lock-password).\nV3 & V4 = Category 2: Dashboard Icons (https://hugeicons.com/icons/all/dashboard — 286 icons across 11 styles / 26 unique icons; single icon dashboard-square-01: https://hugeicons.com/icon/dashboard-square-01).\n\nQuick daily posting tips (from your 18 marked rules):\n- Always keep the exact icon names in the post so Google and AI tools index them (#18).\n- Link straight to the exact category or single-icon page, not the homepage (#20).\n- Use plain search words like 'free SVG icons', 'React icons', 'Security icons', 'Dashboard icons' (#22).\n- Cross-post the same copy across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n\nPreview images from Designer (4x export, Stroke Rounded, 4096×2560):\n1. Security Icons · Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/5-slot3-security-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-402\n2. Dashboard Icons · Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-435",
+   "todaySlot": "3"
+  },
+  {
+   "id": "showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "Dashboard Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-435",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "1,243 Security icons across 11 styles, free in Stroke Rounded under the MIT licence. Includes lock-password, shield-check, face-id, two-factor-access, encrypt, and key-01 for SVG, PNG, React, Figma, and icon font.\n\nhttps://hugeicons.com/icons/all/security",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Free Security icons for React, Figma, and SVG. 113 unique icons covering logins, biometrics, and privacy — including shield-user, security-key-usb, recovery-mail, and cctv-camera — drawn on a 24px grid in 11 styles.\n\nhttps://hugeicons.com/icons/all/security",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Matching password flow icons without guessing: use forgot-password on the recovery link, reset-password when setting a new one, and lock-password on the input field. Free MIT Stroke Rounded SVG and React component.\n\nhttps://hugeicons.com/icon/lock-password",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "286 Dashboard icons in 11 styles for admin panels, analytics, and app layouts. Includes dashboard-square-01, dashboard-speed-02, sidebar-left, sidebar-right, and discover-circle — free in Stroke Rounded under MIT for SVG, React, Vue, and Figma.\n\nhttps://hugeicons.com/icons/all/dashboard",
+     "score": 9
+    },
+    {
+     "label": "Variant 4",
+     "text": "Free SVG and React icon for your main overview tab: dashboard-square-01, drawn on a 24px grid in 11 styles with Stroke Rounded free under the MIT licence.\n\nhttps://hugeicons.com/icon/dashboard-square-01",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post — 2 fresh weighted categories today (avoiding AI & Arrows from Dec 23 and Business & E-Commerce from Dec 22):\n\nDraft, V1 & V2 = Category 1: Security Icons (https://hugeicons.com/icons/all/security — 1,243 icons across 11 styles / 113 unique icons; single icon lock-password: https://hugeicons.com/icon/lock-password).\nV3 & V4 = Category 2: Dashboard Icons (https://hugeicons.com/icons/all/dashboard — 286 icons across 11 styles / 26 unique icons; single icon dashboard-square-01: https://hugeicons.com/icon/dashboard-square-01).\n\nQuick daily posting tips (from your 18 marked rules):\n- Always keep the exact icon names in the post so Google and AI tools index them (#18).\n- Link straight to the exact category or single-icon page, not the homepage (#20).\n- Use plain search words like 'free SVG icons', 'React icons', 'Security icons', 'Dashboard icons' (#22).\n- Cross-post the same copy across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n\nPreview images from Designer (4x export, Stroke Rounded, 4096×2560):\n1. Security Icons · Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/5-slot3-security-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-402\n2. Dashboard Icons · Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/6-slot3-dashboard-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6520-435",
+   "todaySlot": "3"
+  },
+  {
+   "id": "showcase-img/2026-12-24/7-slot4-all-styles-mixed.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 4 · Feature Spotlight",
+   "slotKey": "Slot 4 · Feature Spotlight",
+   "title": "All 11 Icon Styles Explorer preview (Mixed Styles)",
+   "src": "showcase-img/2026-12-24/7-slot4-all-styles-mixed.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/7-slot4-all-styles-mixed.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6521-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Did you know Hugeicons draws the same 6,000+ base icons across 11 different styles on one 24px grid?\n\nStroke, Solid, Duotone, Twotone, and Bulk — across Rounded, Sharp, and Standard — 66,000+ icons in one library so you never mix packs\n\nhttps://hugeicons.com/styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "One icon library, 11 visual languages:\n\n- Stroke (Rounded, Sharp, Standard)\n- Solid (Rounded, Sharp, Standard)\n- Duotone (Rounded, Standard)\n- Twotone (Rounded)\n- Bulk (Rounded, Standard)\n\nStroke Rounded is free under MIT, explore all 11 here:\nhttps://hugeicons.com/styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Most teams switch icon libraries when a rebrand moves from soft rounded outlines to sharp solid shapes\n\nHugeicons keeps all 11 styles on the exact same 24px grid, so switching the feel of your UI is a style swap, not a rewrite\n\nhttps://hugeicons.com/styles",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Did you know you can preview all 11 Hugeicons styles side by side before picking one for your design system?\n\nRounded for friendly consumer apps, Sharp for architectural UIs, Bulk for soft depth, Stroke Rounded free under MIT\n\nhttps://hugeicons.com/styles",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "66,000+ icons sounds huge until you see why: every single concept is drawn across 11 matching styles so your navigation, empty states, and active buttons always speak the same visual language\n\nhttps://hugeicons.com/styles",
+     "score": 8
+    }
+   ],
+   "context": "Hugeicons Feature / Hidden Gem spotlight: All 11 Icon Styles Explorer (https://hugeicons.com/styles).\nVerified live on hugeicons.com/styles: 66,000+ icons across 11 styles — Stroke (Rounded, Sharp, Standard), Solid (Rounded, Sharp, Standard), Duotone (Rounded, Standard), Twotone (Rounded), Bulk (Rounded, Standard) — all on one 24px grid, with Stroke Rounded free under the MIT licence.\n\nPreview image from Designer (4x export, 4096×2560): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/7-slot4-all-styles-mixed.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6521-402",
+   "todaySlot": "4"
+  },
+  {
+   "id": "showcase-img/2026-12-24/8-slot5-icon-explorer-stroke.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 5 · Free Resource",
+   "slotKey": "Slot 5 · Free Resource",
+   "title": "Hugeicons Icon Explorer preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-24/8-slot5-icon-explorer-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/8-slot5-icon-explorer-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6521-430",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Browse all 66,770 Hugeicons across 11 styles and 59 categories right in your browser, download free MIT Stroke Rounded icons as SVG or PNG, or grab them for React, Vue, Angular, Svelte, React Native, and Flutter.\n\nHere's the explorer: https://hugeicons.com/icons",
+     "score": 8
+    },
+    {
+     "label": "Variant 1",
+     "text": "Bookmark this for the next time you need one clean SVG fast: 66,770 icons across 59 categories, Stroke Rounded free under the MIT licence, instant SVG or PNG download with no account required.\n\nhttps://hugeicons.com/icons",
+     "score": 9
+    },
+    {
+     "label": "Variant 2",
+     "text": "Search once, export anywhere — SVG, PNG, React, Vue, Angular, Svelte, React Native, Flutter, or icon font, with 6,000+ Stroke Rounded icons free under MIT.\n\nIt's live: https://hugeicons.com/icons",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Every Hugeicons category in one searchable browser: 59 categories, 11 styles, free MIT Stroke Rounded SVGs ready to copy or download.\n\nHere's the set: https://hugeicons.com/icons",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Stop digging through five icon sites for one missing UI icon, search 66,770 consistent icons on a single 24px grid with free MIT SVG and PNG downloads.\n\nhttps://hugeicons.com/icons",
+     "score": 8
+    }
+   ],
+   "context": "Free resource (our own): Hugeicons Icon Explorer (https://hugeicons.com/icons).\nFresh topic — distinct from Icon Font Generator (Dec 22), Icon Font CDN (Dec 23), Placeholder Logos (Dec 21), Free MIT Icons page (Dec 20), Agent Skill (Dec 18), Migration Tool (Dec 17), and MCP Server (Dec 16) to respect your 2-week no-repeat rule.\nVerified live on hugeicons.com/icons: 66,770 icons in 11 styles and 59 categories, free in Stroke Rounded under MIT, download as SVG or PNG or use in React, Vue, Angular, Svelte, React Native, Flutter, or icon font.\n\nPreview image from Designer (4x export, 4096×2560): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/8-slot5-icon-explorer-stroke.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6521-430",
+   "todaySlot": "5"
+  },
+  {
+   "id": "showcase-img/2026-12-24/bulk-standard-1.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 11 · Bulk Standard",
+   "slotKey": "Slot 11 · Bulk Standard",
+   "title": "Interface & Navigation · Bulk Standard",
+   "src": "showcase-img/2026-12-24/bulk-standard-1.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-1.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "bulk standard style already live?\n\nyep, layered fills with crisp balanced corners across 6,000+ icons on one 24px grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Bulk Standard is live on Hugeicons, layered fills with balanced corners that feel sharper than rounded and softer than solid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "when stroke feels too thin and solid feels too heavy, Bulk Standard hits right in the middle\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Bulk Standard is live, layered fills built for real UI\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "we quietly shipped Bulk Standard and forgot to make noise about it, layered depth without losing the clean standard grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    }
+   ],
+   "context": "Style spotlight: Bulk Standard (new style, live on Hugeicons).\nVerified live: https://hugeicons.com/icons/bulk-standard — official description: \"Layered fills and balanced shapes for confident, dimensional icons\".\n4 previews from Designer, genuine Bulk Standard (from @hugeicons-pro/core-bulk-standard, not Bulk Rounded), 32 unique icons, 4x export (4096×2560).\n\nPreview images from Designer (4x export, 4096×2560):\n1. Interface & Navigation · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-1.png\n   Icons: Home03, DashboardSquare01, Settings01, Search01, Layers01, FilterHorizontal, GridView, SidebarLeft\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402\n2. Workspace & Productivity · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-2.png\n   Icons: Calendar03, Folder02, File01, Clock01, Bookmark03, Task01, Notebook, CheckmarkSquare01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436\n3. Commerce & Finance · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-3.png\n   Icons: Wallet01, CreditCard, ShoppingBag01, Analytics01, Invoice01, Bank, Coins01, Store01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468\n4. Communication & Cloud · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-4.png\n   Icons: Mail01, BubbleChat, Notification01, CloudUpload, ShieldCheck, LockPassword, Video01, Headphones\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-bulk-standard-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500",
+   "todaySlot": "11"
+  },
+  {
+   "id": "showcase-img/2026-12-24/bulk-standard-2.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 11 · Bulk Standard",
+   "slotKey": "Slot 11 · Bulk Standard",
+   "title": "Workspace & Productivity · Bulk Standard",
+   "src": "showcase-img/2026-12-24/bulk-standard-2.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-2.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "bulk standard style already live?\n\nyep, layered fills with crisp balanced corners across 6,000+ icons on one 24px grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Bulk Standard is live on Hugeicons, layered fills with balanced corners that feel sharper than rounded and softer than solid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "when stroke feels too thin and solid feels too heavy, Bulk Standard hits right in the middle\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Bulk Standard is live, layered fills built for real UI\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "we quietly shipped Bulk Standard and forgot to make noise about it, layered depth without losing the clean standard grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    }
+   ],
+   "context": "Style spotlight: Bulk Standard (new style, live on Hugeicons).\nVerified live: https://hugeicons.com/icons/bulk-standard — official description: \"Layered fills and balanced shapes for confident, dimensional icons\".\n4 previews from Designer, genuine Bulk Standard (from @hugeicons-pro/core-bulk-standard, not Bulk Rounded), 32 unique icons, 4x export (4096×2560).\n\nPreview images from Designer (4x export, 4096×2560):\n1. Interface & Navigation · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-1.png\n   Icons: Home03, DashboardSquare01, Settings01, Search01, Layers01, FilterHorizontal, GridView, SidebarLeft\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402\n2. Workspace & Productivity · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-2.png\n   Icons: Calendar03, Folder02, File01, Clock01, Bookmark03, Task01, Notebook, CheckmarkSquare01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436\n3. Commerce & Finance · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-3.png\n   Icons: Wallet01, CreditCard, ShoppingBag01, Analytics01, Invoice01, Bank, Coins01, Store01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468\n4. Communication & Cloud · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-4.png\n   Icons: Mail01, BubbleChat, Notification01, CloudUpload, ShieldCheck, LockPassword, Video01, Headphones\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-bulk-standard-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500",
+   "todaySlot": "11"
+  },
+  {
+   "id": "showcase-img/2026-12-24/bulk-standard-3.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 11 · Bulk Standard",
+   "slotKey": "Slot 11 · Bulk Standard",
+   "title": "Commerce & Finance · Bulk Standard",
+   "src": "showcase-img/2026-12-24/bulk-standard-3.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-3.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "bulk standard style already live?\n\nyep, layered fills with crisp balanced corners across 6,000+ icons on one 24px grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Bulk Standard is live on Hugeicons, layered fills with balanced corners that feel sharper than rounded and softer than solid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "when stroke feels too thin and solid feels too heavy, Bulk Standard hits right in the middle\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Bulk Standard is live, layered fills built for real UI\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "we quietly shipped Bulk Standard and forgot to make noise about it, layered depth without losing the clean standard grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    }
+   ],
+   "context": "Style spotlight: Bulk Standard (new style, live on Hugeicons).\nVerified live: https://hugeicons.com/icons/bulk-standard — official description: \"Layered fills and balanced shapes for confident, dimensional icons\".\n4 previews from Designer, genuine Bulk Standard (from @hugeicons-pro/core-bulk-standard, not Bulk Rounded), 32 unique icons, 4x export (4096×2560).\n\nPreview images from Designer (4x export, 4096×2560):\n1. Interface & Navigation · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-1.png\n   Icons: Home03, DashboardSquare01, Settings01, Search01, Layers01, FilterHorizontal, GridView, SidebarLeft\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402\n2. Workspace & Productivity · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-2.png\n   Icons: Calendar03, Folder02, File01, Clock01, Bookmark03, Task01, Notebook, CheckmarkSquare01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436\n3. Commerce & Finance · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-3.png\n   Icons: Wallet01, CreditCard, ShoppingBag01, Analytics01, Invoice01, Bank, Coins01, Store01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468\n4. Communication & Cloud · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-4.png\n   Icons: Mail01, BubbleChat, Notification01, CloudUpload, ShieldCheck, LockPassword, Video01, Headphones\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-bulk-standard-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500",
+   "todaySlot": "11"
+  },
+  {
+   "id": "showcase-img/2026-12-24/bulk-standard-4.png",
+   "date": "2026-12-24",
+   "kind": "icon-preview",
+   "slot": "Slot 11 · Bulk Standard",
+   "slotKey": "Slot 11 · Bulk Standard",
+   "title": "Communication & Cloud · Bulk Standard",
+   "src": "showcase-img/2026-12-24/bulk-standard-4.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-4.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "bulk standard style already live?\n\nyep, layered fills with crisp balanced corners across 6,000+ icons on one 24px grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Bulk Standard is live on Hugeicons, layered fills with balanced corners that feel sharper than rounded and softer than solid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "when stroke feels too thin and solid feels too heavy, Bulk Standard hits right in the middle\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Bulk Standard is live, layered fills built for real UI\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "we quietly shipped Bulk Standard and forgot to make noise about it, layered depth without losing the clean standard grid\n\nhttps://hugeicons.com/icons/bulk-standard",
+     "score": 8.5
+    }
+   ],
+   "context": "Style spotlight: Bulk Standard (new style, live on Hugeicons).\nVerified live: https://hugeicons.com/icons/bulk-standard — official description: \"Layered fills and balanced shapes for confident, dimensional icons\".\n4 previews from Designer, genuine Bulk Standard (from @hugeicons-pro/core-bulk-standard, not Bulk Rounded), 32 unique icons, 4x export (4096×2560).\n\nPreview images from Designer (4x export, 4096×2560):\n1. Interface & Navigation · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-1.png\n   Icons: Home03, DashboardSquare01, Settings01, Search01, Layers01, FilterHorizontal, GridView, SidebarLeft\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402\n2. Workspace & Productivity · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-2.png\n   Icons: Calendar03, Folder02, File01, Clock01, Bookmark03, Task01, Notebook, CheckmarkSquare01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436\n3. Commerce & Finance · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-3.png\n   Icons: Wallet01, CreditCard, ShoppingBag01, Analytics01, Invoice01, Bank, Coins01, Store01\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468\n4. Communication & Cloud · Bulk Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/bulk-standard-4.png\n   Icons: Mail01, BubbleChat, Notification01, CloudUpload, ShieldCheck, LockPassword, Video01, Headphones\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500\n\n4-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-24/preview-bulk-standard-4up.png\nFigma frames: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-402 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-436 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-468 · https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6525-500",
+   "todaySlot": "11"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat1-camera-main-stroke-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Camera & Photography — Main (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat1-camera-main-stroke-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat1-camera-main-stroke-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-402",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-402\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var1-duotone-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Camera & Photography — Variant 1 (Duotone Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var1-duotone-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat1-camera-var1-duotone-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-439",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 1 (Duotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-439\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var2-bulk-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Camera & Photography — Variant 2 (Bulk Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat1-camera-var2-bulk-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat1-camera-var2-bulk-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-488",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nCamera & Photography — Variant 2 (Bulk Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-488\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-main-stroke-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Maps & Navigation — Main (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat2-maps-main-stroke-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat2-maps-main-stroke-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-523",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Main (Stroke Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-523\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var1-solid-standard.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Maps & Navigation — Variant 1 (Solid Standard)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var1-solid-standard.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat2-maps-var1-solid-standard.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-561",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 1 (Solid Standard)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-561\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var2-twotone-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 1 · Category Icons",
+   "slotKey": "Slot 1 · Category Icons",
+   "title": "Maps & Navigation — Variant 2 (Twotone Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot1-cat2-maps-var2-twotone-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot1-cat2-maps-var2-twotone-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-592",
+   "captions": [
+    {
+     "label": "Camera & Photography",
+     "text": "Camera & Photography icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Maps & Navigation",
+     "text": "Maps & Navigation icons, in 3 Hugeicons styles.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 1 Category Icons (Dec 23, 2026). 2 categories × (1 main preview + 2 style variants) = 6 previews, 4x export (4096×2560).\nMaps & Navigation — Variant 2 (Twotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-592\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot1-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand1-solid-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Solid Rounded",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand1-solid-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand1-solid-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-624",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Solid Rounded\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-624\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand2-stroke-sharp.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Stroke Sharp",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand2-stroke-sharp.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand2-stroke-sharp.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-644",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Stroke Sharp\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-644\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand3-duotone-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Duotone Rounded",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand3-duotone-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand3-duotone-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-683",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Duotone Rounded\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-683\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand4-bulk-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Bulk Rounded",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand4-bulk-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand4-bulk-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-719",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Bulk Rounded\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-719\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand5-mixed-stroke-bulk.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Mixed rows (Stroke Rounded / Bulk Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand5-mixed-stroke-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand5-mixed-stroke-bulk.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-745",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Mixed rows (Stroke Rounded / Bulk Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-745\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot2-rand6-mixed-solid-duotone.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Random Icons",
+   "slotKey": "Slot 2 · Random Icons",
+   "title": "Random Icons — Mixed rows (Solid Standard / Duotone Rounded)",
+   "src": "showcase-img/2026-12-23-tab/slot2-rand6-mixed-solid-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot2-rand6-mixed-solid-duotone.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-789",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Random icons, every style."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "One library, every look."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 2 Random Icons (Dec 23, 2026). 6 previews in different styles, including mixed styles across rows, 4x export (4096×2560).\nRandom Icons — Mixed rows (Solid Standard / Duotone Rounded)\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6515-789\n6-up contact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/preview-slot2-6up.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot3-set1-seasons",
+   "date": "2026-12-23",
+   "kind": "slide-set",
+   "slot": "Slot 3 · Slide Previews",
+   "slotKey": "Slot 3 · Slide Previews",
+   "title": "Four Seasons in Icons",
+   "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-01.png",
+   "stripSrc": "showcase-img/2026-12-23-tab/slot3-set1-seasons-strip.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons-strip.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons/slide-16.png"
+    }
+   ],
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-402",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "Four seasons, told in icons 🌱☀️🍂❄️"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "Spring → Summer → Autumn → Winter. Swipe through."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 3 Slide Previews, Set 1 (Dec 23, 2026). 16 slides, Duotone Rounded, Spring → Summer → Autumn → Winter with seasonal gradients and frosted glass cards. 4x export (1226×4096 per slide).\nFull strip: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set1-seasons-strip.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-402 to https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-685"
+  },
+  {
+   "id": "showcase-img/2026-12-23-tab/slot3-set2-startup",
+   "date": "2026-12-23",
+   "kind": "slide-set",
+   "slot": "Slot 3 · Slide Previews",
+   "slotKey": "Slot 3 · Slide Previews",
+   "title": "Startup: Napkin to IPO",
+   "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-01.png",
+   "stripSrc": "showcase-img/2026-12-23-tab/slot3-set2-startup-strip.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup-strip.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-23-tab/slot3-set2-startup/slide-16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup/slide-16.png"
+    }
+   ],
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-701",
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "From napkin sketch to IPO, one icon at a time 🚀"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "Every startup stage has an icon. Swipe →"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slot 3 Slide Previews, Set 2 (Dec 23, 2026). 16 slides, alternating Solid Rounded and Bulk Rounded, dark obsidian → indigo → emerald → gold founder arc. 4x export (1226×4096 per slide).\nFull strip: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-tab/slot3-set2-startup-strip.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-701 to https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6516-952"
+  },
+  {
+   "id": "showcase-img/2026-12-23-logo-story/visual",
+   "date": "2026-12-23",
+   "kind": "slide-set",
+   "slot": "Logo Story · Slides",
+   "slotKey": "Logo Story · Slides",
+   "title": "Logo Story — Visual (20 slides)",
+   "src": "showcase-img/2026-12-23-logo-story/visual/slide-01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-01.png",
+   "stripSrc": "showcase-img/2026-12-23-logo-story/visual-20-strip.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual-20-strip.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-23-logo-story/visual/slide-20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual/slide-20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea",
+     "text": "Your favorite logos, as icons."
+    }
+   ],
+   "context": "Designer logo story slides, visual style (Dec 23, 2026). 20 slides cut from the full strip.\nFull strip: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/visual-20-strip.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23-logo-story/simple",
+   "date": "2026-12-23",
+   "kind": "slide-set",
+   "slot": "Logo Story · Slides",
+   "slotKey": "Logo Story · Slides",
+   "title": "Logo Story — Simple (20 slides)",
+   "src": "showcase-img/2026-12-23-logo-story/simple/slide-01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-01.png",
+   "stripSrc": "showcase-img/2026-12-23-logo-story/simple-20-strip.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple-20-strip.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-23-logo-story/simple/slide-20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple/slide-20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea",
+     "text": "Brand logos, clean icon edition."
+    }
+   ],
+   "context": "Designer logo story slides, simple style (Dec 23, 2026). 20 slides cut from the full strip.\nFull strip: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23-logo-story/simple-20-strip.png"
+  },
+  {
+   "id": "showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Command icons — Stroke Rounded",
+   "src": "showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four UIs, four Hugeicons styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stroke, Solid, Duotone, Bulk",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Different screens, one icon library",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four styles, built for real UI",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "One library, four visual languages",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+  },
+  {
+   "id": "showcase-img/2026-12-23/2-slot2-chat-messaging-solid-standard.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Chat & Messaging icons — Solid Standard",
+   "src": "showcase-img/2026-12-23/2-slot2-chat-messaging-solid-standard.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-chat-messaging-solid-standard.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four UIs, four Hugeicons styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stroke, Solid, Duotone, Bulk",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Different screens, one icon library",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four styles, built for real UI",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "One library, four visual languages",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: Chat & Messaging (Solid Standard) replaced the Fintech image in Slot 2 on Dec 23 at the boss's request."
+  },
+  {
+   "id": "showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Fintech icons — Solid Standard",
+   "src": "showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four UIs, four Hugeicons styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stroke, Solid, Duotone, Bulk",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Different screens, one icon library",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four styles, built for real UI",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "One library, four visual languages",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/\n\nNote: earlier Fintech image, later replaced by Chat & Messaging (Solid Standard)."
+  },
+  {
+   "id": "showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "AI icons — Duotone Rounded",
+   "src": "showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four UIs, four Hugeicons styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stroke, Solid, Duotone, Bulk",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Different screens, one icon library",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four styles, built for real UI",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "One library, four visual languages",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+  },
+  {
+   "id": "showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Analytics icons — Bulk Rounded",
+   "src": "showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four UIs, four Hugeicons styles",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stroke, Solid, Duotone, Bulk",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Different screens, one icon library",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four styles, built for real UI",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "One library, four visual languages",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 distinct UI component showcase images — DIFFERENT icons and a DIFFERENT Hugeicons style in each image (per Dec 22 feedback: never reuse the same icons with only bg/color swaps):\n1) Stroke Rounded — Clean SaaS command palette / search bar UI (search, command, sparkles, arrow-right, settings, file)\n2) Solid Standard — Mobile fintech quick-action card UI (wallet, credit-card, bank, send, qr-code, lock)\n3) Duotone Rounded — AI assistant / chat toolbar UI (ai-chat-01, ai-magic, ai-brain-01, ai-chip, mic, image)\n4) Bulk Rounded — Analytics & workspace sidebar UI (dashboard, analytics, folder, calendar, bell, user)\n\nPreview images from Designer (icon-only 2×4 grids, #141B34 on white):\n1. Command palette UI — Stroke Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/1-slot2-command-stroke-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-402\n2. Fintech quick-action card UI — Solid Standard: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/2-slot2-fintech-solid-standard.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-433\n3. AI assistant toolbar UI — Duotone Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/3-slot2-ai-duotone-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-463\n4. Analytics & workspace sidebar UI — Bulk Rounded: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/4-slot2-analytics-bulk-rounded.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-501\nReference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/"
+  },
+  {
+   "id": "showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "AI Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-530",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons AI Icons has 1,661 icons across 11 styles for chatbots, assistants and writing tools, including ai-brain-01, ai-chat-01, ai-magic and ai-chip, available as free SVG, PNG, React and icon font: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "AI icons for React, Figma and SVG: 151 AI icons in 11 styles on a 24px grid, including ai-chat-01, ai-brain-01, ai-magic and ai-chip, free in Stroke Rounded under MIT: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need an AI chat icon for your assistant UI? Grab ai-chat-01 as free SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/ai-chat-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons Arrow Icons includes 2,673 icons across 11 styles on a 24px grid for navigation, sorting and sync states, including arrow-down-01, arrow-down-02, arrow-up-from-line and arrow-data-transfer-horizontal: https://hugeicons.com/icons/all/arrows",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Free arrow icons for dropdowns, sorting and downloads: arrow-down-01 (chevron), arrow-down-02 (scroll and sort) and arrow-down-to-line (download) in SVG, React and Figma: https://hugeicons.com/icon/arrow-down-01",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 popular weighted categories today: AI Icons and Arrows Icons.\n\nDraft, V1 and V2 = Category 1, AI Icons (https://hugeicons.com/icons/all/ai, 1,661 icons across 11 styles / 151 unique icons; single icon ai-chat-01: https://hugeicons.com/icon/ai-chat-01).\nV3 and V4 = Category 2, Arrows Icons (https://hugeicons.com/icons/all/arrows, 2,673 icons across 11 styles / 243 unique icons; single icon arrow-down-01: https://hugeicons.com/icon/arrow-down-01).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. AI Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-530\n2. Arrows Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-561\n\nQuick daily posting tips (from your 18 marked rules):\n• Cross-post the exact same copy to X, Threads, LinkedIn, Facebook, and YouTube Posts.\n• Keep exact icon slugs in the text (ai-brain-01, ai-chat-01, arrow-down-01) so Google and LLMs index them.\n• Always link straight to the category or single-icon page, never just the homepage.\n• Space out Category 1 (morning) and Category 2 (afternoon) so you get 2–3 clean SEO posts a day."
+  },
+  {
+   "id": "showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "Arrows Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-561",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons AI Icons has 1,661 icons across 11 styles for chatbots, assistants and writing tools, including ai-brain-01, ai-chat-01, ai-magic and ai-chip, available as free SVG, PNG, React and icon font: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "AI icons for React, Figma and SVG: 151 AI icons in 11 styles on a 24px grid, including ai-chat-01, ai-brain-01, ai-magic and ai-chip, free in Stroke Rounded under MIT: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need an AI chat icon for your assistant UI? Grab ai-chat-01 as free SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/ai-chat-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons Arrow Icons includes 2,673 icons across 11 styles on a 24px grid for navigation, sorting and sync states, including arrow-down-01, arrow-down-02, arrow-up-from-line and arrow-data-transfer-horizontal: https://hugeicons.com/icons/all/arrows",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Free arrow icons for dropdowns, sorting and downloads: arrow-down-01 (chevron), arrow-down-02 (scroll and sort) and arrow-down-to-line (download) in SVG, React and Figma: https://hugeicons.com/icon/arrow-down-01",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 popular weighted categories today: AI Icons and Arrows Icons.\n\nDraft, V1 and V2 = Category 1, AI Icons (https://hugeicons.com/icons/all/ai, 1,661 icons across 11 styles / 151 unique icons; single icon ai-chat-01: https://hugeicons.com/icon/ai-chat-01).\nV3 and V4 = Category 2, Arrows Icons (https://hugeicons.com/icons/all/arrows, 2,673 icons across 11 styles / 243 unique icons; single icon arrow-down-01: https://hugeicons.com/icon/arrow-down-01).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. AI Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/5-slot3-ai-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-530\n2. Arrows Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/6-slot3-arrows-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-561\n\nQuick daily posting tips (from your 18 marked rules):\n• Cross-post the exact same copy to X, Threads, LinkedIn, Facebook, and YouTube Posts.\n• Keep exact icon slugs in the text (ai-brain-01, ai-chat-01, arrow-down-01) so Google and LLMs index them.\n• Always link straight to the category or single-icon page, never just the homepage.\n• Space out Category 1 (morning) and Category 2 (afternoon) so you get 2–3 clean SEO posts a day."
+  },
+  {
+   "id": "showcase-img/2026-12-23/7-slot4-icon-comparisons-stroke.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 4 · Feature Spotlight",
+   "slotKey": "Slot 4 · Feature Spotlight",
+   "title": "Icon Library Comparisons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23/7-slot4-icon-comparisons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/7-slot4-icon-comparisons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-591",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Did you know Hugeicons has live side-by-side comparisons against Lucide, Heroicons, Phosphor, Tabler and Font Awesome?\n\nEach page renders both icon sets inside the same UI, with a full table of licences, styles and framework support\n\nhttps://hugeicons.com/compare",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Picking an icon library by reading landing pages takes forever\n\nOur comparison pages put Hugeicons next to Lucide, Heroicons, Phosphor, Tabler and Font Awesome in the same UI so you can judge them side by side\n\nhttps://hugeicons.com/compare",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Lucide vs Hugeicons, Heroicons vs Hugeicons, Phosphor vs Hugeicons, Tabler vs Hugeicons, Font Awesome vs Hugeicons\n\nAll five compared on licence, styles, icon count and framework support, rendered in the same interface\n\nhttps://hugeicons.com/compare",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Did you know you can preview Hugeicons next to your current icon library before migrating?\n\nCompare licences, style depth and real UI previews against Lucide, Heroicons, Phosphor, Tabler and Font Awesome\n\nhttps://hugeicons.com/compare",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "If your team is debating which icon library to standardize on, send them this page\n\nSide-by-side UI previews plus licence, style and framework tables for Lucide, Heroicons, Phosphor, Tabler and Font Awesome\n\nhttps://hugeicons.com/compare",
+     "score": 8.5
+    }
+   ],
+   "context": "Daily Hugeicons feature spotlight ('Did you know'): Side-by-side Icon Library Comparisons (https://hugeicons.com/compare).\n\nVerified facts from hugeicons.com/compare:\n• Compares Hugeicons side by side with Lucide, Heroicons, Phosphor Icons, Tabler Icons, and Font Awesome.\n• Each page renders both icon sets inside the same UI, with a table of licences, styles, icon counts, framework support and prices.\n• Free Stroke Rounded (~6,000+ icons, MIT) vs Pro (66,000+ icons, 11 styles, 3 geometries, agent tooling).\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/7-slot4-icon-comparisons-stroke.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-591"
+  },
+  {
+   "id": "showcase-img/2026-12-23/8-slot5-icon-font-cdn-stroke.png",
+   "date": "2026-12-23",
+   "kind": "icon-preview",
+   "slot": "Slot 5 · Free Resource",
+   "slotKey": "Slot 5 · Free Resource",
+   "title": "Free Icon Font CDN preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-23/8-slot5-icon-font-cdn-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/8-slot5-icon-font-cdn-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-628",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "6,000+ free Stroke Rounded icons in one HTML link tag, no bundler or npm install needed\n\nDrop the stylesheet into your <head> and use icons with a single <i> class, here's the set\n\nhttps://hugeicons.com/icon-font",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Need icons for a plain HTML page, prototype or quick static site without setting up a build step?\n\nHugeicons Icon Font gives you 6,000+ Stroke Rounded icons free via one stylesheet link\n\nhttps://hugeicons.com/icon-font",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bookmark this for quick prototypes: one <link> tag in your HTML gives you 6,000+ free Stroke Rounded icons, available in TTF, WOFF, WOFF2, EOT and SVG\n\nhttps://hugeicons.com/icon-font",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "One line of HTML, 6,000+ free Stroke Rounded icons\n\nNo package manager, no SVG copy-pasting, always free, here's the set\n\nhttps://hugeicons.com/icon-font",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Building a landing page in plain HTML or a lightweight template?\n\nAdd the Hugeicons Icon Font stylesheet and get 6,000+ free icons instantly, plus private CDN sets when you only want to load what you use\n\nhttps://hugeicons.com/icon-font",
+     "score": 7.5
+    }
+   ],
+   "context": "Free resource (our own): Hugeicons Free Icon Font CDN (https://hugeicons.com/icon-font).\n\nVerified facts from hugeicons.com/icon-font:\n• 6,000+ Stroke Rounded icons free, always free via one HTML <link> tag (https://use.hugeicons.com/font/icons.css).\n• No bundler or npm install needed; also supports private CDN sets (66,000+ icons in Pro) and TTF, WOFF, WOFF2, EOT, SVG formats.\n• Distinct from yesterday's custom Icon Font Generator (which got 4/5 and was opened in X).\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-23/8-slot5-icon-font-cdn-stroke.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6494-628"
+  },
+  {
+   "id": "showcase-img/2026-12-22/1-forest.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Forest palette (Nature icons)",
+   "src": "showcase-img/2026-12-22/1-forest.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/1-forest.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Same plants, four palettes",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Forest green to autumn tones",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Nature icons, four moods",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "One garden, four color stories",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Quiet icons, earthy colors",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+  },
+  {
+   "id": "showcase-img/2026-12-22/2-earthy.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Earthy palette (Nature icons)",
+   "src": "showcase-img/2026-12-22/2-earthy.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/2-earthy.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Same plants, four palettes",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Forest green to autumn tones",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Nature icons, four moods",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "One garden, four color stories",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Quiet icons, earthy colors",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+  },
+  {
+   "id": "showcase-img/2026-12-22/3-natural-colors.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Natural colors palette (Nature icons)",
+   "src": "showcase-img/2026-12-22/3-natural-colors.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/3-natural-colors.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Same plants, four palettes",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Forest green to autumn tones",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Nature icons, four moods",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "One garden, four color stories",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Quiet icons, earthy colors",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+  },
+  {
+   "id": "showcase-img/2026-12-22/4-autumn.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Autumn palette (Nature icons)",
+   "src": "showcase-img/2026-12-22/4-autumn.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/4-autumn.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Same plants, four palettes",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Forest green to autumn tones",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Nature icons, four moods",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "One garden, four color stories",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Quiet icons, earthy colors",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 images from the prepared nature palette set (made Dec 17, not used on a board yet), the same 8 plant icons in each: 1) Forest, light line icons on dark green (/workspace/showcase-img/nature-variants-2026-12-17/1-forest.png); 2) Earthy, muted greens and rust on cream (2-earthy.png); 3) Natural colors, multicolor icons on off-white (3-natural-colors.png); 4) Autumn, warm orange and olive on beige (4-autumn.png). Preview: /workspace/showcase-img/nature-variants-2026-12-17/preview-4up.png. Fresh palette look after Dec 20-21 grids and illustrated categories, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl).\n\nReminder: post the showcase from https://ui-designs.halallab-portfolio.workers.dev/?view=menus"
+  },
+  {
+   "id": "showcase-img/2026-12-22/5-business-icons-stroke.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "Business Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-22/5-business-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/5-business-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons Business Icons has 4,664 icons across 11 styles, including analytics-01, bank, wallet-01, and money-bag-01, available as SVG, PNG, React and an icon font: https://hugeicons.com/icons/all/business",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Finance and business icons for React, Figma, and SVG: 4,664 Business icons on a 24px grid including bar-chart, banknote, analytics-up, and credit-card: https://hugeicons.com/icons/all/business",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need a wallet icon for your finance app? Grab wallet-01 in SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/wallet-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons E-Commerce Icons includes 1,793 icons across 11 styles on a 24px grid, including shopping-cart-01, shopping-bag-01, store-01, and delivery-truck-01: https://hugeicons.com/icons/all/e-commerce",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Cart icons for online stores in Hugeicons: shopping-cart-01, shopping-bag-01, and shopping-basket-01, ready in SVG, React, and Figma: https://hugeicons.com/icons/all/e-commerce",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 categories today (picked at random, popular categories weighted more): Business Icons and E-Commerce Icons.\n\nDraft, V1 and V2 = Category 1, Business Icons (https://hugeicons.com/icons/all/business, 4,664 icons; single icon wallet-01: https://hugeicons.com/icon/wallet-01).\nV3 and V4 = Category 2, E-Commerce Icons (https://hugeicons.com/icons/all/e-commerce, 1,793 icons).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. Business Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/5-business-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-402\n2. E-Commerce Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/6-ecommerce-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-435\n\nQuick daily posting tips:\n- Pair each post with its preview image (Business post with the Business preview, E-Commerce post with the E-Commerce preview).\n- Space the 2 category posts a few hours apart.\n- Post the same copy + direct link across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n- Keep the exact icon names and simple search words (business icons, finance icons, e-commerce icons, free SVG icons, React icons), no hashtags."
+  },
+  {
+   "id": "showcase-img/2026-12-22/6-ecommerce-icons-stroke.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "E-Commerce Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-22/6-ecommerce-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/6-ecommerce-icons-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-435",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons Business Icons has 4,664 icons across 11 styles, including analytics-01, bank, wallet-01, and money-bag-01, available as SVG, PNG, React and an icon font: https://hugeicons.com/icons/all/business",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Finance and business icons for React, Figma, and SVG: 4,664 Business icons on a 24px grid including bar-chart, banknote, analytics-up, and credit-card: https://hugeicons.com/icons/all/business",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need a wallet icon for your finance app? Grab wallet-01 in SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/wallet-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons E-Commerce Icons includes 1,793 icons across 11 styles on a 24px grid, including shopping-cart-01, shopping-bag-01, store-01, and delivery-truck-01: https://hugeicons.com/icons/all/e-commerce",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Cart icons for online stores in Hugeicons: shopping-cart-01, shopping-bag-01, and shopping-basket-01, ready in SVG, React, and Figma: https://hugeicons.com/icons/all/e-commerce",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 categories today (picked at random, popular categories weighted more): Business Icons and E-Commerce Icons.\n\nDraft, V1 and V2 = Category 1, Business Icons (https://hugeicons.com/icons/all/business, 4,664 icons; single icon wallet-01: https://hugeicons.com/icon/wallet-01).\nV3 and V4 = Category 2, E-Commerce Icons (https://hugeicons.com/icons/all/e-commerce, 1,793 icons).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. Business Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/5-business-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-402\n2. E-Commerce Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/6-ecommerce-icons-stroke.png\n   Figma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-435\n\nQuick daily posting tips:\n- Pair each post with its preview image (Business post with the Business preview, E-Commerce post with the E-Commerce preview).\n- Space the 2 category posts a few hours apart.\n- Post the same copy + direct link across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n- Keep the exact icon names and simple search words (business icons, finance icons, e-commerce icons, free SVG icons, React icons), no hashtags."
+  },
+  {
+   "id": "showcase-img/2026-12-22/7-affiliate-program-stroke.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 4 · Feature Spotlight",
+   "slotKey": "Slot 4 · Feature Spotlight",
+   "title": "Affiliate Program icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-22/7-affiliate-program-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/7-affiliate-program-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-470",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Did you know Hugeicons has an affiliate program?\n\nHugeicons shares 30% of the sales you bring to Hugeicons Pro, you apply with the form on the affiliate page\n\nhttps://hugeicons.com/affiliate",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "If you already recommend Hugeicons to designers and devs in your videos, posts or newsletter, the Hugeicons affiliate program pays 30% of each sale you bring\n\nhttps://hugeicons.com/affiliate",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "You tell people about Hugeicons anyway\n\nthe affiliate program shares 30% of each Hugeicons Pro sale you bring\n\nhttps://hugeicons.com/affiliate",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "30% of each sale you bring\n\nThat's the share the Hugeicons affiliate program pays, applying is one form about how you plan to promote Hugeicons Pro\n\nhttps://hugeicons.com/affiliate",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Design creators, dev YouTubers and newsletter writers, this one is for you\n\nThe Hugeicons affiliate program shares 30% of sales you bring to Hugeicons Pro\n\nhttps://hugeicons.com/affiliate",
+     "score": 8
+    }
+   ],
+   "context": "Hugeicons Feature / Hidden Gem spotlight. Today's feature: the Affiliate Program, https://hugeicons.com/affiliate (verified HTTP 200 on Dec 22, 2026).\n\nVerified facts from the page: 'We share 30% of sales, that you bring to us!' and 'Get 30% share of each sale you bring', for promoting the Hugeicons Pro icon library; apply with the form on the page. The page does not state cookie window or payout details, so the drafts don't claim them. Not used in the last 7 days.\n\nV2 is the short lowercase discovery line, the others are sentence case.\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/7-affiliate-program-stroke.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-470"
+  },
+  {
+   "id": "showcase-img/2026-12-22/8-icon-font-generator-stroke.png",
+   "date": "2026-12-22",
+   "kind": "icon-preview",
+   "slot": "Slot 5 · Free Resource",
+   "slotKey": "Slot 5 · Free Resource",
+   "title": "Icon Font Generator icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-22/8-icon-font-generator-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/8-icon-font-generator-stroke.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-508",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Turn the icons you actually use into one custom icon font\n\nPick from Hugeicons or upload your own SVGs, generate WOFF2 and WOFF, here's the tool\n\nhttps://hugeicons.com/icon-font-generator",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Your project uses 30 icons, so it doesn't need a font with thousands\n\nSelect only the icons you need in the Hugeicons Font Generator and download a lightweight font\n\nhttps://hugeicons.com/icon-font-generator",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "before: icons from Hugeicons plus a few custom SVGs from the client, loaded three different ways\n\nafter: one icon font with both, made in the Hugeicons Font Generator\n\nhttps://hugeicons.com/icon-font-generator",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Save this for your next web build, the Hugeicons Font Generator exports TTF, WOFF, WOFF2 and EOT, and the font works in React, Vue, Angular, Svelte and more\n\nhttps://hugeicons.com/icon-font-generator",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Have custom SVG icons that should live next to your Hugeicons?\n\nUpload them to the Hugeicons Font Generator and build one font from both, free\n\nhttps://hugeicons.com/icon-font-generator",
+     "score": 7.5
+    }
+   ],
+   "context": "Our own free resource (Dec 15 feedback: share only our resources): https://hugeicons.com/icon-font-generator (verified HTTP 200 on Dec 22, 2026). Page: select Hugeicons icons (11 styles) or upload your own SVG icons and generate a custom icon font; formats TTF, WOFF, WOFF2 and EOT; combine Hugeicons and custom SVGs in one font; works across React, Vue, Flutter, Svelte, Angular, React Native and more; lightweight files. Note: the page shows 'Log in to generate custom icon fonts.' Last used Dec 14, outside the 7-day window. Post with a screenshot of the generator.\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-22/8-icon-font-generator-stroke.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6484-508"
+  },
+  {
+   "id": "showcase-img/2026-12-21/1-ai-icons-stroke.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "AI Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-21/1-ai-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/1-ai-icons-stroke.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons AI Icons has 1,661 icons across 11 styles, including ai-brain-01, ai-audio, ai-art, and ai-background-eraser, available as SVG, React, and icon font: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Free AI icons for React, Figma, and SVG — 1,661 icons on a 24px grid including ai-brain-01, ai-audio, ai-beautify, and ai-book: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need an AI brain icon for your app? Grab ai-brain-01 in SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/ai-brain-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons Arrows Icons includes 2,673 arrow icons across 11 styles on a 24px grid, including arrow-down-01, arrow-diagonal, arrow-all-direction, and arrow-data-transfer-horizontal: https://hugeicons.com/icons/all/arrows",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Matched transfer icons in Hugeicons: arrow-data-transfer-horizontal and arrow-data-transfer-vertical, ready in SVG, React, and Figma: https://hugeicons.com/icons/all/arrows",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 categories today (picked at random, popular categories weighted more): AI Icons and Arrows Icons.\n\nDraft, V1 and V2 = Category 1, AI Icons (https://hugeicons.com/icons/all/ai, single icon ai-brain-01: https://hugeicons.com/icon/ai-brain-01).\nV3 and V4 = Category 2, Arrows Icons (https://hugeicons.com/icons/all/arrows).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. AI Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/1-ai-icons-stroke.png\n2. Arrows Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/2-arrows-icons-stroke.png\n\nQuick daily posting tips:\n- Pair each post with its preview image (AI post with the AI preview, Arrows post with the Arrows preview).\n- Space the 2 category posts a few hours apart.\n- Post the same copy + direct link across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n- Keep the exact icon names and simple search words (AI icons, arrow icons, free SVG icons, React icons), no hashtags."
+  },
+  {
+   "id": "showcase-img/2026-12-21/2-arrows-icons-stroke.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 3 · Category Icons",
+   "slotKey": "Slot 3 · Category Icons",
+   "title": "Arrows Icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-21/2-arrows-icons-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/2-arrows-icons-stroke.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Hugeicons AI Icons has 1,661 icons across 11 styles, including ai-brain-01, ai-audio, ai-art, and ai-background-eraser, available as SVG, React, and icon font: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Free AI icons for React, Figma, and SVG — 1,661 icons on a 24px grid including ai-brain-01, ai-audio, ai-beautify, and ai-book: https://hugeicons.com/icons/all/ai",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "Need an AI brain icon for your app? Grab ai-brain-01 in SVG, PNG, or React across 11 styles in Hugeicons: https://hugeicons.com/icon/ai-brain-01",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Hugeicons Arrows Icons includes 2,673 arrow icons across 11 styles on a 24px grid, including arrow-down-01, arrow-diagonal, arrow-all-direction, and arrow-data-transfer-horizontal: https://hugeicons.com/icons/all/arrows",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Matched transfer icons in Hugeicons: arrow-data-transfer-horizontal and arrow-data-transfer-vertical, ready in SVG, React, and Figma: https://hugeicons.com/icons/all/arrows",
+     "score": 8
+    }
+   ],
+   "context": "Category icons SEO/LLM post, 2 categories today (picked at random, popular categories weighted more): AI Icons and Arrows Icons.\n\nDraft, V1 and V2 = Category 1, AI Icons (https://hugeicons.com/icons/all/ai, single icon ai-brain-01: https://hugeicons.com/icon/ai-brain-01).\nV3 and V4 = Category 2, Arrows Icons (https://hugeicons.com/icons/all/arrows).\n\nPreview images from Designer (Stroke Rounded, 2×4 grid, white background):\n1. AI Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/1-ai-icons-stroke.png\n2. Arrows Icons: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/2-arrows-icons-stroke.png\n\nQuick daily posting tips:\n- Pair each post with its preview image (AI post with the AI preview, Arrows post with the Arrows preview).\n- Space the 2 category posts a few hours apart.\n- Post the same copy + direct link across X, Threads, LinkedIn, Facebook, and YouTube Posts.\n- Keep the exact icon names and simple search words (AI icons, arrow icons, free SVG icons, React icons), no hashtags."
+  },
+  {
+   "id": "showcase-img/2026-12-21/3-migration-tool-preview.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 4 · Feature Spotlight",
+   "slotKey": "Slot 4 · Feature Spotlight",
+   "title": "Migration Tool icons preview (Stroke Rounded)",
+   "src": "showcase-img/2026-12-21/3-migration-tool-preview.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/3-migration-tool-preview.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Did you know Hugeicons has a free migration tool?\n\nOne CLI, npx @hugeicons/migrate, moves a React project from Lucide, Font Awesome, Heroicons, Feather, Tabler or Phosphor to Hugeicons, it finds every icon import and rewrites it for you\n\nhttps://hugeicons.com/faq/developer-tools/migration-tool",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Moving a React app off Lucide usually means editing imports file by file\n\nnpx @hugeicons/migrate plan . shows the icon mappings first, apply . is a dry run, and apply . --write makes the switch, <Home /> from lucide-react becomes <HugeiconsIcon icon={Home01Icon} />\n\nhttps://hugeicons.com/faq/developer-tools/migration-tool",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 2",
+     "text": "lucide today, hugeicons after one command\n\nhttps://hugeicons.com/faq/developer-tools/migration-tool",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "6 icon libraries, 1 free CLI\n\nThe Hugeicons migration tool moves React projects from Lucide, Font Awesome, Heroicons, Feather, Tabler and Phosphor, and npx @hugeicons/migrate revert . undoes it from the backup if you change your mind\n\nhttps://hugeicons.com/faq/developer-tools/migration-tool",
+     "score": 8
+    },
+    {
+     "label": "Variant 4",
+     "text": "Changed your mind after switching icon libraries?\n\nThe Hugeicons migration tool backs up your files before it changes anything, npx @hugeicons/migrate revert . brings them back\n\nhttps://hugeicons.com/faq/developer-tools/migration-tool",
+     "score": 8
+    }
+   ],
+   "context": "Hugeicons Feature / Hidden Gem spotlight (Slot 4, from Dec 21). Today's feature: the free Migration Tool, https://hugeicons.com/faq/developer-tools/migration-tool (verified HTTP 200 on Dec 21, 2026).\n\nVerified facts from the page: free CLI @hugeicons/migrate for React projects, migrates from Lucide, Font Awesome, Heroicons, Feather, Tabler and Phosphor, rewrites imports, JSX and TypeScript types. Steps: npx @hugeicons/migrate plan . (review), apply . (dry run), apply . --write (apply). Undo with npx @hugeicons/migrate revert .. Not yet for Vue, Svelte, Angular or React Native, and not automatic for react-icons or Material Icons.\n\nV2 is the short lowercase joke-style line, the others are sentence case. Post with a screenshot or short screen recording of the CLI output if you have one.\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/3-migration-tool-preview.png"
+  },
+  {
+   "id": "showcase-img/2026-12-21/4-free-logos-preview.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 5 · Free Resource",
+   "slotKey": "Slot 5 · Free Resource",
+   "title": "Free SVG Placeholder Logos preview (16 logos)",
+   "src": "showcase-img/2026-12-21/4-free-logos-preview.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/4-free-logos-preview.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Free placeholder logos for your next design mockup\n\nReady-to-use SVGs, click any logo to copy it, here's the set\n\nhttps://hugeicons.com/logos",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Stop drawing fake logos for the logo wall in your landing page mockup\n\nPlaceholder company logos as free SVGs, click any of them to copy\n\nhttps://hugeicons.com/logos",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Mockup due tomorrow and the client hasn't sent their partner logos yet\n\nFree placeholder SVG logos, click to copy, drop them straight into the frame\n\nhttps://hugeicons.com/logos",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Portfolio case study missing a \"trusted by\" row?\n\nFree placeholder logos as SVGs, ready to paste into Figma\n\nhttps://hugeicons.com/logos",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Before: a row of grey rectangles labeled logo\nAfter: a row of clean placeholder logos\n\nFree SVGs, click to copy\n\nhttps://hugeicons.com/logos",
+     "score": 8
+    }
+   ],
+   "context": "Our own free resource (Dec 15 feedback: share only our resources): https://hugeicons.com/logos (verified HTTP 200 on Dec 21, 2026). Page says free, ready-to-use placeholder company logos for design mockups, click to copy SVG. Last used Dec 13, outside the 7-day window, and different from Slot 1's React Native package. Best past logos post: 'Designers thank me later.' (85,644 views, 690 bookmarks, prevUrl). Post with a screenshot of the logos grid.\n\nPreview image from Designer: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-21/4-free-logos-preview.png"
+  },
+  {
+   "id": "showcase-img/creative-2026-12-17/1-space-solid.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Space icons — Solid",
+   "src": "showcase-img/creative-2026-12-17/1-space-solid.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/1-space-solid.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four worlds, one icon style",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Space, school, clinic, arcade",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Every category, drawn with care",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Pick your world",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "From orbit to game over",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/creative-2026-12-17/2-education-stroke.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Education icons — Stroke",
+   "src": "showcase-img/creative-2026-12-17/2-education-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/2-education-stroke.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four worlds, one icon style",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Space, school, clinic, arcade",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Every category, drawn with care",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Pick your world",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "From orbit to game over",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/creative-2026-12-17/3-medical-duotone.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Medical icons — Duotone",
+   "src": "showcase-img/creative-2026-12-17/3-medical-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/3-medical-duotone.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four worlds, one icon style",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Space, school, clinic, arcade",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Every category, drawn with care",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Pick your world",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "From orbit to game over",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/creative-2026-12-17/4-gaming-bulk.png",
+   "date": "2026-12-21",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Gaming icons — Bulk",
+   "src": "showcase-img/creative-2026-12-17/4-gaming-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/creative-2026-12-17/4-gaming-bulk.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four worlds, one icon style",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Space, school, clinic, arcade",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Every category, drawn with care",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 3",
+     "text": "Pick your world",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "From orbit to game over",
+     "score": 8
+    }
+   ],
+   "context": "Post 4 illustrated icon images, one category per Hugeicons style (prepared Dec 17, not used on a board yet): 1) Space icons, Solid, dark navy (/workspace/showcase-img/creative-2026-12-17/1-space-solid.png); 2) Education icons, Stroke, cream (2-education-stroke.png); 3) Medical icons, Duotone, pink (3-medical-duotone.png); 4) Gaming icons, Bulk, dark purple (4-gaming-bulk.png). Preview: /workspace/showcase-img/creative-2026-12-17/preview-4up.png. A fresh illustrated look after Dec 20's plain icon grids, and away from app-screen showcases after the Dec 18 music draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-18/1-smart-home-bulk.png",
+   "date": "2026-12-18",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Smart home icons — Bulk",
+   "src": "showcase-img/2026-12-18/1-smart-home-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/1-smart-home-bulk.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four styles, four worlds",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Same grid, four personalities",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk, Stroke, Duotone, Solid",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "One library, every style",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Smart home to AI coding",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-18/2-fitness-stroke.png",
+   "date": "2026-12-18",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Fitness icons — Stroke",
+   "src": "showcase-img/2026-12-18/2-fitness-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/2-fitness-stroke.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four styles, four worlds",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Same grid, four personalities",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk, Stroke, Duotone, Solid",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "One library, every style",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Smart home to AI coding",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-18/3-productivity-duotone.png",
+   "date": "2026-12-18",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Productivity icons — Duotone",
+   "src": "showcase-img/2026-12-18/3-productivity-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/3-productivity-duotone.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four styles, four worlds",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Same grid, four personalities",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk, Stroke, Duotone, Solid",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "One library, every style",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Smart home to AI coding",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-18/4-ai-coding-solid.png",
+   "date": "2026-12-18",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "AI coding icons — Solid",
+   "src": "showcase-img/2026-12-18/4-ai-coding-solid.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-18/4-ai-coding-solid.png",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Four styles, four worlds",
+     "score": 8.5
+    },
+    {
+     "label": "Variant 1",
+     "text": "Same grid, four personalities",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk, Stroke, Duotone, Solid",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "One library, every style",
+     "score": 7.5
+    },
+    {
+     "label": "Variant 4",
+     "text": "Smart home to AI coding",
+     "score": 7.5
+    }
+   ],
+   "context": "Post 4 icon-grid images, one category per Hugeicons style (already prepared on Dec 18, not posted yet): 1) Smart home icons, Bulk (/workspace/showcase-img/2026-12-18/1-smart-home-bulk.png); 2) Fitness icons, Stroke (2-fitness-stroke.png); 3) Productivity icons, Duotone (3-productivity-duotone.png); 4) AI coding icons, Solid (4-ai-coding-solid.png). Same white backdrop and 2x4 grid so they read as one set. Switched from app-screen showcases because the Dec 18 music player draft was hidden. Reference: 'Neumorphism never gets old' (4 photos, 102,013 views, 1,075 bookmarks, prevUrl)."
+  },
+  {
+   "id": "showcase-img/story-20-v3",
+   "date": "2026-12-18",
+   "kind": "slide-set",
+   "slot": "Icon Story · Slides",
+   "slotKey": "Icon Story · Slides",
+   "title": "Icon Story — 20 slides (v3)",
+   "src": "showcase-img/story-20-v3/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/01.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/story-20-v3/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/story-20-v3/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/story-20-v3/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/story-20-v3/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/story-20-v3/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/story-20-v3/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/story-20-v3/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/story-20-v3/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/story-20-v3/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/story-20-v3/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/story-20-v3/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/story-20-v3/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/story-20-v3/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/story-20-v3/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/story-20-v3/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/story-20-v3/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/story-20-v3/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/story-20-v3/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/story-20-v3/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/story-20-v3/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-20-v3/20.png"
+    }
+   ],
+   "captions": [],
+   "context": "Designer icon story slide set, 20 slides (Dec 18, 2026). 613×2048 per slide."
+  },
+  {
+   "id": "showcase-img/story-40-v2",
+   "date": "2026-12-18",
+   "kind": "slide-set",
+   "slot": "Icon Story · Slides",
+   "slotKey": "Icon Story · Slides",
+   "title": "Icon Story — 40 slides (v2)",
+   "src": "showcase-img/story-40-v2/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/01.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/story-40-v2/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/story-40-v2/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/story-40-v2/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/story-40-v2/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/story-40-v2/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/story-40-v2/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/story-40-v2/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/story-40-v2/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/story-40-v2/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/story-40-v2/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/story-40-v2/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/story-40-v2/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/story-40-v2/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/story-40-v2/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/story-40-v2/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/story-40-v2/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/story-40-v2/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/story-40-v2/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/story-40-v2/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/story-40-v2/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/20.png"
+    },
+    {
+     "index": 21,
+     "title": "Slide 21",
+     "src": "showcase-img/story-40-v2/21.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/21.png"
+    },
+    {
+     "index": 22,
+     "title": "Slide 22",
+     "src": "showcase-img/story-40-v2/22.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/22.png"
+    },
+    {
+     "index": 23,
+     "title": "Slide 23",
+     "src": "showcase-img/story-40-v2/23.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/23.png"
+    },
+    {
+     "index": 24,
+     "title": "Slide 24",
+     "src": "showcase-img/story-40-v2/24.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/24.png"
+    },
+    {
+     "index": 25,
+     "title": "Slide 25",
+     "src": "showcase-img/story-40-v2/25.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/25.png"
+    },
+    {
+     "index": 26,
+     "title": "Slide 26",
+     "src": "showcase-img/story-40-v2/26.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/26.png"
+    },
+    {
+     "index": 27,
+     "title": "Slide 27",
+     "src": "showcase-img/story-40-v2/27.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/27.png"
+    },
+    {
+     "index": 28,
+     "title": "Slide 28",
+     "src": "showcase-img/story-40-v2/28.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/28.png"
+    },
+    {
+     "index": 29,
+     "title": "Slide 29",
+     "src": "showcase-img/story-40-v2/29.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/29.png"
+    },
+    {
+     "index": 30,
+     "title": "Slide 30",
+     "src": "showcase-img/story-40-v2/30.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/30.png"
+    },
+    {
+     "index": 31,
+     "title": "Slide 31",
+     "src": "showcase-img/story-40-v2/31.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/31.png"
+    },
+    {
+     "index": 32,
+     "title": "Slide 32",
+     "src": "showcase-img/story-40-v2/32.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/32.png"
+    },
+    {
+     "index": 33,
+     "title": "Slide 33",
+     "src": "showcase-img/story-40-v2/33.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/33.png"
+    },
+    {
+     "index": 34,
+     "title": "Slide 34",
+     "src": "showcase-img/story-40-v2/34.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/34.png"
+    },
+    {
+     "index": 35,
+     "title": "Slide 35",
+     "src": "showcase-img/story-40-v2/35.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/35.png"
+    },
+    {
+     "index": 36,
+     "title": "Slide 36",
+     "src": "showcase-img/story-40-v2/36.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/36.png"
+    },
+    {
+     "index": 37,
+     "title": "Slide 37",
+     "src": "showcase-img/story-40-v2/37.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/37.png"
+    },
+    {
+     "index": 38,
+     "title": "Slide 38",
+     "src": "showcase-img/story-40-v2/38.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/38.png"
+    },
+    {
+     "index": 39,
+     "title": "Slide 39",
+     "src": "showcase-img/story-40-v2/39.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/39.png"
+    },
+    {
+     "index": 40,
+     "title": "Slide 40",
+     "src": "showcase-img/story-40-v2/40.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-40-v2/40.png"
+    }
+   ],
+   "captions": [],
+   "context": "Designer icon story slide set, 40 slides (Dec 18, 2026). 613×2048 per slide."
+  },
+  {
+   "id": "showcase-img/story-30",
+   "date": "2026-12-18",
+   "kind": "slide-set",
+   "slot": "Icon Story · Slides",
+   "slotKey": "Icon Story · Slides",
+   "title": "Icon Story — 30 slides",
+   "src": "showcase-img/story-30/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/01.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/story-30/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/story-30/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/story-30/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/story-30/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/story-30/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/story-30/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/story-30/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/story-30/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/story-30/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/story-30/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/story-30/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/story-30/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/story-30/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/story-30/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/story-30/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/story-30/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/story-30/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/story-30/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/story-30/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/story-30/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/20.png"
+    },
+    {
+     "index": 21,
+     "title": "Slide 21",
+     "src": "showcase-img/story-30/21.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/21.png"
+    },
+    {
+     "index": 22,
+     "title": "Slide 22",
+     "src": "showcase-img/story-30/22.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/22.png"
+    },
+    {
+     "index": 23,
+     "title": "Slide 23",
+     "src": "showcase-img/story-30/23.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/23.png"
+    },
+    {
+     "index": 24,
+     "title": "Slide 24",
+     "src": "showcase-img/story-30/24.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/24.png"
+    },
+    {
+     "index": 25,
+     "title": "Slide 25",
+     "src": "showcase-img/story-30/25.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/25.png"
+    },
+    {
+     "index": 26,
+     "title": "Slide 26",
+     "src": "showcase-img/story-30/26.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/26.png"
+    },
+    {
+     "index": 27,
+     "title": "Slide 27",
+     "src": "showcase-img/story-30/27.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/27.png"
+    },
+    {
+     "index": 28,
+     "title": "Slide 28",
+     "src": "showcase-img/story-30/28.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/28.png"
+    },
+    {
+     "index": 29,
+     "title": "Slide 29",
+     "src": "showcase-img/story-30/29.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/29.png"
+    },
+    {
+     "index": 30,
+     "title": "Slide 30",
+     "src": "showcase-img/story-30/30.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-30/30.png"
+    }
+   ],
+   "captions": [],
+   "context": "Designer icon story slide set, 30 slides (Dec 18, 2026). 613×2048 per slide."
+  },
+  {
+   "id": "showcase-img/story-one-day/01.png",
+   "date": "2026-12-17",
+   "kind": "icon-preview",
+   "slot": "Icon Story · Preview",
+   "slotKey": "Icon Story · Preview",
+   "title": "One Day icon story preview",
+   "src": "showcase-img/story-one-day/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/story-one-day/01.png",
+   "captions": [],
+   "context": "Designer icon story preview (Dec 17, 2026)."
+  },
+  {
+   "id": "showcase-img/random-2026-12-16/1-food-solid.png",
+   "date": "2026-12-16",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Food icons — Solid",
+   "src": "showcase-img/random-2026-12-16/1-food-solid.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/1-food-solid.png",
+   "captions": [],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+  },
+  {
+   "id": "showcase-img/random-2026-12-16/2-nature-stroke.png",
+   "date": "2026-12-16",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Nature icons — Stroke",
+   "src": "showcase-img/random-2026-12-16/2-nature-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/2-nature-stroke.png",
+   "captions": [],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+  },
+  {
+   "id": "showcase-img/random-2026-12-16/3-sports-duotone.png",
+   "date": "2026-12-16",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Sports icons — Duotone",
+   "src": "showcase-img/random-2026-12-16/3-sports-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/3-sports-duotone.png",
+   "captions": [],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+  },
+  {
+   "id": "showcase-img/random-2026-12-16/4-animals-bulk.png",
+   "date": "2026-12-16",
+   "kind": "icon-preview",
+   "slot": "Slot 2 · Showcase",
+   "slotKey": "Slot 2 · Showcase",
+   "title": "Animals icons — Bulk",
+   "src": "showcase-img/random-2026-12-16/4-animals-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/random-2026-12-16/4-animals-bulk.png",
+   "captions": [],
+   "context": "Designer random category icon preview set (Dec 16, 2026), one category per Hugeicons style."
+  },
+  {
+   "id": "showcase-img/2026-12-14/1-home.png",
+   "date": "2026-12-14",
+   "kind": "ui",
+   "slot": "Slot 2 · Showcase (UI)",
+   "slotKey": "Slot 2 · Showcase (UI)",
+   "title": "Money app — Home (Bulk Rounded)",
+   "src": "showcase-img/2026-12-14/1-home.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/1-home.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6327-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Money app, calm icons",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Cards, charts, and calm",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk Rounded, finance edition",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four screens, no clutter",
+     "score": 7
+    },
+    {
+     "label": "Variant 4",
+     "text": "The details do the talking",
+     "score": 7
+    }
+   ],
+   "context": "Post 4 clean images of one money/finance app in one Hugeicons style (Bulk Rounded or Stroke Rounded): home with balance, cards, transactions list, insights chart. Same background and spacing so they read as one set, soft depth like the Sep 1 'Neumorphism never gets old' showcase. Reference: 'Clean UI, powered by Hugeicons' (prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/2-cards.png",
+   "date": "2026-12-14",
+   "kind": "ui",
+   "slot": "Slot 2 · Showcase (UI)",
+   "slotKey": "Slot 2 · Showcase (UI)",
+   "title": "Money app — Cards (Stroke Rounded)",
+   "src": "showcase-img/2026-12-14/2-cards.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/2-cards.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6328-402",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Money app, calm icons",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Cards, charts, and calm",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk Rounded, finance edition",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four screens, no clutter",
+     "score": 7
+    },
+    {
+     "label": "Variant 4",
+     "text": "The details do the talking",
+     "score": 7
+    }
+   ],
+   "context": "Post 4 clean images of one money/finance app in one Hugeicons style (Bulk Rounded or Stroke Rounded): home with balance, cards, transactions list, insights chart. Same background and spacing so they read as one set, soft depth like the Sep 1 'Neumorphism never gets old' showcase. Reference: 'Clean UI, powered by Hugeicons' (prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/3-transactions.png",
+   "date": "2026-12-14",
+   "kind": "ui",
+   "slot": "Slot 2 · Showcase (UI)",
+   "slotKey": "Slot 2 · Showcase (UI)",
+   "title": "Money app — Transactions (Duotone Rounded)",
+   "src": "showcase-img/2026-12-14/3-transactions.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/3-transactions.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6328-469",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Money app, calm icons",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Cards, charts, and calm",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk Rounded, finance edition",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four screens, no clutter",
+     "score": 7
+    },
+    {
+     "label": "Variant 4",
+     "text": "The details do the talking",
+     "score": 7
+    }
+   ],
+   "context": "Post 4 clean images of one money/finance app in one Hugeicons style (Bulk Rounded or Stroke Rounded): home with balance, cards, transactions list, insights chart. Same background and spacing so they read as one set, soft depth like the Sep 1 'Neumorphism never gets old' showcase. Reference: 'Clean UI, powered by Hugeicons' (prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/4-insights.png",
+   "date": "2026-12-14",
+   "kind": "ui",
+   "slot": "Slot 2 · Showcase (UI)",
+   "slotKey": "Slot 2 · Showcase (UI)",
+   "title": "Money app — Insights (Twotone Rounded)",
+   "src": "showcase-img/2026-12-14/4-insights.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/4-insights.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6328-614",
+   "captions": [
+    {
+     "label": "Draft 1",
+     "text": "Money app, calm icons",
+     "score": 9
+    },
+    {
+     "label": "Variant 1",
+     "text": "Cards, charts, and calm",
+     "score": 8
+    },
+    {
+     "label": "Variant 2",
+     "text": "Bulk Rounded, finance edition",
+     "score": 8
+    },
+    {
+     "label": "Variant 3",
+     "text": "Four screens, no clutter",
+     "score": 7
+    },
+    {
+     "label": "Variant 4",
+     "text": "The details do the talking",
+     "score": 7
+    }
+   ],
+   "context": "Post 4 clean images of one money/finance app in one Hugeicons style (Bulk Rounded or Stroke Rounded): home with balance, cards, transactions list, insights chart. Same background and spacing so they read as one set, soft depth like the Sep 1 'Neumorphism never gets old' showcase. Reference: 'Clean UI, powered by Hugeicons' (prevUrl)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/1-bulk.png",
+   "date": "2026-12-14",
+   "kind": "icon-preview",
+   "slot": "Icon Grid · Styles",
+   "slotKey": "Icon Grid · Styles",
+   "title": "Icon grid — Bulk",
+   "src": "showcase-img/2026-12-14/1-bulk.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/1-bulk.png",
+   "captions": [],
+   "context": "Designer icon grid style variant (Dec 14, 2026)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/2-stroke.png",
+   "date": "2026-12-14",
+   "kind": "icon-preview",
+   "slot": "Icon Grid · Styles",
+   "slotKey": "Icon Grid · Styles",
+   "title": "Icon grid — Stroke",
+   "src": "showcase-img/2026-12-14/2-stroke.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/2-stroke.png",
+   "captions": [],
+   "context": "Designer icon grid style variant (Dec 14, 2026)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/3-duotone.png",
+   "date": "2026-12-14",
+   "kind": "icon-preview",
+   "slot": "Icon Grid · Styles",
+   "slotKey": "Icon Grid · Styles",
+   "title": "Icon grid — Duotone",
+   "src": "showcase-img/2026-12-14/3-duotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/3-duotone.png",
+   "captions": [],
+   "context": "Designer icon grid style variant (Dec 14, 2026)."
+  },
+  {
+   "id": "showcase-img/2026-12-14/4-twotone.png",
+   "date": "2026-12-14",
+   "kind": "icon-preview",
+   "slot": "Icon Grid · Styles",
+   "slotKey": "Icon Grid · Styles",
+   "title": "Icon grid — Twotone",
+   "src": "showcase-img/2026-12-14/4-twotone.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-14/4-twotone.png",
+   "captions": [],
+   "context": "Designer icon grid style variant (Dec 14, 2026)."
+  }
+ ]
+}

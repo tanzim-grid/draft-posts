@@ -1,8 +1,1724 @@
 {
  "version": 1,
- "updated": "2026-12-25T01:29:46.000Z",
+ "updated": "2026-12-25T03:21:28.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "TCB Blue · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "tcb blue in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · tcb blue\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "tcb blue gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). TCB Blue 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Royal Blue · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "royal blue in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · royal blue\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "royal blue gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Royal Blue 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Amber Gold · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "amber gold in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · amber gold\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "amber gold gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Amber Gold 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Crimson Red · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "crimson red in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · crimson red\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "crimson red gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Crimson Red 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Emerald Green · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "emerald green in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · emerald green\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "emerald green gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Emerald Green 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Monochrome · 19-Strip X Carousel (Solid Rounded Icons)",
+   "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "monochrome in 19 strips, with solid rounded icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · monochrome\n\none color, light to deep, 19 solid rounded icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "monochrome gradient strips.\n\npost all 19 as one x carousel.\nhttps://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Monochrome 19-strip X carousel, Solid Rounded icons variant. 19 vertical strips (250×2400, 1:9.6), one Solid Rounded Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-icons.png\nAll 6 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "TCB Blue · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "tcb blue in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · tcb blue\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "tcb blue, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). TCB Blue 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/01-tcb-blue/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Royal Blue · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "royal blue in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · royal blue\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "royal blue, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Royal Blue 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/02-royal-blue/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Amber Gold · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "amber gold in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · amber gold\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "amber gold, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Amber Gold 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/03-amber-gold/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Crimson Red · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "crimson red in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · crimson red\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "crimson red, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Crimson Red 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/04-crimson-red/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Emerald Green · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "emerald green in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · emerald green\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "emerald green, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Emerald Green 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/05-emerald-green/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure",
+   "date": "2026-12-25",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Monochrome · 19-Strip X Carousel (Pure Color)",
+   "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "monochrome in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · monochrome\n\njust the gradient, no icons. post all 19 as one carousel."
+    },
+    {
+     "label": "Caption idea 3",
+     "text": "monochrome, light to deep.\n\n19 pure color strips for an x carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slide Previews, 19-Strip X Carousels (Dec 25, 2026). Monochrome 19-strip X carousel, Pure Color variant. 19 vertical strips (250×2400, 1:9.6), plain gradient from light to deep with no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/06-monochrome/preview-pure.png\nAll 6 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-25-tcb-strips/tcb-19-strip-all-pure.zip"
+  },
   {
    "id": "showcase-img/2026-12-25/slides-tech",
    "date": "2026-12-25",

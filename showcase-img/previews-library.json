@@ -1,8 +1,288 @@
 {
  "version": 1,
- "updated": "2026-12-27T03:56:07.000Z",
+ "updated": "2026-12-27T04:32:00.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-27-real-world-colors/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Real-World Colors — With Icons",
+   "src": "showcase-img/2026-12-27-real-world-colors/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-real-world-colors/preview-real-world-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/preview-real-world-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6611-477",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-real-world-colors/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "real-world colors in 19 strips, with icons.\n\ncherry red, carrot orange, banana yellow, sprout green, ocean blue, grape purple, coffee brown and more, one matching icon per strip. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · real-world colors\n\n19 colors picked from everyday things, 19 matching icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Real-World Colors 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, colors taken from real-world objects (cherry, watermelon, fire, carrot, pumpkin, banana, sun, sprout, plant, pine tree, turtle, snowflake, fish, ocean waves, grapes, tulip, cherry blossom, coffee, cat).\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/preview-real-world-icons.png\nDownload all (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/real-world-colors-19-strip-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-real-world-colors/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Real-World Colors — Pure",
+   "src": "showcase-img/2026-12-27-real-world-colors/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-real-world-colors/preview-real-world-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/preview-real-world-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6611-477",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-real-world-colors/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "real-world colors in 19 strips.\n\npure color, from cherry red through banana yellow, pine green and ocean blue to coffee brown and near-black. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · real-world colors\n\njust the colors, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Real-World Colors 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, colors taken from real-world objects (cherry, watermelon, fire, carrot, pumpkin, banana, sun, sprout, plant, pine tree, turtle, snowflake, fish, ocean waves, grapes, tulip, cherry blossom, coffee, cat).\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/preview-real-world-pure.png\nDownload all (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-real-world-colors/real-world-colors-19-strip-pure.zip"
+  },
   {
    "id": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons",
    "date": "2026-12-27",
@@ -14,6 +294,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-icons.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -153,6 +434,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-icons.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -292,6 +574,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-icons.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -431,6 +714,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-icons.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -570,6 +854,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-icons.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-icons.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -709,6 +994,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-pure.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -848,6 +1134,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-pure.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -987,6 +1274,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-pure.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -1126,6 +1414,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-pure.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,
@@ -1265,6 +1554,7 @@
    "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/01.png",
    "stripSrc": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-pure.png",
    "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6559-440",
    "slides": [
     {
      "index": 1,

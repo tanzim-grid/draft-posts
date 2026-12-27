@@ -1,0 +1,154 @@
+[
+  {
+    "i": 1,
+    "icon": "Cherry",
+    "object": "Cherry",
+    "bg": "#A3162F",
+    "ink": "#FFFFFF",
+    "contrast": 7.74
+  },
+  {
+    "i": 2,
+    "icon": "Watermelon",
+    "object": "Watermelon",
+    "bg": "#D7263D",
+    "ink": "#FFFFFF",
+    "contrast": 4.96
+  },
+  {
+    "i": 3,
+    "icon": "Fire",
+    "object": "Fire",
+    "bg": "#DC342B",
+    "ink": "#FFFFFF",
+    "contrast": 4.6
+  },
+  {
+    "i": 4,
+    "icon": "Carrot",
+    "object": "Carrot",
+    "bg": "#F27A1A",
+    "ink": "#18181B",
+    "contrast": 6.39
+  },
+  {
+    "i": 5,
+    "icon": "Pumpkin",
+    "object": "Pumpkin",
+    "bg": "#F5921E",
+    "ink": "#18181B",
+    "contrast": 7.6
+  },
+  {
+    "i": 6,
+    "icon": "Banana",
+    "object": "Banana",
+    "bg": "#F8D32B",
+    "ink": "#18181B",
+    "contrast": 12.1
+  },
+  {
+    "i": 7,
+    "icon": "Sun01",
+    "object": "Sun",
+    "bg": "#F2C21A",
+    "ink": "#18181B",
+    "contrast": 10.55
+  },
+  {
+    "i": 8,
+    "icon": "Sprout",
+    "object": "Sprout",
+    "bg": "#A3D139",
+    "ink": "#18181B",
+    "contrast": 9.9
+  },
+  {
+    "i": 9,
+    "icon": "Plant03",
+    "object": "Plant",
+    "bg": "#4FAF3C",
+    "ink": "#18181B",
+    "contrast": 6.35
+  },
+  {
+    "i": 10,
+    "icon": "PineTree",
+    "object": "Pine tree",
+    "bg": "#1F7A3A",
+    "ink": "#FFFFFF",
+    "contrast": 5.38
+  },
+  {
+    "i": 11,
+    "icon": "Turtle",
+    "object": "Turtle",
+    "bg": "#1FA89A",
+    "ink": "#18181B",
+    "contrast": 6.01
+  },
+  {
+    "i": 12,
+    "icon": "Snowflake",
+    "object": "Snowflake",
+    "bg": "#3CC4DE",
+    "ink": "#18181B",
+    "contrast": 8.56
+  },
+  {
+    "i": 13,
+    "icon": "Fish",
+    "object": "Fish",
+    "bg": "#1B74C4",
+    "ink": "#FFFFFF",
+    "contrast": 4.84
+  },
+  {
+    "i": 14,
+    "icon": "Waves",
+    "object": "Ocean waves",
+    "bg": "#1B4F9C",
+    "ink": "#FFFFFF",
+    "contrast": 7.94
+  },
+  {
+    "i": 15,
+    "icon": "Grapes",
+    "object": "Grapes",
+    "bg": "#6A3AA8",
+    "ink": "#FFFFFF",
+    "contrast": 7.54
+  },
+  {
+    "i": 16,
+    "icon": "Tulip",
+    "object": "Tulip",
+    "bg": "#9B7BD8",
+    "ink": "#18181B",
+    "contrast": 5.25
+  },
+  {
+    "i": 17,
+    "icon": "Sakura",
+    "object": "Cherry blossom",
+    "bg": "#EC6FA6",
+    "ink": "#18181B",
+    "contrast": 6.24
+  },
+  {
+    "i": 18,
+    "icon": "Coffee03",
+    "object": "Coffee",
+    "bg": "#6F4E37",
+    "ink": "#FFFFFF",
+    "contrast": 7.44
+  },
+  {
+    "i": 19,
+    "icon": "Cat",
+    "object": "Cat",
+    "bg": "#18181B",
+    "ink": "#FFFFFF",
+    "contrast": 17.72
+  }
+]

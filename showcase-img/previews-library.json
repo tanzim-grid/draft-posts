@@ -1,8 +1,592 @@
 {
  "version": 1,
- "updated": "2026-12-27T04:32:00.000Z",
+ "updated": "2026-12-27T04:54:00.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Long Slides · 100-Strip",
+   "slotKey": "Long Slides · 100-Strip",
+   "title": "Dec 27 · Full Spectrum Vibrant — With Icons",
+   "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-405",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/icons/20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "full spectrum vibrant in 100 strips, with icons.\n\nbright red running through orange, yellow, green, cyan, blue, violet and pink, and back to red, one icon per strip. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "long slides · full spectrum vibrant\n\n100 strips, 100 icons, 20 slides of 5 strips each.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slides, Long Slides (Dec 27, 2026). Full Spectrum Vibrant 100-strip long slides, With Icons variant. 20 dark-mode images (1310×2400) of 5 vertical strips each = 100 strips, one Hugeicons icon per strip.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100.png\nDownload all (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant-100-strips-20imgs.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-405"
+  },
+  {
+   "id": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Long Slides · 100-Strip",
+   "slotKey": "Long Slides · 100-Strip",
+   "title": "Dec 27 · Pastel to Midnight Spectrum — With Icons",
+   "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-526",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/icons/20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "pastel to midnight spectrum in 100 strips, with icons.\n\nsoft pastel cream, mint, lavender and blush fading into warm coral, olive, teal, plum and deep midnight navy, one icon per strip. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "long slides · pastel to midnight spectrum\n\n100 strips, 100 icons, 20 slides of 5 strips each.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slides, Long Slides (Dec 27, 2026). Pastel to Midnight Spectrum 100-strip long slides, With Icons variant. 20 dark-mode images (1310×2400) of 5 vertical strips each = 100 strips, one Hugeicons icon per strip.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100.png\nDownload all (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight-100-strips-20imgs.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-526"
+  },
+  {
+   "id": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Long Slides · 100-Strip",
+   "slotKey": "Long Slides · 100-Strip",
+   "title": "Dec 27 · Full Spectrum Vibrant — Pure",
+   "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-405",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant/pure/20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "full spectrum vibrant in 100 strips.\n\npure color, bright red running through orange, yellow, green, cyan, blue, violet and pink, and back to red. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "long slides · full spectrum vibrant\n\njust the colors, no icons. 100 strips across 20 slides."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slides, Long Slides (Dec 27, 2026). Full Spectrum Vibrant 100-strip long slides, Pure color variant. 20 dark-mode images (1310×2400) of 5 vertical strips each = 100 strips, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set1-vibrant-100-pure.png\nDownload all (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set1-vibrant-100-strips-20imgs-pure.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-405"
+  },
+  {
+   "id": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Long Slides · 100-Strip",
+   "slotKey": "Long Slides · 100-Strip",
+   "title": "Dec 27 · Pastel to Midnight Spectrum — Pure",
+   "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100-pure.png",
+   "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-526",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/19.png"
+    },
+    {
+     "index": 20,
+     "title": "Slide 20",
+     "src": "showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/20.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight/pure/20.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "pastel to midnight spectrum in 100 strips.\n\npure color, soft pastel cream, mint, lavender and blush fading into warm coral, olive, teal, plum and deep midnight navy. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "long slides · pastel to midnight spectrum\n\njust the colors, no icons. 100 strips across 20 slides."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Slides, Long Slides (Dec 27, 2026). Pastel to Midnight Spectrum 100-strip long slides, Pure color variant. 20 dark-mode images (1310×2400) of 5 vertical strips each = 100 strips, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/preview-set2-pastel-midnight-100-pure.png\nDownload all (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-100strip-dark/set2-pastel-midnight-100-strips-20imgs-pure.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6618-526"
+  },
   {
    "id": "showcase-img/2026-12-27-real-world-colors/icons",
    "date": "2026-12-27",

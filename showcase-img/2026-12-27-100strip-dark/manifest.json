@@ -1,0 +1,2006 @@
+{
+ "set1": [
+  {
+   "strip": 1,
+   "frame": 1,
+   "pos": 1,
+   "icon": "Cherry",
+   "i": 1,
+   "bg": "#FC2340",
+   "ink": "#18181B",
+   "contrast": 4.6
+  },
+  {
+   "strip": 2,
+   "frame": 1,
+   "pos": 2,
+   "icon": "Apple",
+   "i": 2,
+   "bg": "#FE2434",
+   "ink": "#18181B",
+   "contrast": 4.65
+  },
+  {
+   "strip": 3,
+   "frame": 1,
+   "pos": 3,
+   "icon": "Watermelon",
+   "i": 3,
+   "bg": "#FE2426",
+   "ink": "#18181B",
+   "contrast": 4.64
+  },
+  {
+   "strip": 4,
+   "frame": 1,
+   "pos": 4,
+   "icon": "Orange",
+   "i": 4,
+   "bg": "#FA2D23",
+   "ink": "#18181B",
+   "contrast": 4.61
+  },
+  {
+   "strip": 5,
+   "frame": 1,
+   "pos": 5,
+   "icon": "Carrot",
+   "i": 5,
+   "bg": "#F53922",
+   "ink": "#18181B",
+   "contrast": 4.63
+  },
+  {
+   "strip": 6,
+   "frame": 2,
+   "pos": 1,
+   "icon": "Pepper",
+   "i": 6,
+   "bg": "#F54522",
+   "ink": "#18181B",
+   "contrast": 4.86
+  },
+  {
+   "strip": 7,
+   "frame": 2,
+   "pos": 2,
+   "icon": "Pumpkin",
+   "i": 7,
+   "bg": "#F55222",
+   "ink": "#18181B",
+   "contrast": 5.16
+  },
+  {
+   "strip": 8,
+   "frame": 2,
+   "pos": 3,
+   "icon": "Banana",
+   "i": 8,
+   "bg": "#F55F22",
+   "ink": "#18181B",
+   "contrast": 5.52
+  },
+  {
+   "strip": 9,
+   "frame": 2,
+   "pos": 4,
+   "icon": "Corn",
+   "i": 9,
+   "bg": "#F56B22",
+   "ink": "#18181B",
+   "contrast": 5.91
+  },
+  {
+   "strip": 10,
+   "frame": 2,
+   "pos": 5,
+   "icon": "Broccoli",
+   "i": 10,
+   "bg": "#F57822",
+   "ink": "#18181B",
+   "contrast": 6.41
+  },
+  {
+   "strip": 11,
+   "frame": 3,
+   "pos": 1,
+   "icon": "Croissant",
+   "i": 11,
+   "bg": "#F58522",
+   "ink": "#18181B",
+   "contrast": 6.97
+  },
+  {
+   "strip": 12,
+   "frame": 3,
+   "pos": 2,
+   "icon": "Bread01",
+   "i": 12,
+   "bg": "#F59122",
+   "ink": "#18181B",
+   "contrast": 7.56
+  },
+  {
+   "strip": 13,
+   "frame": 3,
+   "pos": 3,
+   "icon": "Cheese",
+   "i": 13,
+   "bg": "#F59E22",
+   "ink": "#18181B",
+   "contrast": 8.26
+  },
+  {
+   "strip": 14,
+   "frame": 3,
+   "pos": 4,
+   "icon": "Donut",
+   "i": 14,
+   "bg": "#F5AA22",
+   "ink": "#18181B",
+   "contrast": 8.99
+  },
+  {
+   "strip": 15,
+   "frame": 3,
+   "pos": 5,
+   "icon": "Cake",
+   "i": 15,
+   "bg": "#F5B722",
+   "ink": "#18181B",
+   "contrast": 9.85
+  },
+  {
+   "strip": 16,
+   "frame": 4,
+   "pos": 1,
+   "icon": "CakeSlice",
+   "i": 16,
+   "bg": "#F5C422",
+   "ink": "#18181B",
+   "contrast": 10.8
+  },
+  {
+   "strip": 17,
+   "frame": 4,
+   "pos": 2,
+   "icon": "IceCream01",
+   "i": 17,
+   "bg": "#F5D022",
+   "ink": "#18181B",
+   "contrast": 11.75
+  },
+  {
+   "strip": 18,
+   "frame": 4,
+   "pos": 3,
+   "icon": "IceCream02",
+   "i": 18,
+   "bg": "#F5DD22",
+   "ink": "#18181B",
+   "contrast": 12.86
+  },
+  {
+   "strip": 19,
+   "frame": 4,
+   "pos": 4,
+   "icon": "Cookie",
+   "i": 19,
+   "bg": "#F5EA22",
+   "ink": "#18181B",
+   "contrast": 14.07
+  },
+  {
+   "strip": 20,
+   "frame": 4,
+   "pos": 5,
+   "icon": "Candy",
+   "i": 20,
+   "bg": "#F3F522",
+   "ink": "#18181B",
+   "contrast": 15.1
+  },
+  {
+   "strip": 21,
+   "frame": 5,
+   "pos": 1,
+   "icon": "Lollipop",
+   "i": 21,
+   "bg": "#E7F522",
+   "ink": "#18181B",
+   "contrast": 14.75
+  },
+  {
+   "strip": 22,
+   "frame": 5,
+   "pos": 2,
+   "icon": "Chocolate",
+   "i": 22,
+   "bg": "#DAF522",
+   "ink": "#18181B",
+   "contrast": 14.4
+  },
+  {
+   "strip": 23,
+   "frame": 5,
+   "pos": 3,
+   "icon": "Popcorn",
+   "i": 23,
+   "bg": "#CEF522",
+   "ink": "#18181B",
+   "contrast": 14.1
+  },
+  {
+   "strip": 24,
+   "frame": 5,
+   "pos": 4,
+   "icon": "Egg",
+   "i": 24,
+   "bg": "#C1F522",
+   "ink": "#18181B",
+   "contrast": 13.8
+  },
+  {
+   "strip": 25,
+   "frame": 5,
+   "pos": 5,
+   "icon": "Pizza01",
+   "i": 25,
+   "bg": "#B4F522",
+   "ink": "#18181B",
+   "contrast": 13.52
+  },
+  {
+   "strip": 26,
+   "frame": 6,
+   "pos": 1,
+   "icon": "Hotdog",
+   "i": 26,
+   "bg": "#A8F522",
+   "ink": "#18181B",
+   "contrast": 13.29
+  },
+  {
+   "strip": 27,
+   "frame": 6,
+   "pos": 2,
+   "icon": "Sandwich",
+   "i": 27,
+   "bg": "#9BF522",
+   "ink": "#18181B",
+   "contrast": 13.06
+  },
+  {
+   "strip": 28,
+   "frame": 6,
+   "pos": 3,
+   "icon": "Noodles",
+   "i": 28,
+   "bg": "#8EF522",
+   "ink": "#18181B",
+   "contrast": 12.85
+  },
+  {
+   "strip": 29,
+   "frame": 6,
+   "pos": 4,
+   "icon": "Soup",
+   "i": 29,
+   "bg": "#82F522",
+   "ink": "#18181B",
+   "contrast": 12.68
+  },
+  {
+   "strip": 30,
+   "frame": 6,
+   "pos": 5,
+   "icon": "Yogurt",
+   "i": 30,
+   "bg": "#75F522",
+   "ink": "#18181B",
+   "contrast": 12.52
+  },
+  {
+   "strip": 31,
+   "frame": 7,
+   "pos": 1,
+   "icon": "MilkBottle",
+   "i": 31,
+   "bg": "#68F522",
+   "ink": "#18181B",
+   "contrast": 12.38
+  },
+  {
+   "strip": 32,
+   "frame": 7,
+   "pos": 2,
+   "icon": "Coffee01",
+   "i": 32,
+   "bg": "#5CF522",
+   "ink": "#18181B",
+   "contrast": 12.27
+  },
+  {
+   "strip": 33,
+   "frame": 7,
+   "pos": 3,
+   "icon": "Tea",
+   "i": 33,
+   "bg": "#4FF522",
+   "ink": "#18181B",
+   "contrast": 12.16
+  },
+  {
+   "strip": 34,
+   "frame": 7,
+   "pos": 4,
+   "icon": "Beer",
+   "i": 34,
+   "bg": "#43F522",
+   "ink": "#18181B",
+   "contrast": 12.08
+  },
+  {
+   "strip": 35,
+   "frame": 7,
+   "pos": 5,
+   "icon": "SodaCan",
+   "i": 35,
+   "bg": "#36F522",
+   "ink": "#18181B",
+   "contrast": 12.01
+  },
+  {
+   "strip": 36,
+   "frame": 8,
+   "pos": 1,
+   "icon": "Drink",
+   "i": 36,
+   "bg": "#29F522",
+   "ink": "#18181B",
+   "contrast": 11.96
+  },
+  {
+   "strip": 37,
+   "frame": 8,
+   "pos": 2,
+   "icon": "Restaurant",
+   "i": 37,
+   "bg": "#22F528",
+   "ink": "#18181B",
+   "contrast": 11.95
+  },
+  {
+   "strip": 38,
+   "frame": 8,
+   "pos": 3,
+   "icon": "Plate",
+   "i": 38,
+   "bg": "#22F535",
+   "ink": "#18181B",
+   "contrast": 11.96
+  },
+  {
+   "strip": 39,
+   "frame": 8,
+   "pos": 4,
+   "icon": "Spoon",
+   "i": 39,
+   "bg": "#22F541",
+   "ink": "#18181B",
+   "contrast": 11.98
+  },
+  {
+   "strip": 40,
+   "frame": 8,
+   "pos": 5,
+   "icon": "Fork",
+   "i": 40,
+   "bg": "#22F54E",
+   "ink": "#18181B",
+   "contrast": 12.01
+  },
+  {
+   "strip": 41,
+   "frame": 9,
+   "pos": 1,
+   "icon": "Chopsticks",
+   "i": 41,
+   "bg": "#22F55A",
+   "ink": "#18181B",
+   "contrast": 12.04
+  },
+  {
+   "strip": 42,
+   "frame": 9,
+   "pos": 2,
+   "icon": "Sprout",
+   "i": 42,
+   "bg": "#22F567",
+   "ink": "#18181B",
+   "contrast": 12.09
+  },
+  {
+   "strip": 43,
+   "frame": 9,
+   "pos": 3,
+   "icon": "Plant03",
+   "i": 43,
+   "bg": "#22F574",
+   "ink": "#18181B",
+   "contrast": 12.13
+  },
+  {
+   "strip": 44,
+   "frame": 9,
+   "pos": 4,
+   "icon": "Leaf01",
+   "i": 44,
+   "bg": "#22F580",
+   "ink": "#18181B",
+   "contrast": 12.18
+  },
+  {
+   "strip": 45,
+   "frame": 9,
+   "pos": 5,
+   "icon": "Leaf02",
+   "i": 45,
+   "bg": "#22F58D",
+   "ink": "#18181B",
+   "contrast": 12.24
+  },
+  {
+   "strip": 46,
+   "frame": 10,
+   "pos": 1,
+   "icon": "Leaf03",
+   "i": 46,
+   "bg": "#22F59A",
+   "ink": "#18181B",
+   "contrast": 12.31
+  },
+  {
+   "strip": 47,
+   "frame": 10,
+   "pos": 2,
+   "icon": "Clover",
+   "i": 47,
+   "bg": "#22F5A6",
+   "ink": "#18181B",
+   "contrast": 12.38
+  },
+  {
+   "strip": 48,
+   "frame": 10,
+   "pos": 3,
+   "icon": "Tree01",
+   "i": 48,
+   "bg": "#22F5B3",
+   "ink": "#18181B",
+   "contrast": 12.47
+  },
+  {
+   "strip": 49,
+   "frame": 10,
+   "pos": 4,
+   "icon": "Tree02",
+   "i": 49,
+   "bg": "#22F5BF",
+   "ink": "#18181B",
+   "contrast": 12.55
+  },
+  {
+   "strip": 50,
+   "frame": 10,
+   "pos": 5,
+   "icon": "Tree03",
+   "i": 50,
+   "bg": "#22F5CC",
+   "ink": "#18181B",
+   "contrast": 12.66
+  },
+  {
+   "strip": 51,
+   "frame": 11,
+   "pos": 1,
+   "icon": "Tree04",
+   "i": 51,
+   "bg": "#22F5D9",
+   "ink": "#18181B",
+   "contrast": 12.77
+  },
+  {
+   "strip": 52,
+   "frame": 11,
+   "pos": 2,
+   "icon": "TreePalm",
+   "i": 52,
+   "bg": "#22F5E5",
+   "ink": "#18181B",
+   "contrast": 12.87
+  },
+  {
+   "strip": 53,
+   "frame": 11,
+   "pos": 3,
+   "icon": "TreeDeciduous",
+   "i": 53,
+   "bg": "#22F5F2",
+   "ink": "#18181B",
+   "contrast": 13.0
+  },
+  {
+   "strip": 54,
+   "frame": 11,
+   "pos": 4,
+   "icon": "Cactus",
+   "i": 54,
+   "bg": "#22EBF5",
+   "ink": "#18181B",
+   "contrast": 12.04
+  },
+  {
+   "strip": 55,
+   "frame": 11,
+   "pos": 5,
+   "icon": "Mushroom",
+   "i": 55,
+   "bg": "#22DEF5",
+   "ink": "#18181B",
+   "contrast": 10.83
+  },
+  {
+   "strip": 56,
+   "frame": 12,
+   "pos": 1,
+   "icon": "Flower",
+   "i": 56,
+   "bg": "#22D2F5",
+   "ink": "#18181B",
+   "contrast": 9.79
+  },
+  {
+   "strip": 57,
+   "frame": 12,
+   "pos": 2,
+   "icon": "Rose",
+   "i": 57,
+   "bg": "#22C5F5",
+   "ink": "#18181B",
+   "contrast": 8.75
+  },
+  {
+   "strip": 58,
+   "frame": 12,
+   "pos": 3,
+   "icon": "Tulip",
+   "i": 58,
+   "bg": "#22B8F5",
+   "ink": "#18181B",
+   "contrast": 7.8
+  },
+  {
+   "strip": 59,
+   "frame": 12,
+   "pos": 4,
+   "icon": "Sakura",
+   "i": 59,
+   "bg": "#22ACF5",
+   "ink": "#18181B",
+   "contrast": 6.99
+  },
+  {
+   "strip": 60,
+   "frame": 12,
+   "pos": 5,
+   "icon": "Rainbow",
+   "i": 60,
+   "bg": "#229FF5",
+   "ink": "#18181B",
+   "contrast": 6.2
+  },
+  {
+   "strip": 61,
+   "frame": 13,
+   "pos": 1,
+   "icon": "Sun01",
+   "i": 61,
+   "bg": "#2293F5",
+   "ink": "#18181B",
+   "contrast": 5.53
+  },
+  {
+   "strip": 62,
+   "frame": 13,
+   "pos": 2,
+   "icon": "Sun02",
+   "i": 62,
+   "bg": "#2286F5",
+   "ink": "#18181B",
+   "contrast": 4.89
+  },
+  {
+   "strip": 63,
+   "frame": 13,
+   "pos": 3,
+   "icon": "Sunrise",
+   "i": 63,
+   "bg": "#247EFE",
+   "ink": "#18181B",
+   "contrast": 4.63
+  },
+  {
+   "strip": 64,
+   "frame": 13,
+   "pos": 4,
+   "icon": "Sunset",
+   "i": 64,
+   "bg": "#226CF4",
+   "ink": "#FFFFFF",
+   "contrast": 4.65
+  },
+  {
+   "strip": 65,
+   "frame": 13,
+   "pos": 5,
+   "icon": "Cloud",
+   "i": 65,
+   "bg": "#2260F5",
+   "ink": "#FFFFFF",
+   "contrast": 5.17
+  },
+  {
+   "strip": 66,
+   "frame": 14,
+   "pos": 1,
+   "icon": "CloudRain",
+   "i": 66,
+   "bg": "#2253F5",
+   "ink": "#FFFFFF",
+   "contrast": 5.79
+  },
+  {
+   "strip": 67,
+   "frame": 14,
+   "pos": 2,
+   "icon": "CloudSnow",
+   "i": 67,
+   "bg": "#2247F5",
+   "ink": "#FFFFFF",
+   "contrast": 6.39
+  },
+  {
+   "strip": 68,
+   "frame": 14,
+   "pos": 3,
+   "icon": "Snowflake",
+   "i": 68,
+   "bg": "#223AF5",
+   "ink": "#FFFFFF",
+   "contrast": 7.02
+  },
+  {
+   "strip": 69,
+   "frame": 14,
+   "pos": 4,
+   "icon": "Snow",
+   "i": 69,
+   "bg": "#222EF5",
+   "ink": "#FFFFFF",
+   "contrast": 7.56
+  },
+  {
+   "strip": 70,
+   "frame": 14,
+   "pos": 5,
+   "icon": "Wind",
+   "i": 70,
+   "bg": "#2422F5",
+   "ink": "#FFFFFF",
+   "contrast": 8.01
+  },
+  {
+   "strip": 71,
+   "frame": 15,
+   "pos": 1,
+   "icon": "Mountain",
+   "i": 71,
+   "bg": "#3022F5",
+   "ink": "#FFFFFF",
+   "contrast": 7.86
+  },
+  {
+   "strip": 72,
+   "frame": 15,
+   "pos": 2,
+   "icon": "Island",
+   "i": 72,
+   "bg": "#3D22F5",
+   "ink": "#FFFFFF",
+   "contrast": 7.65
+  },
+  {
+   "strip": 73,
+   "frame": 15,
+   "pos": 3,
+   "icon": "Beach",
+   "i": 73,
+   "bg": "#4A22F5",
+   "ink": "#FFFFFF",
+   "contrast": 7.4
+  },
+  {
+   "strip": 74,
+   "frame": 15,
+   "pos": 4,
+   "icon": "Desert",
+   "i": 74,
+   "bg": "#5622F5",
+   "ink": "#FFFFFF",
+   "contrast": 7.14
+  },
+  {
+   "strip": 75,
+   "frame": 15,
+   "pos": 5,
+   "icon": "Earth",
+   "i": 75,
+   "bg": "#6322F5",
+   "ink": "#FFFFFF",
+   "contrast": 6.82
+  },
+  {
+   "strip": 76,
+   "frame": 16,
+   "pos": 1,
+   "icon": "Globe",
+   "i": 76,
+   "bg": "#6F22F5",
+   "ink": "#FFFFFF",
+   "contrast": 6.52
+  },
+  {
+   "strip": 77,
+   "frame": 16,
+   "pos": 2,
+   "icon": "Saturn",
+   "i": 77,
+   "bg": "#7C22F5",
+   "ink": "#FFFFFF",
+   "contrast": 6.17
+  },
+  {
+   "strip": 78,
+   "frame": 16,
+   "pos": 3,
+   "icon": "Moon01",
+   "i": 78,
+   "bg": "#8922F5",
+   "ink": "#FFFFFF",
+   "contrast": 5.82
+  },
+  {
+   "strip": 79,
+   "frame": 16,
+   "pos": 4,
+   "icon": "Star",
+   "i": 79,
+   "bg": "#9522F5",
+   "ink": "#FFFFFF",
+   "contrast": 5.49
+  },
+  {
+   "strip": 80,
+   "frame": 16,
+   "pos": 5,
+   "icon": "Sparkles",
+   "i": 80,
+   "bg": "#A222F5",
+   "ink": "#FFFFFF",
+   "contrast": 5.14
+  },
+  {
+   "strip": 81,
+   "frame": 17,
+   "pos": 1,
+   "icon": "Bird",
+   "i": 81,
+   "bg": "#AF22F5",
+   "ink": "#FFFFFF",
+   "contrast": 4.81
+  },
+  {
+   "strip": 82,
+   "frame": 17,
+   "pos": 2,
+   "icon": "Feather",
+   "i": 82,
+   "bg": "#B822F1",
+   "ink": "#FFFFFF",
+   "contrast": 4.63
+  },
+  {
+   "strip": 83,
+   "frame": 17,
+   "pos": 3,
+   "icon": "Snail",
+   "i": 83,
+   "bg": "#D024FF",
+   "ink": "#18181B",
+   "contrast": 4.54
+  },
+  {
+   "strip": 84,
+   "frame": 17,
+   "pos": 4,
+   "icon": "Rabbit",
+   "i": 84,
+   "bg": "#D723F7",
+   "ink": "#18181B",
+   "contrast": 4.62
+  },
+  {
+   "strip": 85,
+   "frame": 17,
+   "pos": 5,
+   "icon": "Horse",
+   "i": 85,
+   "bg": "#E122F5",
+   "ink": "#18181B",
+   "contrast": 4.85
+  },
+  {
+   "strip": 86,
+   "frame": 18,
+   "pos": 1,
+   "icon": "Panda",
+   "i": 86,
+   "bg": "#EE22F5",
+   "ink": "#18181B",
+   "contrast": 5.22
+  },
+  {
+   "strip": 87,
+   "frame": 18,
+   "pos": 2,
+   "icon": "Camel",
+   "i": 87,
+   "bg": "#F522EF",
+   "ink": "#18181B",
+   "contrast": 5.36
+  },
+  {
+   "strip": 88,
+   "frame": 18,
+   "pos": 3,
+   "icon": "Octopus",
+   "i": 88,
+   "bg": "#F522E3",
+   "ink": "#18181B",
+   "contrast": 5.25
+  },
+  {
+   "strip": 89,
+   "frame": 18,
+   "pos": 4,
+   "icon": "Crab",
+   "i": 89,
+   "bg": "#F522D6",
+   "ink": "#18181B",
+   "contrast": 5.13
+  },
+  {
+   "strip": 90,
+   "frame": 18,
+   "pos": 5,
+   "icon": "Shell",
+   "i": 90,
+   "bg": "#F522C9",
+   "ink": "#18181B",
+   "contrast": 5.02
+  },
+  {
+   "strip": 91,
+   "frame": 19,
+   "pos": 1,
+   "icon": "Turtle",
+   "i": 91,
+   "bg": "#F522BD",
+   "ink": "#18181B",
+   "contrast": 4.93
+  },
+  {
+   "strip": 92,
+   "frame": 19,
+   "pos": 2,
+   "icon": "Fish",
+   "i": 92,
+   "bg": "#F522B0",
+   "ink": "#18181B",
+   "contrast": 4.84
+  },
+  {
+   "strip": 93,
+   "frame": 19,
+   "pos": 3,
+   "icon": "PawPrint",
+   "i": 93,
+   "bg": "#F522A3",
+   "ink": "#18181B",
+   "contrast": 4.76
+  },
+  {
+   "strip": 94,
+   "frame": 19,
+   "pos": 4,
+   "icon": "Cat",
+   "i": 94,
+   "bg": "#F52297",
+   "ink": "#18181B",
+   "contrast": 4.69
+  },
+  {
+   "strip": 95,
+   "frame": 19,
+   "pos": 5,
+   "icon": "ChickenThighs",
+   "i": 95,
+   "bg": "#F5228A",
+   "ink": "#18181B",
+   "contrast": 4.62
+  },
+  {
+   "strip": 96,
+   "frame": 20,
+   "pos": 1,
+   "icon": "RubberDuck",
+   "i": 96,
+   "bg": "#F7237F",
+   "ink": "#18181B",
+   "contrast": 4.64
+  },
+  {
+   "strip": 97,
+   "frame": 20,
+   "pos": 2,
+   "icon": "Squirrel",
+   "i": 97,
+   "bg": "#F92373",
+   "ink": "#18181B",
+   "contrast": 4.65
+  },
+  {
+   "strip": 98,
+   "frame": 20,
+   "pos": 3,
+   "icon": "Beef",
+   "i": 98,
+   "bg": "#F92366",
+   "ink": "#18181B",
+   "contrast": 4.61
+  },
+  {
+   "strip": 99,
+   "frame": 20,
+   "pos": 4,
+   "icon": "NaturalFood",
+   "i": 99,
+   "bg": "#FB235A",
+   "ink": "#18181B",
+   "contrast": 4.63
+  },
+  {
+   "strip": 100,
+   "frame": 20,
+   "pos": 5,
+   "icon": "Honey01",
+   "i": 100,
+   "bg": "#FC234D",
+   "ink": "#18181B",
+   "contrast": 4.63
+  }
+ ],
+ "set2": [
+  {
+   "strip": 1,
+   "frame": 1,
+   "pos": 1,
+   "icon": "Heart",
+   "i": 1,
+   "bg": "#F7C6D0",
+   "ink": "#18181B",
+   "contrast": 11.76
+  },
+  {
+   "strip": 2,
+   "frame": 1,
+   "pos": 2,
+   "icon": "Diamond",
+   "i": 2,
+   "bg": "#F7C7CE",
+   "ink": "#18181B",
+   "contrast": 11.82
+  },
+  {
+   "strip": 3,
+   "frame": 1,
+   "pos": 3,
+   "icon": "Crown",
+   "i": 3,
+   "bg": "#F8CAC9",
+   "ink": "#18181B",
+   "contrast": 12.05
+  },
+  {
+   "strip": 4,
+   "frame": 1,
+   "pos": 4,
+   "icon": "Gift",
+   "i": 4,
+   "bg": "#F8CDC4",
+   "ink": "#18181B",
+   "contrast": 12.25
+  },
+  {
+   "strip": 5,
+   "frame": 1,
+   "pos": 5,
+   "icon": "GiftCard",
+   "i": 5,
+   "bg": "#F9D0BF",
+   "ink": "#18181B",
+   "contrast": 12.49
+  },
+  {
+   "strip": 6,
+   "frame": 2,
+   "pos": 1,
+   "icon": "Party",
+   "i": 6,
+   "bg": "#F9D2BC",
+   "ink": "#18181B",
+   "contrast": 12.63
+  },
+  {
+   "strip": 7,
+   "frame": 2,
+   "pos": 2,
+   "icon": "Balloon",
+   "i": 7,
+   "bg": "#F9D3BB",
+   "ink": "#18181B",
+   "contrast": 12.71
+  },
+  {
+   "strip": 8,
+   "frame": 2,
+   "pos": 3,
+   "icon": "Kite",
+   "i": 8,
+   "bg": "#F9D8B9",
+   "ink": "#18181B",
+   "contrast": 13.12
+  },
+  {
+   "strip": 9,
+   "frame": 2,
+   "pos": 4,
+   "icon": "MusicNote01",
+   "i": 9,
+   "bg": "#F8DEB5",
+   "ink": "#18181B",
+   "contrast": 13.59
+  },
+  {
+   "strip": 10,
+   "frame": 2,
+   "pos": 5,
+   "icon": "MusicNote02",
+   "i": 10,
+   "bg": "#F8E4B2",
+   "ink": "#18181B",
+   "contrast": 14.12
+  },
+  {
+   "strip": 11,
+   "frame": 3,
+   "pos": 1,
+   "icon": "Headphones",
+   "i": 11,
+   "bg": "#F8E8B0",
+   "ink": "#18181B",
+   "contrast": 14.48
+  },
+  {
+   "strip": 12,
+   "frame": 3,
+   "pos": 2,
+   "icon": "Mic01",
+   "i": 12,
+   "bg": "#F7E8B0",
+   "ink": "#18181B",
+   "contrast": 14.45
+  },
+  {
+   "strip": 13,
+   "frame": 3,
+   "pos": 3,
+   "icon": "Guitar",
+   "i": 13,
+   "bg": "#F0E8B3",
+   "ink": "#18181B",
+   "contrast": 14.26
+  },
+  {
+   "strip": 14,
+   "frame": 3,
+   "pos": 4,
+   "icon": "Drum",
+   "i": 14,
+   "bg": "#E7E7B6",
+   "ink": "#18181B",
+   "contrast": 13.92
+  },
+  {
+   "strip": 15,
+   "frame": 3,
+   "pos": 5,
+   "icon": "Camera01",
+   "i": 15,
+   "bg": "#DDE6B9",
+   "ink": "#18181B",
+   "contrast": 13.58
+  },
+  {
+   "strip": 16,
+   "frame": 4,
+   "pos": 1,
+   "icon": "Camera02",
+   "i": 16,
+   "bg": "#D6E6BC",
+   "ink": "#18181B",
+   "contrast": 13.42
+  },
+  {
+   "strip": 17,
+   "frame": 4,
+   "pos": 2,
+   "icon": "Video01",
+   "i": 17,
+   "bg": "#D5E6BC",
+   "ink": "#18181B",
+   "contrast": 13.39
+  },
+  {
+   "strip": 18,
+   "frame": 4,
+   "pos": 3,
+   "icon": "Film01",
+   "i": 18,
+   "bg": "#D1E5C0",
+   "ink": "#18181B",
+   "contrast": 13.23
+  },
+  {
+   "strip": 19,
+   "frame": 4,
+   "pos": 4,
+   "icon": "Dice",
+   "i": 19,
+   "bg": "#CBE5C6",
+   "ink": "#18181B",
+   "contrast": 13.13
+  },
+  {
+   "strip": 20,
+   "frame": 4,
+   "pos": 5,
+   "icon": "GameController01",
+   "i": 20,
+   "bg": "#C5E4CD",
+   "ink": "#18181B",
+   "contrast": 12.95
+  },
+  {
+   "strip": 21,
+   "frame": 5,
+   "pos": 1,
+   "icon": "Gamepad01",
+   "i": 21,
+   "bg": "#C1E3D2",
+   "ink": "#18181B",
+   "contrast": 12.81
+  },
+  {
+   "strip": 22,
+   "frame": 5,
+   "pos": 2,
+   "icon": "Gameboy",
+   "i": 22,
+   "bg": "#BFE3D4",
+   "ink": "#18181B",
+   "contrast": 12.78
+  },
+  {
+   "strip": 23,
+   "frame": 5,
+   "pos": 3,
+   "icon": "Football",
+   "i": 23,
+   "bg": "#C0E2D8",
+   "ink": "#18181B",
+   "contrast": 12.75
+  },
+  {
+   "strip": 24,
+   "frame": 5,
+   "pos": 4,
+   "icon": "Basketball01",
+   "i": 24,
+   "bg": "#C0E1DF",
+   "ink": "#18181B",
+   "contrast": 12.72
+  },
+  {
+   "strip": 25,
+   "frame": 5,
+   "pos": 5,
+   "icon": "Volleyball",
+   "i": 25,
+   "bg": "#C2DFE8",
+   "ink": "#18181B",
+   "contrast": 12.67
+  },
+  {
+   "strip": 26,
+   "frame": 6,
+   "pos": 1,
+   "icon": "Baseball",
+   "i": 26,
+   "bg": "#C3DEEF",
+   "ink": "#18181B",
+   "contrast": 12.67
+  },
+  {
+   "strip": 27,
+   "frame": 6,
+   "pos": 2,
+   "icon": "AmericanFootball",
+   "i": 27,
+   "bg": "#C3DDF2",
+   "ink": "#18181B",
+   "contrast": 12.61
+  },
+  {
+   "strip": 28,
+   "frame": 6,
+   "pos": 3,
+   "icon": "Bowling",
+   "i": 28,
+   "bg": "#C3DBF2",
+   "ink": "#18181B",
+   "contrast": 12.43
+  },
+  {
+   "strip": 29,
+   "frame": 6,
+   "pos": 4,
+   "icon": "TennisBall",
+   "i": 29,
+   "bg": "#C4D6F1",
+   "ink": "#18181B",
+   "contrast": 12.01
+  },
+  {
+   "strip": 30,
+   "frame": 6,
+   "pos": 5,
+   "icon": "Badminton",
+   "i": 30,
+   "bg": "#C4D0F0",
+   "ink": "#18181B",
+   "contrast": 11.5
+  },
+  {
+   "strip": 31,
+   "frame": 7,
+   "pos": 1,
+   "icon": "Award01",
+   "i": 31,
+   "bg": "#C5CBEF",
+   "ink": "#18181B",
+   "contrast": 11.1
+  },
+  {
+   "strip": 32,
+   "frame": 7,
+   "pos": 2,
+   "icon": "Trophy",
+   "i": 32,
+   "bg": "#C5C8EE",
+   "ink": "#18181B",
+   "contrast": 10.86
+  },
+  {
+   "strip": 33,
+   "frame": 7,
+   "pos": 3,
+   "icon": "Medal01",
+   "i": 33,
+   "bg": "#C6C8EE",
+   "ink": "#18181B",
+   "contrast": 10.88
+  },
+  {
+   "strip": 34,
+   "frame": 7,
+   "pos": 4,
+   "icon": "MedalFirstPlace",
+   "i": 34,
+   "bg": "#C9C7ED",
+   "ink": "#18181B",
+   "contrast": 10.86
+  },
+  {
+   "strip": 35,
+   "frame": 7,
+   "pos": 5,
+   "icon": "StarAward01",
+   "i": 35,
+   "bg": "#CEC7ED",
+   "ink": "#18181B",
+   "contrast": 10.98
+  },
+  {
+   "strip": 36,
+   "frame": 8,
+   "pos": 1,
+   "icon": "Book01",
+   "i": 36,
+   "bg": "#D3C6EC",
+   "ink": "#18181B",
+   "contrast": 11.02
+  },
+  {
+   "strip": 37,
+   "frame": 8,
+   "pos": 2,
+   "icon": "Book02",
+   "i": 37,
+   "bg": "#D6C6EC",
+   "ink": "#18181B",
+   "contrast": 11.09
+  },
+  {
+   "strip": 38,
+   "frame": 8,
+   "pos": 3,
+   "icon": "BookOpen01",
+   "i": 38,
+   "bg": "#D6C6EB",
+   "ink": "#18181B",
+   "contrast": 11.08
+  },
+  {
+   "strip": 39,
+   "frame": 8,
+   "pos": 4,
+   "icon": "Pencil",
+   "i": 39,
+   "bg": "#D6C4E7",
+   "ink": "#18181B",
+   "contrast": 10.89
+  },
+  {
+   "strip": 40,
+   "frame": 8,
+   "pos": 5,
+   "icon": "Edit01",
+   "i": 40,
+   "bg": "#D7C2E0",
+   "ink": "#18181B",
+   "contrast": 10.7
+  },
+  {
+   "strip": 41,
+   "frame": 9,
+   "pos": 1,
+   "icon": "Brush",
+   "i": 41,
+   "bg": "#D8C0D8",
+   "ink": "#18181B",
+   "contrast": 10.5
+  },
+  {
+   "strip": 42,
+   "frame": 9,
+   "pos": 2,
+   "icon": "Palette",
+   "i": 42,
+   "bg": "#D8BED3",
+   "ink": "#18181B",
+   "contrast": 10.31
+  },
+  {
+   "strip": 43,
+   "frame": 9,
+   "pos": 3,
+   "icon": "ColorPicker",
+   "i": 43,
+   "bg": "#D8BDD1",
+   "ink": "#18181B",
+   "contrast": 10.22
+  },
+  {
+   "strip": 44,
+   "frame": 9,
+   "pos": 4,
+   "icon": "Scissors",
+   "i": 44,
+   "bg": "#D6B6C8",
+   "ink": "#18181B",
+   "contrast": 9.6
+  },
+  {
+   "strip": 45,
+   "frame": 9,
+   "pos": 5,
+   "icon": "Ruler",
+   "i": 45,
+   "bg": "#D2A8B9",
+   "ink": "#18181B",
+   "contrast": 8.47
+  },
+  {
+   "strip": 46,
+   "frame": 10,
+   "pos": 1,
+   "icon": "Bulb",
+   "i": 46,
+   "bg": "#CE9AA8",
+   "ink": "#18181B",
+   "contrast": 7.43
+  },
+  {
+   "strip": 47,
+   "frame": 10,
+   "pos": 2,
+   "icon": "Idea",
+   "i": 47,
+   "bg": "#CA8E9B",
+   "ink": "#18181B",
+   "contrast": 6.63
+  },
+  {
+   "strip": 48,
+   "frame": 10,
+   "pos": 3,
+   "icon": "Lamp",
+   "i": 48,
+   "bg": "#C98A96",
+   "ink": "#18181B",
+   "contrast": 6.38
+  },
+  {
+   "strip": 49,
+   "frame": 10,
+   "pos": 4,
+   "icon": "Flashlight",
+   "i": 49,
+   "bg": "#C9868E",
+   "ink": "#18181B",
+   "contrast": 6.15
+  },
+  {
+   "strip": 50,
+   "frame": 10,
+   "pos": 5,
+   "icon": "Lantern",
+   "i": 50,
+   "bg": "#C87F7C",
+   "ink": "#18181B",
+   "contrast": 5.72
+  },
+  {
+   "strip": 51,
+   "frame": 11,
+   "pos": 1,
+   "icon": "Lock",
+   "i": 51,
+   "bg": "#C77668",
+   "ink": "#18181B",
+   "contrast": 5.25
+  },
+  {
+   "strip": 52,
+   "frame": 11,
+   "pos": 2,
+   "icon": "Key01",
+   "i": 52,
+   "bg": "#C66F56",
+   "ink": "#18181B",
+   "contrast": 4.9
+  },
+  {
+   "strip": 53,
+   "frame": 11,
+   "pos": 3,
+   "icon": "Umbrella",
+   "i": 53,
+   "bg": "#C66B4E",
+   "ink": "#18181B",
+   "contrast": 4.74
+  },
+  {
+   "strip": 54,
+   "frame": 11,
+   "pos": 4,
+   "icon": "Glasses",
+   "i": 54,
+   "bg": "#C66E4C",
+   "ink": "#18181B",
+   "contrast": 4.84
+  },
+  {
+   "strip": 55,
+   "frame": 11,
+   "pos": 5,
+   "icon": "Sunglasses",
+   "i": 55,
+   "bg": "#C77848",
+   "ink": "#18181B",
+   "contrast": 5.24
+  },
+  {
+   "strip": 56,
+   "frame": 12,
+   "pos": 1,
+   "icon": "Clock01",
+   "i": 56,
+   "bg": "#C88542",
+   "ink": "#18181B",
+   "contrast": 5.81
+  },
+  {
+   "strip": 57,
+   "frame": 12,
+   "pos": 2,
+   "icon": "Clock02",
+   "i": 57,
+   "bg": "#C9903D",
+   "ink": "#18181B",
+   "contrast": 6.36
+  },
+  {
+   "strip": 58,
+   "frame": 12,
+   "pos": 3,
+   "icon": "Hourglass",
+   "i": 58,
+   "bg": "#C9973A",
+   "ink": "#18181B",
+   "contrast": 6.72
+  },
+  {
+   "strip": 59,
+   "frame": 12,
+   "pos": 4,
+   "icon": "Calendar01",
+   "i": 59,
+   "bg": "#C5973B",
+   "ink": "#18181B",
+   "contrast": 6.63
+  },
+  {
+   "strip": 60,
+   "frame": 12,
+   "pos": 5,
+   "icon": "Calendar03",
+   "i": 60,
+   "bg": "#B7953D",
+   "ink": "#18181B",
+   "contrast": 6.23
+  },
+  {
+   "strip": 61,
+   "frame": 13,
+   "pos": 1,
+   "icon": "Mail01",
+   "i": 61,
+   "bg": "#A29340",
+   "ink": "#18181B",
+   "contrast": 5.72
+  },
+  {
+   "strip": 62,
+   "frame": 13,
+   "pos": 2,
+   "icon": "Message01",
+   "i": 62,
+   "bg": "#8E9143",
+   "ink": "#18181B",
+   "contrast": 5.3
+  },
+  {
+   "strip": 63,
+   "frame": 13,
+   "pos": 3,
+   "icon": "Chat",
+   "i": 63,
+   "bg": "#808F45",
+   "ink": "#18181B",
+   "contrast": 5.01
+  },
+  {
+   "strip": 64,
+   "frame": 13,
+   "pos": 4,
+   "icon": "Phone",
+   "i": 64,
+   "bg": "#7C8F47",
+   "ink": "#18181B",
+   "contrast": 4.96
+  },
+  {
+   "strip": 65,
+   "frame": 13,
+   "pos": 5,
+   "icon": "Telephone",
+   "i": 65,
+   "bg": "#6F8E52",
+   "ink": "#18181B",
+   "contrast": 4.78
+  },
+  {
+   "strip": 66,
+   "frame": 14,
+   "pos": 1,
+   "icon": "SmartPhone01",
+   "i": 66,
+   "bg": "#598E63",
+   "ink": "#18181B",
+   "contrast": 4.62
+  },
+  {
+   "strip": 67,
+   "frame": 14,
+   "pos": 2,
+   "icon": "Laptop",
+   "i": 67,
+   "bg": "#479179",
+   "ink": "#18181B",
+   "contrast": 4.72
+  },
+  {
+   "strip": 68,
+   "frame": 14,
+   "pos": 3,
+   "icon": "Computer",
+   "i": 68,
+   "bg": "#379086",
+   "ink": "#18181B",
+   "contrast": 4.64
+  },
+  {
+   "strip": 69,
+   "frame": 14,
+   "pos": 4,
+   "icon": "Printer",
+   "i": 69,
+   "bg": "#33908A",
+   "ink": "#18181B",
+   "contrast": 4.64
+  },
+  {
+   "strip": 70,
+   "frame": 14,
+   "pos": 5,
+   "icon": "Keyboard",
+   "i": 70,
+   "bg": "#2B7F80",
+   "ink": "#FFFFFF",
+   "contrast": 4.72
+  },
+  {
+   "strip": 71,
+   "frame": 15,
+   "pos": 1,
+   "icon": "Usb",
+   "i": 71,
+   "bg": "#3B7E8C",
+   "ink": "#FFFFFF",
+   "contrast": 4.62
+  },
+  {
+   "strip": 72,
+   "frame": 15,
+   "pos": 2,
+   "icon": "ShoppingBag01",
+   "i": 72,
+   "bg": "#437590",
+   "ink": "#FFFFFF",
+   "contrast": 5.02
+  },
+  {
+   "strip": 73,
+   "frame": 15,
+   "pos": 3,
+   "icon": "ShoppingCart01",
+   "i": 73,
+   "bg": "#496D93",
+   "ink": "#FFFFFF",
+   "contrast": 5.4
+  },
+  {
+   "strip": 74,
+   "frame": 15,
+   "pos": 4,
+   "icon": "Wallet01",
+   "i": 74,
+   "bg": "#4C6A94",
+   "ink": "#FFFFFF",
+   "contrast": 5.53
+  },
+  {
+   "strip": 75,
+   "frame": 15,
+   "pos": 5,
+   "icon": "CreditCard",
+   "i": 75,
+   "bg": "#4E6591",
+   "ink": "#FFFFFF",
+   "contrast": 5.84
+  },
+  {
+   "strip": 76,
+   "frame": 16,
+   "pos": 1,
+   "icon": "Money01",
+   "i": 76,
+   "bg": "#515A8A",
+   "ink": "#FFFFFF",
+   "contrast": 6.61
+  },
+  {
+   "strip": 77,
+   "frame": 16,
+   "pos": 2,
+   "icon": "DollarCircle",
+   "i": 77,
+   "bg": "#554C82",
+   "ink": "#FFFFFF",
+   "contrast": 7.66
+  },
+  {
+   "strip": 78,
+   "frame": 16,
+   "pos": 3,
+   "icon": "Banknote",
+   "i": 78,
+   "bg": "#59407C",
+   "ink": "#FFFFFF",
+   "contrast": 8.57
+  },
+  {
+   "strip": 79,
+   "frame": 16,
+   "pos": 4,
+   "icon": "Tag01",
+   "i": 79,
+   "bg": "#5B3A78",
+   "ink": "#FFFFFF",
+   "contrast": 9.05
+  },
+  {
+   "strip": 80,
+   "frame": 16,
+   "pos": 5,
+   "icon": "Label",
+   "i": 80,
+   "bg": "#5D3974",
+   "ink": "#FFFFFF",
+   "contrast": 9.12
+  },
+  {
+   "strip": 81,
+   "frame": 17,
+   "pos": 1,
+   "icon": "Discount",
+   "i": 81,
+   "bg": "#643568",
+   "ink": "#FFFFFF",
+   "contrast": 9.33
+  },
+  {
+   "strip": 82,
+   "frame": 17,
+   "pos": 2,
+   "icon": "Ticket01",
+   "i": 82,
+   "bg": "#6D3058",
+   "ink": "#FFFFFF",
+   "contrast": 9.49
+  },
+  {
+   "strip": 83,
+   "frame": 17,
+   "pos": 3,
+   "icon": "TicketStar",
+   "i": 83,
+   "bg": "#752B4A",
+   "ink": "#FFFFFF",
+   "contrast": 9.54
+  },
+  {
+   "strip": 84,
+   "frame": 17,
+   "pos": 4,
+   "icon": "Package",
+   "i": 84,
+   "bg": "#7A2841",
+   "ink": "#FFFFFF",
+   "contrast": 9.51
+  },
+  {
+   "strip": 85,
+   "frame": 17,
+   "pos": 5,
+   "icon": "Box",
+   "i": 85,
+   "bg": "#78283F",
+   "ink": "#FFFFFF",
+   "contrast": 9.66
+  },
+  {
+   "strip": 86,
+   "frame": 18,
+   "pos": 1,
+   "icon": "TShirt",
+   "i": 86,
+   "bg": "#6F2B3B",
+   "ink": "#FFFFFF",
+   "contrast": 10.07
+  },
+  {
+   "strip": 87,
+   "frame": 18,
+   "pos": 2,
+   "icon": "Hat",
+   "i": 87,
+   "bg": "#622E35",
+   "ink": "#FFFFFF",
+   "contrast": 10.71
+  },
+  {
+   "strip": 88,
+   "frame": 18,
+   "pos": 3,
+   "icon": "Cap",
+   "i": 88,
+   "bg": "#55312F",
+   "ink": "#FFFFFF",
+   "contrast": 11.25
+  },
+  {
+   "strip": 89,
+   "frame": 18,
+   "pos": 4,
+   "icon": "CowboyHat",
+   "i": 89,
+   "bg": "#4C342B",
+   "ink": "#FFFFFF",
+   "contrast": 11.45
+  },
+  {
+   "strip": 90,
+   "frame": 18,
+   "pos": 5,
+   "icon": "Socks",
+   "i": 90,
+   "bg": "#49342B",
+   "ink": "#FFFFFF",
+   "contrast": 11.61
+  },
+  {
+   "strip": 91,
+   "frame": 19,
+   "pos": 1,
+   "icon": "Necklace",
+   "i": 91,
+   "bg": "#41322F",
+   "ink": "#FFFFFF",
+   "contrast": 12.19
+  },
+  {
+   "strip": 92,
+   "frame": 19,
+   "pos": 2,
+   "icon": "Perfume",
+   "i": 92,
+   "bg": "#352E37",
+   "ink": "#FFFFFF",
+   "contrast": 13.15
+  },
+  {
+   "strip": 93,
+   "frame": 19,
+   "pos": 3,
+   "icon": "Mirror",
+   "i": 93,
+   "bg": "#282B3F",
+   "ink": "#FFFFFF",
+   "contrast": 13.93
+  },
+  {
+   "strip": 94,
+   "frame": 19,
+   "pos": 4,
+   "icon": "HairDryer",
+   "i": 94,
+   "bg": "#1E2845",
+   "ink": "#FFFFFF",
+   "contrast": 14.54
+  },
+  {
+   "strip": 95,
+   "frame": 19,
+   "pos": 5,
+   "icon": "Baby01",
+   "i": 95,
+   "bg": "#1B2747",
+   "ink": "#FFFFFF",
+   "contrast": 14.71
+  },
+  {
+   "strip": 96,
+   "frame": 20,
+   "pos": 1,
+   "icon": "Smile",
+   "i": 96,
+   "bg": "#1A2440",
+   "ink": "#FFFFFF",
+   "contrast": 15.33
+  },
+  {
+   "strip": 97,
+   "frame": 20,
+   "pos": 2,
+   "icon": "Happy",
+   "i": 97,
+   "bg": "#181F34",
+   "ink": "#FFFFFF",
+   "contrast": 16.35
+  },
+  {
+   "strip": 98,
+   "frame": 20,
+   "pos": 3,
+   "icon": "Wink",
+   "i": 98,
+   "bg": "#151926",
+   "ink": "#FFFFFF",
+   "contrast": 17.52
+  },
+  {
+   "strip": 99,
+   "frame": 20,
+   "pos": 4,
+   "icon": "Tongue",
+   "i": 99,
+   "bg": "#13141B",
+   "ink": "#FFFFFF",
+   "contrast": 18.36
+  },
+  {
+   "strip": 100,
+   "frame": 20,
+   "pos": 5,
+   "icon": "Laugh",
+   "i": 100,
+   "bg": "#121216",
+   "ink": "#FFFFFF",
+   "contrast": 18.69
+  }
+ ]
+}

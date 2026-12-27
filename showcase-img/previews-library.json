@@ -1,8 +1,1398 @@
 {
  "version": 1,
- "updated": "2026-12-27T03:44:49.000Z",
+ "updated": "2026-12-27T03:56:07.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Dawn to Midnight — With Icons",
+   "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "dawn to midnight in 19 strips, with icons.\n\ndawn pink and peach into sky blue, sunset orange and deep midnight navy. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · dawn to midnight\n\ntwo tones, one gradient, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Dawn to Midnight multitone 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, dawn pink and peach into sky blue, sunset orange and deep midnight navy.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-icons.png\nAll 5 multitone palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Brown & Baby Blue — With Icons",
+   "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "brown & baby blue in 19 strips, with icons.\n\ndeep brown fading through warm grey into soft baby blue. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · brown & baby blue\n\ntwo tones, one gradient, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Brown & Baby Blue multitone 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, deep brown fading through warm grey into soft baby blue.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-icons.png\nAll 5 multitone palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Matcha & Espresso — With Icons",
+   "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "matcha & espresso in 19 strips, with icons.\n\nfresh matcha green melting into creamy beige and dark espresso. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · matcha & espresso\n\ntwo tones, one gradient, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Matcha & Espresso multitone 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, fresh matcha green melting into creamy beige and dark espresso.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-icons.png\nAll 5 multitone palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Sakura & Slate — With Icons",
+   "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "sakura & slate in 19 strips, with icons.\n\nsoft sakura pink drifting into cool slate grey. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · sakura & slate\n\ntwo tones, one gradient, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Sakura & Slate multitone 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, soft sakura pink drifting into cool slate grey.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-icons.png\nAll 5 multitone palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Desert Dusk — With Icons",
+   "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "desert dusk in 19 strips, with icons.\n\npale desert sand warming into terracotta, plum and deep dusk blue. swipe through.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · desert dusk\n\ntwo tones, one gradient, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Desert Dusk multitone 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, pale desert sand warming into terracotta, plum and deep dusk blue.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-icons.png\nAll 5 multitone palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Dawn to Midnight — Pure",
+   "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "dawn to midnight in 19 strips.\n\npure color gradient, dawn pink and peach into sky blue, sunset orange and deep midnight navy. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · dawn to midnight\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Dawn to Midnight multitone 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, dawn pink and peach into sky blue, sunset orange and deep midnight navy.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/01-dawn-to-midnight/preview-pure.png\nAll 5 multitone palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Brown & Baby Blue — Pure",
+   "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "brown & baby blue in 19 strips.\n\npure color gradient, deep brown fading through warm grey into soft baby blue. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · brown & baby blue\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Brown & Baby Blue multitone 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, deep brown fading through warm grey into soft baby blue.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/02-brown-and-baby-blue/preview-pure.png\nAll 5 multitone palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Matcha & Espresso — Pure",
+   "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "matcha & espresso in 19 strips.\n\npure color gradient, fresh matcha green melting into creamy beige and dark espresso. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · matcha & espresso\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Matcha & Espresso multitone 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, fresh matcha green melting into creamy beige and dark espresso.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/03-matcha-and-espresso/preview-pure.png\nAll 5 multitone palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Sakura & Slate — Pure",
+   "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "sakura & slate in 19 strips.\n\npure color gradient, soft sakura pink drifting into cool slate grey. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · sakura & slate\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Sakura & Slate multitone 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, soft sakura pink drifting into cool slate grey.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/04-sakura-and-slate/preview-pure.png\nAll 5 multitone palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Desert Dusk — Pure",
+   "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "desert dusk in 19 strips.\n\npure color gradient, pale desert sand warming into terracotta, plum and deep dusk blue. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · desert dusk\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Desert Dusk multitone 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), no icons, pale desert sand warming into terracotta, plum and deep dusk blue.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/05-desert-dusk/preview-pure.png\nAll 5 multitone palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-multitone-strips/dec27-multitone-all-pure.zip"
+  },
   {
    "id": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons",
    "date": "2026-12-27",

@@ -1,0 +1,995 @@
+{
+  "01-dawn-to-midnight": {
+    "title": "Dawn to Midnight",
+    "sampled": [
+      "#ECA39E",
+      "#F2B695",
+      "#F7C68B",
+      "#F8D087",
+      "#B7DBEF",
+      "#84BDEA",
+      "#55A4DE",
+      "#3189CC",
+      "#4E97D2",
+      "#F1C46F",
+      "#F0A64E",
+      "#EA7C43",
+      "#DE523C",
+      "#C14056",
+      "#8E3D78",
+      "#5C387F",
+      "#3A3472",
+      "#222B5A",
+      "#0C1330"
+    ],
+    "stops19": [
+      "#ECA39E",
+      "#F2B695",
+      "#F7C68B",
+      "#F8D087",
+      "#B7DBEF",
+      "#84BDEA",
+      "#55A4DE",
+      "#3189CC",
+      "#4E97D2",
+      "#F1C46F",
+      "#F0A64E",
+      "#EA7C43",
+      "#DE523C",
+      "#C14056",
+      "#8E3D78",
+      "#5C387F",
+      "#3A3472",
+      "#222B5A",
+      "#0C1330"
+    ],
+    "icons": [
+      {
+        "i": 1,
+        "bg": "#ECA39E",
+        "icon": "Sunrise",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.26
+      },
+      {
+        "i": 2,
+        "bg": "#F2B695",
+        "icon": "Sun01",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 10.7
+      },
+      {
+        "i": 3,
+        "bg": "#F7C68B",
+        "icon": "Sun02",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 12.05
+      },
+      {
+        "i": 4,
+        "bg": "#F8D087",
+        "icon": "Sun03",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 12.92
+      },
+      {
+        "i": 5,
+        "bg": "#B7DBEF",
+        "icon": "SunCloud01",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 12.94
+      },
+      {
+        "i": 6,
+        "bg": "#84BDEA",
+        "icon": "Bird",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.39
+      },
+      {
+        "i": 7,
+        "bg": "#55A4DE",
+        "icon": "Cloud",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 6.97
+      },
+      {
+        "i": 8,
+        "bg": "#3189CC",
+        "icon": "Cloudy",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 5.02
+      },
+      {
+        "i": 9,
+        "bg": "#4E97D2",
+        "icon": "Rainbow",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 6.01
+      },
+      {
+        "i": 10,
+        "bg": "#F1C46F",
+        "icon": "Sunset",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 11.57
+      },
+      {
+        "i": 11,
+        "bg": "#F0A64E",
+        "icon": "SunDim",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.23
+      },
+      {
+        "i": 12,
+        "bg": "#EA7C43",
+        "icon": "SunMoon",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 6.71
+      },
+      {
+        "i": 13,
+        "bg": "#DE523C",
+        "icon": "Moonset",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 4.84
+      },
+      {
+        "i": 14,
+        "bg": "#C14056",
+        "icon": "Moon01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 5.08
+      },
+      {
+        "i": 15,
+        "bg": "#8E3D78",
+        "icon": "MoonCloud",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 6.8
+      },
+      {
+        "i": 16,
+        "bg": "#5C387F",
+        "icon": "MoonStar",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 9.02
+      },
+      {
+        "i": 17,
+        "bg": "#3A3472",
+        "icon": "Stars",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 10.97
+      },
+      {
+        "i": 18,
+        "bg": "#222B5A",
+        "icon": "Comet01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 13.45
+      },
+      {
+        "i": 19,
+        "bg": "#0C1330",
+        "icon": "Zzz",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 18.24
+      }
+    ]
+  },
+  "02-brown-and-baby-blue": {
+    "title": "Brown & Baby Blue",
+    "sampled": [
+      "#1E0F08",
+      "#2F1C0E",
+      "#412615",
+      "#53321F",
+      "#63432E",
+      "#73533C",
+      "#826553",
+      "#8E786A",
+      "#998B80",
+      "#9A9A9C",
+      "#9AA8B5",
+      "#9EB7CD",
+      "#AEC4DB",
+      "#BCD2E7",
+      "#C7DCF1",
+      "#D3E4F6",
+      "#DBEBFA"
+    ],
+    "stops19": [
+      "#1E0F08",
+      "#2D1B0D",
+      "#3D2414",
+      "#4D2E1C",
+      "#5C3B27",
+      "#6A4A34",
+      "#785944",
+      "#856958",
+      "#8F7A6D",
+      "#998B80",
+      "#9A9899",
+      "#9AA5B0",
+      "#9DB2C6",
+      "#A7BED5",
+      "#B4CAE1",
+      "#C0D5EB",
+      "#CADEF3",
+      "#D4E5F7",
+      "#DBEBFA"
+    ],
+    "icons": [
+      {
+        "i": 1,
+        "bg": "#1E0F08",
+        "icon": "Coffee03",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 18.63
+      },
+      {
+        "i": 2,
+        "bg": "#2D1B0D",
+        "icon": "Coffee04",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 16.48
+      },
+      {
+        "i": 3,
+        "bg": "#3D2414",
+        "icon": "Chocolate",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 14.37
+      },
+      {
+        "i": 4,
+        "bg": "#4D2E1C",
+        "icon": "Bean",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 12.19
+      },
+      {
+        "i": 5,
+        "bg": "#5C3B27",
+        "icon": "MilkBottle",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 9.95
+      },
+      {
+        "i": 6,
+        "bg": "#6A4A34",
+        "icon": "Milk",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 7.95
+      },
+      {
+        "i": 7,
+        "bg": "#785944",
+        "icon": "TeaPod",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 6.34
+      },
+      {
+        "i": 8,
+        "bg": "#856958",
+        "icon": "Drink",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 5.05
+      },
+      {
+        "i": 9,
+        "bg": "#8F7A6D",
+        "icon": "Feather",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 4.65
+      },
+      {
+        "i": 10,
+        "bg": "#998B80",
+        "icon": "Birdhouse",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 5.72
+      },
+      {
+        "i": 11,
+        "bg": "#9A9899",
+        "icon": "CloudFog",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 6.59
+      },
+      {
+        "i": 12,
+        "bg": "#9AA5B0",
+        "icon": "Snowflake",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 7.54
+      },
+      {
+        "i": 13,
+        "bg": "#9DB2C6",
+        "icon": "Snow",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 8.65
+      },
+      {
+        "i": 14,
+        "bg": "#A7BED5",
+        "icon": "RainDrop",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.86
+      },
+      {
+        "i": 15,
+        "bg": "#B4CAE1",
+        "icon": "Droplets",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 11.22
+      },
+      {
+        "i": 16,
+        "bg": "#C0D5EB",
+        "icon": "Kite",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 12.55
+      },
+      {
+        "i": 17,
+        "bg": "#CADEF3",
+        "icon": "HotAirBalloon",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 13.72
+      },
+      {
+        "i": 18,
+        "bg": "#D4E5F7",
+        "icon": "Wind",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 14.7
+      },
+      {
+        "i": 19,
+        "bg": "#DBEBFA",
+        "icon": "CloudSlowWind",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 15.53
+      }
+    ]
+  },
+  "03-matcha-and-espresso": {
+    "title": "Matcha & Espresso",
+    "sampled": [
+      "#E7F3C8",
+      "#D7EAAA",
+      "#C4DF8C",
+      "#A9CE6C",
+      "#8FBA52",
+      "#B7C978",
+      "#D5D4A4",
+      "#E8DCC0",
+      "#F1E6D2",
+      "#E6D3B4",
+      "#D2B48C",
+      "#B8926A",
+      "#9A704C",
+      "#7C5538",
+      "#63422C",
+      "#4E3222",
+      "#3C261A",
+      "#2A190F",
+      "#1A0E08"
+    ],
+    "stops19": [
+      "#E7F3C8",
+      "#D7EAAA",
+      "#C4DF8C",
+      "#A9CE6C",
+      "#8FBA52",
+      "#B7C978",
+      "#D5D4A4",
+      "#E8DCC0",
+      "#F1E6D2",
+      "#E6D3B4",
+      "#D2B48C",
+      "#B8926A",
+      "#9A704C",
+      "#7C5538",
+      "#63422C",
+      "#4E3222",
+      "#3C261A",
+      "#2A190F",
+      "#1A0E08"
+    ],
+    "icons": [
+      {
+        "i": 1,
+        "bg": "#E7F3C8",
+        "icon": "Leaf03",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 16.26
+      },
+      {
+        "i": 2,
+        "bg": "#D7EAAA",
+        "icon": "Leaf04",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 14.63
+      },
+      {
+        "i": 3,
+        "bg": "#C4DF8C",
+        "icon": "LeafyGreen",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 12.86
+      },
+      {
+        "i": 4,
+        "bg": "#A9CE6C",
+        "icon": "Plant03",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 10.57
+      },
+      {
+        "i": 5,
+        "bg": "#8FBA52",
+        "icon": "Plant04",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 8.39
+      },
+      {
+        "i": 6,
+        "bg": "#B7C978",
+        "icon": "Whisk",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 10.48
+      },
+      {
+        "i": 7,
+        "bg": "#D5D4A4",
+        "icon": "BubbleTea01",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 12.41
+      },
+      {
+        "i": 8,
+        "bg": "#E8DCC0",
+        "icon": "BubbleTea02",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 13.9
+      },
+      {
+        "i": 9,
+        "bg": "#F1E6D2",
+        "icon": "Honey01",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 15.3
+      },
+      {
+        "i": 10,
+        "bg": "#E6D3B4",
+        "icon": "Honey02",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 12.92
+      },
+      {
+        "i": 11,
+        "bg": "#D2B48C",
+        "icon": "MilkOat",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 9.59
+      },
+      {
+        "i": 12,
+        "bg": "#B8926A",
+        "icon": "Mushroom01",
+        "ink": "#1A0E08",
+        "ink_kind": "dark",
+        "contrast": 6.63
+      },
+      {
+        "i": 13,
+        "bg": "#9A704C",
+        "icon": "Tree03",
+        "ink": "#000000",
+        "ink_kind": "dark",
+        "contrast": 4.8
+      },
+      {
+        "i": 14,
+        "bg": "#7C5538",
+        "icon": "Tree04",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 6.53
+      },
+      {
+        "i": 15,
+        "bg": "#63422C",
+        "icon": "Tree05",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 8.95
+      },
+      {
+        "i": 16,
+        "bg": "#4E3222",
+        "icon": "Tree06",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 11.65
+      },
+      {
+        "i": 17,
+        "bg": "#3C261A",
+        "icon": "Pot01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 14.15
+      },
+      {
+        "i": 18,
+        "bg": "#2A190F",
+        "icon": "Pot02",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 16.88
+      },
+      {
+        "i": 19,
+        "bg": "#1A0E08",
+        "icon": "RiceBowl01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 18.91
+      }
+    ]
+  },
+  "04-sakura-and-slate": {
+    "title": "Sakura & Slate",
+    "sampled": [
+      "#FBE4E8",
+      "#F7D0D8",
+      "#F2BCC8",
+      "#EAA6B6",
+      "#E094A6",
+      "#E4B4BE",
+      "#E8C8CC",
+      "#EDE0DE",
+      "#E6E2E4",
+      "#D5D6DC",
+      "#BFC4CE",
+      "#A4ABB8",
+      "#8891A2",
+      "#6E788A",
+      "#586274",
+      "#454E5E",
+      "#343C4A",
+      "#262C38",
+      "#1A1F28"
+    ],
+    "stops19": [
+      "#FBE4E8",
+      "#F7D0D8",
+      "#F2BCC8",
+      "#EAA6B6",
+      "#E094A6",
+      "#E4B4BE",
+      "#E8C8CC",
+      "#EDE0DE",
+      "#E6E2E4",
+      "#D5D6DC",
+      "#BFC4CE",
+      "#A4ABB8",
+      "#8891A2",
+      "#6E788A",
+      "#586274",
+      "#454E5E",
+      "#343C4A",
+      "#262C38",
+      "#1A1F28"
+    ],
+    "icons": [
+      {
+        "i": 1,
+        "bg": "#FBE4E8",
+        "icon": "Sakura",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 15.61
+      },
+      {
+        "i": 2,
+        "bg": "#F7D0D8",
+        "icon": "Cherry",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 13.46
+      },
+      {
+        "i": 3,
+        "bg": "#F2BCC8",
+        "icon": "Flower",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 11.51
+      },
+      {
+        "i": 4,
+        "bg": "#EAA6B6",
+        "icon": "Flower01",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.56
+      },
+      {
+        "i": 5,
+        "bg": "#E094A6",
+        "icon": "FlowerPot",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 8.05
+      },
+      {
+        "i": 6,
+        "bg": "#E4B4BE",
+        "icon": "Rose",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 10.4
+      },
+      {
+        "i": 7,
+        "bg": "#E8C8CC",
+        "icon": "Tulip",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 12.2
+      },
+      {
+        "i": 8,
+        "bg": "#EDE0DE",
+        "icon": "TreeDeciduous",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 14.67
+      },
+      {
+        "i": 9,
+        "bg": "#E6E2E4",
+        "icon": "Trees",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 14.71
+      },
+      {
+        "i": 10,
+        "bg": "#D5D6DC",
+        "icon": "Sparkle",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 13.02
+      },
+      {
+        "i": 11,
+        "bg": "#BFC4CE",
+        "icon": "Diamond01",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 10.79
+      },
+      {
+        "i": 12,
+        "bg": "#A4ABB8",
+        "icon": "Diamond02",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 8.18
+      },
+      {
+        "i": 13,
+        "bg": "#8891A2",
+        "icon": "Snail",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 5.95
+      },
+      {
+        "i": 14,
+        "bg": "#6E788A",
+        "icon": "Leaf01",
+        "ink": "#000000",
+        "ink_kind": "dark",
+        "contrast": 4.72
+      },
+      {
+        "i": 15,
+        "bg": "#586274",
+        "icon": "Plant01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 6.15
+      },
+      {
+        "i": 16,
+        "bg": "#454E5E",
+        "icon": "Plant02",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 8.39
+      },
+      {
+        "i": 17,
+        "bg": "#343C4A",
+        "icon": "Tree07",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 11.1
+      },
+      {
+        "i": 18,
+        "bg": "#262C38",
+        "icon": "Gem",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 14.0
+      },
+      {
+        "i": 19,
+        "bg": "#1A1F28",
+        "icon": "Ribbon",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 16.53
+      }
+    ]
+  },
+  "05-desert-dusk": {
+    "title": "Desert Dusk",
+    "sampled": [
+      "#F6E7C1",
+      "#F3D7A4",
+      "#F0C48A",
+      "#EBB07A",
+      "#E49A68",
+      "#DC8458",
+      "#D06E4A",
+      "#C25A40",
+      "#B04A3C",
+      "#9C4048",
+      "#864054",
+      "#70405C",
+      "#5C3C60",
+      "#4A3860",
+      "#3A345C",
+      "#2E2E56",
+      "#24284C",
+      "#1C2040",
+      "#14162E"
+    ],
+    "stops19": [
+      "#F6E7C1",
+      "#F3D7A4",
+      "#F0C48A",
+      "#EBB07A",
+      "#E49A68",
+      "#DC8458",
+      "#D06E4A",
+      "#C25A40",
+      "#B04A3C",
+      "#9C4048",
+      "#864054",
+      "#70405C",
+      "#5C3C60",
+      "#4A3860",
+      "#3A345C",
+      "#2E2E56",
+      "#24284C",
+      "#1C2040",
+      "#14162E"
+    ],
+    "icons": [
+      {
+        "i": 1,
+        "bg": "#F6E7C1",
+        "icon": "Desert",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 15.39
+      },
+      {
+        "i": 2,
+        "bg": "#F3D7A4",
+        "icon": "Cactus",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 13.55
+      },
+      {
+        "i": 3,
+        "bg": "#F0C48A",
+        "icon": "Camel",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 11.66
+      },
+      {
+        "i": 4,
+        "bg": "#EBB07A",
+        "icon": "Pyramid",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 9.91
+      },
+      {
+        "i": 5,
+        "bg": "#E49A68",
+        "icon": "Tent",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 8.2
+      },
+      {
+        "i": 6,
+        "bg": "#DC8458",
+        "icon": "TentTree",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 6.73
+      },
+      {
+        "i": 7,
+        "bg": "#D06E4A",
+        "icon": "TreePalm",
+        "ink": "#111111",
+        "ink_kind": "dark",
+        "contrast": 5.41
+      },
+      {
+        "i": 8,
+        "bg": "#C25A40",
+        "icon": "Yurt",
+        "ink": "#000000",
+        "ink_kind": "dark",
+        "contrast": 4.83
+      },
+      {
+        "i": 9,
+        "bg": "#B04A3C",
+        "icon": "Mountain",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 5.4
+      },
+      {
+        "i": 10,
+        "bg": "#9C4048",
+        "icon": "MountainSnow",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 6.48
+      },
+      {
+        "i": 11,
+        "bg": "#864054",
+        "icon": "Campfire",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 7.3
+      },
+      {
+        "i": 12,
+        "bg": "#70405C",
+        "icon": "Fire",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 8.15
+      },
+      {
+        "i": 13,
+        "bg": "#5C3C60",
+        "icon": "Lantern",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 9.25
+      },
+      {
+        "i": 14,
+        "bg": "#4A3860",
+        "icon": "Sandals",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 10.37
+      },
+      {
+        "i": 15,
+        "bg": "#3A345C",
+        "icon": "Compass01",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 11.5
+      },
+      {
+        "i": 16,
+        "bg": "#2E2E56",
+        "icon": "Adventure",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 12.79
+      },
+      {
+        "i": 17,
+        "bg": "#24284C",
+        "icon": "MoonEclipse",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 14.16
+      },
+      {
+        "i": 18,
+        "bg": "#1C2040",
+        "icon": "Comet02",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 15.79
+      },
+      {
+        "i": 19,
+        "bg": "#14162E",
+        "icon": "Eclipse",
+        "ink": "#FFFFFF",
+        "ink_kind": "white",
+        "contrast": 17.74
+      }
+    ]
+  }
+}

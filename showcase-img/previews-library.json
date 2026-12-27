@@ -4,6 +4,152 @@
   "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
   "items": [
     {
+      "id": "showcase-img/2026-12-27-nature-palettes",
+      "date": "2026-12-27",
+      "kind": "slide-set",
+      "slot": "Color Palette · Editorial Slides",
+      "slotKey": "Color Palette · Editorial Slides",
+      "title": "Dec 27 · Nature Color Palettes — 20 Slides",
+      "src": "showcase-img/2026-12-27-nature-palettes/slide-01.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-01.png",
+      "stripSrc": "showcase-img/2026-12-27-nature-palettes/contact-sheet.png",
+      "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/contact-sheet.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6637-402",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-01.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-02.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-03.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-04.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-05.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-06.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-06.png"
+        },
+        {
+          "index": 7,
+          "title": "Slide 07",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-07.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-07.png"
+        },
+        {
+          "index": 8,
+          "title": "Slide 08",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-08.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-08.png"
+        },
+        {
+          "index": 9,
+          "title": "Slide 09",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-09.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-09.png"
+        },
+        {
+          "index": 10,
+          "title": "Slide 10",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-10.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-10.png"
+        },
+        {
+          "index": 11,
+          "title": "Slide 11",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-11.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-11.png"
+        },
+        {
+          "index": 12,
+          "title": "Slide 12",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-12.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-12.png"
+        },
+        {
+          "index": 13,
+          "title": "Slide 13",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-13.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-13.png"
+        },
+        {
+          "index": 14,
+          "title": "Slide 14",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-14.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-14.png"
+        },
+        {
+          "index": 15,
+          "title": "Slide 15",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-15.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-15.png"
+        },
+        {
+          "index": 16,
+          "title": "Slide 16",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-16.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-16.png"
+        },
+        {
+          "index": 17,
+          "title": "Slide 17",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-17.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-17.png"
+        },
+        {
+          "index": 18,
+          "title": "Slide 18",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-18.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-18.png"
+        },
+        {
+          "index": 19,
+          "title": "Slide 19",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-19.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-19.png"
+        },
+        {
+          "index": 20,
+          "title": "Slide 20",
+          "src": "showcase-img/2026-12-27-nature-palettes/slide-20.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/slide-20.png"
+        }
+      ],
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "20 nature color palettes with hex codes.\n\nphoto study, 5 sampled tones, dark palette panel. swipe through and save your favorites."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "nature color palettes · 20 slides\n\nreal photography, 5 hex pins per slide, ready for your next UI."
+        }
+      ],
+      "context": "Icon previews/UIs tab · Color Palette (Dec 27, 2026). Nature Color Palettes — 20 editorial slides (952×4096) with nature photography, 5 hex pins, and dark bottom palette panel.\nContact sheet: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/contact-sheet.png\nDownload all: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-nature-palettes/nature-color-palettes-20-slides.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6637-402"
+    },
+    {
       "id": "showcase-img/2026-12-27-100strip-dark/adventure-desert-ocean",
       "date": "2026-12-27",
       "kind": "slide-set",

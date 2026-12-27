@@ -1,8 +1,1398 @@
 {
  "version": 1,
- "updated": "2026-12-25T03:21:28.000Z",
+ "updated": "2026-12-27T03:44:49.000Z",
  "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
  "items": [
+  {
+   "id": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Hugeicons Lime — With Icons",
+   "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "hugeicons lime in 19 strips, with icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · hugeicons lime\n\none color, light to deep, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Hugeicons Lime 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-icons.png\nAll 5 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Shades of Violet — With Icons",
+   "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "shades of violet in 19 strips, with icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · shades of violet\n\none color, light to deep, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Shades of Violet 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-icons.png\nAll 5 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Coral Rose — With Icons",
+   "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/03-coral-rose/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "coral rose in 19 strips, with icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · coral rose\n\none color, light to deep, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Coral Rose 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/preview-icons.png\nAll 5 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Ocean Teal — With Icons",
+   "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "ocean teal in 19 strips, with icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · ocean teal\n\none color, light to deep, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Ocean Teal 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-icons.png\nAll 5 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Terracotta Espresso — With Icons",
+   "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-icons.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-icons.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/icons/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "terracotta espresso in 19 strips, with icons.\n\nswipe through the full gradient.\nhttps://hugeicons.com/icons"
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · terracotta espresso\n\none color, light to deep, 19 icons.\nexplore 66,000+ icons: https://hugeicons.com/icons"
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Terracotta Espresso 19-strip X carousel, With Icons variant. 19 vertical strips (250×2400, 1:9.6), one Hugeicons icon per strip, gradient from light to deep.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-icons.png\nAll 5 palettes (icons): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-icons.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Hugeicons Lime — Pure",
+   "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "hugeicons lime in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · hugeicons lime\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Hugeicons Lime 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), gradient from light to deep, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/01-hugeicons-lime/preview-pure.png\nAll 5 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Shades of Violet — Pure",
+   "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "shades of violet in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · shades of violet\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Shades of Violet 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), gradient from light to deep, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/02-shades-of-violet/preview-pure.png\nAll 5 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Coral Rose — Pure",
+   "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/03-coral-rose/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/03-coral-rose/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "coral rose in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · coral rose\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Coral Rose 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), gradient from light to deep, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/03-coral-rose/preview-pure.png\nAll 5 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Ocean Teal — Pure",
+   "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "ocean teal in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · ocean teal\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Ocean Teal 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), gradient from light to deep, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/04-ocean-teal/preview-pure.png\nAll 5 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-pure.zip"
+  },
+  {
+   "id": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure",
+   "date": "2026-12-27",
+   "kind": "slide-set",
+   "slot": "Slide Previews · 19-Strip X Carousels",
+   "slotKey": "Slide Previews · 19-Strip X Carousels",
+   "title": "Dec 27 · Terracotta Espresso — Pure",
+   "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/01.png",
+   "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/01.png",
+   "stripSrc": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-pure.png",
+   "stripUrl": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-pure.png",
+   "slides": [
+    {
+     "index": 1,
+     "title": "Slide 01",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/01.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/01.png"
+    },
+    {
+     "index": 2,
+     "title": "Slide 02",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/02.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/02.png"
+    },
+    {
+     "index": 3,
+     "title": "Slide 03",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/03.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/03.png"
+    },
+    {
+     "index": 4,
+     "title": "Slide 04",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/04.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/04.png"
+    },
+    {
+     "index": 5,
+     "title": "Slide 05",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/05.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/05.png"
+    },
+    {
+     "index": 6,
+     "title": "Slide 06",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/06.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/06.png"
+    },
+    {
+     "index": 7,
+     "title": "Slide 07",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/07.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/07.png"
+    },
+    {
+     "index": 8,
+     "title": "Slide 08",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/08.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/08.png"
+    },
+    {
+     "index": 9,
+     "title": "Slide 09",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/09.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/09.png"
+    },
+    {
+     "index": 10,
+     "title": "Slide 10",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/10.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/10.png"
+    },
+    {
+     "index": 11,
+     "title": "Slide 11",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/11.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/11.png"
+    },
+    {
+     "index": 12,
+     "title": "Slide 12",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/12.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/12.png"
+    },
+    {
+     "index": 13,
+     "title": "Slide 13",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/13.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/13.png"
+    },
+    {
+     "index": 14,
+     "title": "Slide 14",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/14.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/14.png"
+    },
+    {
+     "index": 15,
+     "title": "Slide 15",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/15.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/15.png"
+    },
+    {
+     "index": 16,
+     "title": "Slide 16",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/16.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/16.png"
+    },
+    {
+     "index": 17,
+     "title": "Slide 17",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/17.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/17.png"
+    },
+    {
+     "index": 18,
+     "title": "Slide 18",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/18.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/18.png"
+    },
+    {
+     "index": 19,
+     "title": "Slide 19",
+     "src": "showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/19.png",
+     "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/pure/19.png"
+    }
+   ],
+   "captions": [
+    {
+     "label": "Caption idea 1",
+     "text": "terracotta espresso in 19 strips.\n\npure color gradient, light to deep. swipe through."
+    },
+    {
+     "label": "Caption idea 2",
+     "text": "19-strip x carousel · terracotta espresso\n\njust the gradient, no icons. post all 19 as one carousel."
+    }
+   ],
+   "context": "Icon previews/UIs tab · Color Palette, 19-Strip X Carousels (Dec 27, 2026). Terracotta Espresso 19-strip X carousel, Pure color variant. 19 vertical strips (250×2400, 1:9.6), gradient from light to deep, no icons.\nFull strip preview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/05-terracotta-espresso/preview-pure.png\nAll 5 palettes (pure): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-27-color-strips/dec27-19-strip-all-pure.zip"
+  },
   {
    "id": "showcase-img/2026-12-27/slides-ocean-summit",
    "date": "2026-12-27",

@@ -1,8 +1,254 @@
 {
   "version": 1,
-  "updated": "2026-12-28T01:40:00.000Z",
+  "updated": "2026-12-31T05:01:45.000Z",
   "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
   "items": [
+    {
+      "id": "showcase-img/2026-12-31/medical-1-stroke-rounded.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "Medical Icons preview (Stroke Rounded)",
+      "src": "showcase-img/2026-12-31/medical-1-stroke-rounded.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-1-stroke-rounded.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). Medical Icons preview (Stroke Rounded), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/medical\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-1-stroke-rounded.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-411",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/medical-2-duotone-rounded.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "Medical Icons preview (Duotone Rounded)",
+      "src": "showcase-img/2026-12-31/medical-2-duotone-rounded.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-2-duotone-rounded.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-540",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). Medical Icons preview (Duotone Rounded), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/medical\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-2-duotone-rounded.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-540",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/medical-3-solid-rounded.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "Medical Icons preview (Solid Rounded)",
+      "src": "showcase-img/2026-12-31/medical-3-solid-rounded.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-3-solid-rounded.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-671",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). Medical Icons preview (Solid Rounded), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/medical\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-3-solid-rounded.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-671",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/wifi-1-stroke-rounded.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "WiFi Icons preview (Stroke Rounded)",
+      "src": "showcase-img/2026-12-31/wifi-1-stroke-rounded.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-1-stroke-rounded.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-750",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "WiFi Icons\nhttps://hugeicons.com/icons/all/wifi"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). WiFi Icons preview (Stroke Rounded), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/wifi\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-1-stroke-rounded.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-750",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/wifi-2-bulk-standard.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "WiFi Icons preview (Bulk Standard)",
+      "src": "showcase-img/2026-12-31/wifi-2-bulk-standard.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-2-bulk-standard.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-867",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "WiFi Icons\nhttps://hugeicons.com/icons/all/wifi"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). WiFi Icons preview (Bulk Standard), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/wifi\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-2-bulk-standard.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-867",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/wifi-3-twotone-rounded.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 3 · Category Icons",
+      "slotKey": "Slot 3 · Category Icons",
+      "title": "WiFi Icons preview (Twotone Rounded)",
+      "src": "showcase-img/2026-12-31/wifi-3-twotone-rounded.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-3-twotone-rounded.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-979",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "WiFi Icons\nhttps://hugeicons.com/icons/all/wifi"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Category Icons (Dec 31, 2026). WiFi Icons preview (Twotone Rounded), 4x export (4096×2560).\nCategory page: https://hugeicons.com/icons/all/wifi\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/wifi-3-twotone-rounded.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-979",
+      "todaySlot": "3"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-1.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 1 · Math (Twotone Rounded)",
+      "src": "showcase-img/2026-12-31/random-1.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-1.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1076",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 1 · Math (Twotone Rounded)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-1.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1076"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-2.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 2 · Hands (Stroke Sharp)",
+      "src": "showcase-img/2026-12-31/random-2.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-2.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1108",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 2 · Hands (Stroke Sharp)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-2.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1108"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-3.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 3 · Animation (Solid Standard)",
+      "src": "showcase-img/2026-12-31/random-3.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-3.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1136",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 3 · Animation (Solid Standard)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-3.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1136"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-4.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 4 · Awards (Duotone/Bulk Rounded)",
+      "src": "showcase-img/2026-12-31/random-4.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-4.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1153",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 4 · Awards (Duotone/Bulk Rounded)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-4.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1153"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-5.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 5 · Emojis (Solid Sharp)",
+      "src": "showcase-img/2026-12-31/random-5.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-5.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1197",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 5 · Emojis (Solid Sharp)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-5.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1197"
+    },
+    {
+      "id": "showcase-img/2026-12-31/random-6.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 2 · Random Icons",
+      "slotKey": "Slot 2 · Random Icons",
+      "title": "Random Icons 6 · Hierarchy + Mouse (Stroke/Duotone Standard)",
+      "src": "showcase-img/2026-12-31/random-6.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-6.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1217",
+      "captions": [
+        {
+          "label": "Caption idea 1",
+          "text": "Random icons, every style."
+        },
+        {
+          "label": "Caption idea 2",
+          "text": "A mix of icons, a mix of styles.\n\nExplore 66,000+ icons: https://hugeicons.com/icons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Random Icons (Dec 31, 2026). 6 previews in mixed styles, 48 unique icons, 4x export (4096×2560).\nRandom Icons 6 · Hierarchy + Mouse (Stroke/Duotone Standard)\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/random-6.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6782-1217"
+    },
     {
       "id": "showcase-img/2026-12-28-100strip-dark/plants-foods-photo",
       "date": "2026-12-28",

@@ -1,8 +1,176 @@
 {
   "version": 1,
-  "updated": "2026-12-31T05:01:45.000Z",
+  "updated": "2026-12-31T06:01:28.816Z",
   "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
   "items": [
+    {
+      "id": "showcase-img/2026-12-31/medical-slides/medical-stroke",
+      "date": "2026-12-31",
+      "kind": "slide-set",
+      "slot": "Medical Column Slides · Stroke Rounded",
+      "slotKey": "Medical Column Slides · Stroke Rounded",
+      "title": "Medical Column Slides · Stroke Rounded",
+      "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-01.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-01.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-01.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-02.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-03.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-04.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-05.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-stroke-06.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-stroke-06.png"
+        }
+      ],
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Slide Previews (Dec 31, 2026). Medical Icons column slides (Stroke Rounded), 6 slides × 4 icons, 9:16 (2304×4096 per slide).\nCategory page: https://hugeicons.com/icons/all/medical\nCombined ZIP (all 3 styles, 18 slides): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-column-slides.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410\nFirst slide of the Medical column slides: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/medical-slides/medical-duotone",
+      "date": "2026-12-31",
+      "kind": "slide-set",
+      "slot": "Medical Column Slides · Duotone Rounded",
+      "slotKey": "Medical Column Slides · Duotone Rounded",
+      "title": "Medical Column Slides · Duotone Rounded",
+      "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-01.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-01.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-01.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-02.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-03.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-04.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-05.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-duotone-06.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-duotone-06.png"
+        }
+      ],
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Slide Previews (Dec 31, 2026). Medical Icons column slides (Duotone Rounded), 6 slides × 4 icons, 9:16 (2304×4096 per slide).\nCategory page: https://hugeicons.com/icons/all/medical\nCombined ZIP (all 3 styles, 18 slides): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-column-slides.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410\nFirst slide of the Medical column slides: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/medical-slides/medical-solid",
+      "date": "2026-12-31",
+      "kind": "slide-set",
+      "slot": "Medical Column Slides · Solid Rounded",
+      "slotKey": "Medical Column Slides · Solid Rounded",
+      "title": "Medical Column Slides · Solid Rounded",
+      "src": "showcase-img/2026-12-31/medical-slides/medical-solid-01.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-01.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410",
+      "slides": [
+        {
+          "index": 1,
+          "title": "Slide 01",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-01.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-01.png"
+        },
+        {
+          "index": 2,
+          "title": "Slide 02",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-02.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-02.png"
+        },
+        {
+          "index": 3,
+          "title": "Slide 03",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-03.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-03.png"
+        },
+        {
+          "index": 4,
+          "title": "Slide 04",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-04.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-04.png"
+        },
+        {
+          "index": 5,
+          "title": "Slide 05",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-05.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-05.png"
+        },
+        {
+          "index": 6,
+          "title": "Slide 06",
+          "src": "showcase-img/2026-12-31/medical-slides/medical-solid-06.png",
+          "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-solid-06.png"
+        }
+      ],
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Medical Icons\nhttps://hugeicons.com/icons/all/medical"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Slide Previews (Dec 31, 2026). Medical Icons column slides (Solid Rounded), 6 slides × 4 icons, 9:16 (2304×4096 per slide).\nCategory page: https://hugeicons.com/icons/all/medical\nCombined ZIP (all 3 styles, 18 slides): https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/medical-slides/medical-column-slides.zip\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-410\nFirst slide of the Medical column slides: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6784-411"
+    },
     {
       "id": "showcase-img/2026-12-31/medical-1-stroke-rounded.png",
       "date": "2026-12-31",

@@ -1,8 +1,225 @@
 {
   "version": 1,
-  "updated": "2026-12-31T06:01:28.816Z",
+  "updated": "2027-01-01T07:05:30.000Z",
   "note": "Permanent cumulative Icon previews/UIs library. Never remove items; prepend new days at the top.",
   "items": [
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/angular-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Angular package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/angular-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/angular-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Angular package is available\nhttps://hugeicons.com/docs/integrations/angular/overview"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Angular package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/integrations/angular/overview\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/angular-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/figma-plugin-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Figma plugin (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/figma-plugin-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/figma-plugin-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Figma plugin is available\nhttps://figma.com/community/plugin/1209922740177393208/hugeicons-icon-library"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Figma plugin (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://figma.com/community/plugin/1209922740177393208/hugeicons-icon-library\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/figma-plugin-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "todaySlot": "1"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/flutter-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Flutter package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/flutter-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/flutter-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Flutter package is available\nhttps://pub.dev/packages/hugeicons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Flutter package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://pub.dev/packages/hugeicons\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/flutter-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/font-and-cdn-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Icon font and CDN (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/font-and-cdn-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/font-and-cdn-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Icon font and CDN is available\nhttps://hugeicons.com/docs/icons-for-web/quick-start"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Icon font and CDN (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/icons-for-web/quick-start\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/font-and-cdn-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/framer-plugin-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Framer plugin (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/framer-plugin-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/framer-plugin-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Framer plugin is available\nhttps://framer.com/@hugeicons/"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Framer plugin (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://framer.com/@hugeicons/\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/framer-plugin-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/react-native-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · React Native package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/react-native-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/react-native-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons React Native package is available\nhttps://www.npmjs.com/package/@hugeicons/react-native"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · React Native package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://www.npmjs.com/package/@hugeicons/react-native\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/react-native-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/react-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · React package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/react-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/react-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons React package is available\nhttps://www.npmjs.com/package/@hugeicons/react"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · React package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://www.npmjs.com/package/@hugeicons/react\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/react-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/solidjs-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · SolidJS package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/solidjs-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/solidjs-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons SolidJS package is available\nhttps://hugeicons.com/docs/integrations/solid-js/overview"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · SolidJS package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/integrations/solid-js/overview\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/solidjs-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/svelte-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Svelte package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/svelte-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/svelte-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Svelte package is available\nhttps://hugeicons.com/docs/integrations/svelte/overview"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Svelte package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/integrations/svelte/overview\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/svelte-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/vs-extension-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · VS Code extension (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/vs-extension-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/vs-extension-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons VS Code extension is available\nhttps://marketplace.visualstudio.com/items?itemName=hugeicons-pro.vs-hugeicons"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · VS Code extension (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://marketplace.visualstudio.com/items?itemName=hugeicons-pro.vs-hugeicons\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/vs-extension-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/vuejs-package-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · Vue package (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/vuejs-package-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/vuejs-package-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons Vue package is available\nhttps://hugeicons.com/docs/integrations/vue/overview"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · Vue package (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/integrations/vue/overview\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/vuejs-package-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
+    {
+      "id": "showcase-img/2026-12-31/release-66k-11x/wordpress-plugin-is-available.png",
+      "date": "2026-12-31",
+      "kind": "icon-preview",
+      "slot": "Slot 1 · Release Visuals",
+      "slotKey": "Slot 1 · Release Visuals",
+      "title": "Release visual · WordPress plugin (66,000+ icons, 11x styles)",
+      "src": "showcase-img/2026-12-31/release-66k-11x/wordpress-plugin-is-available.png",
+      "url": "https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/wordpress-plugin-is-available.png",
+      "figmaUrl": "https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411",
+      "captions": [
+        {
+          "label": "Caption 1",
+          "text": "Hugeicons WordPress plugin is available\nhttps://hugeicons.com/docs/integrations/wordpress/overview"
+        }
+      ],
+      "context": "Icon previews/UIs tab · Social & Release Visuals (updated Dec 31, 2026, for Slot 1 from Jan 1, 2027). Release visual · WordPress plugin (66,000+ icons, 11x styles), header reads \"66,000+ beautiful icons | 11x styles | 59 categories\", 4800×4245.\nLink: https://hugeicons.com/docs/integrations/wordpress/overview\nPreview: https://tanzim-grid.github.io/draft-posts/showcase-img/2026-12-31/release-66k-11x/wordpress-plugin-is-available.png\nFigma: https://www.figma.com/design/xRZfvyINYCzXURF19daDJI/Marketing-Icons_Preview---A-B?node-id=6792-411"
+    },
     {
       "id": "showcase-img/2026-12-31/medical-slides/medical-stroke",
       "date": "2026-12-31",
